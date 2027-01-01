@@ -1,10 +1,12 @@
 /**
  * @license
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ * Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+ * Unauthorized use, copying, or modification strictly prohibited.
  * Fadhil.dev Progressive Web App Service Worker (Updated: January 1, 2027)
  */
 
-const CACHE_NAME = 'fadhil-pwa-v20270101';
+const CACHE_NAME = 'fadhil-pwa-v20270102';
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',

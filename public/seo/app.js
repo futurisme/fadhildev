@@ -125,7 +125,7 @@ function renderChecks() {
         <td><span class="id-text">${esc(c.id)}</span></td>
         <td>${esc(c.label)}</td>
         <td><span class="val-text">${esc(c.value)}</span></td>
-        <td class="num">${c.earned}/${c.weight}</td>
+        <td class="num">${Number(c.earned)}/${Number(c.weight)}</td>
       </tr>
     `;
     const detail = state.expandedCheckId === c.id
@@ -175,13 +175,13 @@ function renderRoutes() {
       ? (item.canonOk ? '<span class="st-text txt-ok">OK</span>' : '<span class="st-text txt-err">MISS</span>')
       : '<span class="txt-muted">—</span>';
     const ld = item.group === 'page'
-      ? (item.jldOk ? `<span class="st-text txt-ok">${item.jsonLdValid}</span>` : '<span class="st-text txt-err">ERR</span>')
+      ? (item.jldOk ? `<span class="st-text txt-ok">${Number(item.jsonLdValid)}</span>` : '<span class="st-text txt-err">ERR</span>')
       : '<span class="txt-muted">—</span>';
-    const h1 = item.group === 'page' ? item.h1Count : '—';
+    const h1 = item.group === 'page' ? Number(item.h1Count) : '—';
     return `
       <tr class="row-click" data-rpath="${esc(item.path)}" title="Click to probe ${esc(item.path)}">
         <td><span class="route-text">${esc(item.path)}</span></td>
-        <td class="num ${httpClass(item.status)}">${item.status}</td>
+        <td class="num ${httpClass(item.status)}">${Number(item.status)}</td>
         <td class="num">${Number(item.ttfbMs).toFixed(2)}ms</td>
         <td class="num">${fmtBytes(item.bytes)}</td>
         <td class="num ${item.h1Ok ? '' : 'txt-err'}">${h1}</td>
@@ -226,7 +226,7 @@ async function runProbe(rawPath) {
       : '';
     out.innerHTML = `
       <div class="probe-stats">
-        <div class="pstat"><span class="pstat-k">HTTP</span><span class="pstat-v ${httpClass(d.status)}">${d.status}</span></div>
+        <div class="pstat"><span class="pstat-k">HTTP</span><span class="pstat-v ${httpClass(d.status)}">${Number(d.status)}</span></div>
         <div class="pstat"><span class="pstat-k">TTFB</span><span class="pstat-v txt-cyan">${Number(d.ttfbMs).toFixed(2)} ms</span></div>
         <div class="pstat"><span class="pstat-k">Total</span><span class="pstat-v">${Number(d.latencyMs).toFixed(2)} ms</span></div>
         <div class="pstat"><span class="pstat-k">Size</span><span class="pstat-v">${fmtBytes(d.bytes)}</span></div>

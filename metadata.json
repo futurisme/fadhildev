@@ -1,7 +1,9 @@
 {
-  "name": "fadhil.dev — Fadhil Akbar Cariearsa",
+  "name": "Fadhil Akbar Cariearsa",
   "description": "Official developer portfolio, SEO Inspector, and Cloudflare Pages edge frontend connected to the fadhil.dev VPS backend.",
   "url": "https://fadhil.dev/",
   "author": "Fadhil Akbar Cariearsa",
-  "updated": "2027-01-01"
+  "updated": "2027-01-01",
+  "copyright": "Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.",
+  "license": "UNLICENSED"
 }

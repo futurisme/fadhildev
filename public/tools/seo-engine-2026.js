@@ -1,6 +1,8 @@
 /**
  * @license
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ * Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+ * Unauthorized use, copying, or modification strictly prohibited.
  * Custom Agent-Model SEO, Rich Results & Cloudflare Edge Assessment Engine (2027-01-01).
  * Pure isomorphic ES Module (runs in Node.js CLI and Browser Inspector with zero external APIs).
  */

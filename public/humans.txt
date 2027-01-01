@@ -13,3 +13,8 @@
   PWA & Offline: Service Worker Cache-First / SWR + Web App Manifest
   Standards: Schema.org JSON-LD, OpenGraph, Twitter Cards, Sitemaps 0.9, Image Sitemap 1.1, Atom 1.0, OpenSearch 1.1, llmstxt.org, RFC 9116
   Last Update: 2027-01-01
+
+/* COPYRIGHT */
+  Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+  Terms: https://fadhil.dev/copyright.txt
+  License: Proprietary (No unauthorized use, copying, or modification)

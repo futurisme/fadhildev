@@ -82,3 +82,7 @@ Every visual asset under `https://fadhil.dev` is partitioned cleanly by role and
 - Social platform badges: `/assets/images/social/`
 - Dedicated per-directory OpenGraph cards: `/assets/directories/<directory>/og-preview.png`
 - 2026 Showrooms isolated media pools: `/2026/assets/`, `/2026/game/assets/`, `/2026/character/assets/`
+
+## Copyright & Terms
+
+Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved. Unauthorized use, copying, modification, or redistribution is strictly prohibited without written permission. Terms: https://fadhil.dev/copyright.txt

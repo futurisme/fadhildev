@@ -134,3 +134,35 @@ test("public/.assetsignore excludes Pages-only _routes.json", () => {
   const ignoreText = fs.readFileSync(path.join(process.cwd(), "public/.assetsignore"), "utf8");
   assert.match(ignoreText, /^_routes\.json$/m);
 });
+
+test("public /health probe redacts internal VPS telemetry when unauthenticated", async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async () =>
+    new Response(JSON.stringify({ ok: true, engine: "SECRET", vps: { topProcesses: [{ pid: 123 }] } }), {
+      status: 200,
+      headers: { "Content-Type": "application/json" },
+    });
+  try {
+    const req = new Request("https://fadhil.dev/health");
+    const res = await onRequest({ request: req, env: { VPS_ORIGIN: "https://cariearsa.my.id", PUBLIC_DOMAIN: "fadhil.dev" } });
+    assert.equal(res.status, 200);
+    const body = await res.json();
+    assert.equal(body.ok, true);
+    assert.equal(body.vps, undefined);
+    assert.equal(body.engine, undefined);
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test("repository enforces strict proprietary copyright files and title", () => {
+  const pkg = JSON.parse(fs.readFileSync(path.join(process.cwd(), "package.json"), "utf8"));
+  assert.equal(pkg.license, "UNLICENSED");
+  assert.ok(fs.existsSync(path.join(process.cwd(), "LICENSE")));
+  assert.ok(fs.existsSync(path.join(process.cwd(), "COPYRIGHT.md")));
+  assert.ok(fs.existsSync(path.join(process.cwd(), "NOTICE")));
+  assert.ok(fs.existsSync(path.join(process.cwd(), "public/copyright.txt")));
+  const idx = fs.readFileSync(path.join(process.cwd(), "public/index.html"), "utf8");
+  assert.match(idx, /<title>Fadhil Akbar Cariearsa<\/title>/);
+  assert.doesNotMatch(idx, /CC BY-NC-ND/i);
+});

@@ -1,6 +1,6 @@
-# Cloudflare Pages & Edge Security Headers for https://fadhil.dev (Updated: 2027-01-01)
-# Note: Access-Control-Allow-Origin is scoped strictly to public static assets & feeds,
-# never globally under /*, so authenticated proxied routes remain protected.
+# Cloudflare Workers Static Assets Security & Cache Headers for https://fadhil.dev
+# Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+# Note: Rules are intentionally non-overlapping so Cloudflare never appends duplicate headers.
 
 /*
   X-Content-Type-Options: nosniff
@@ -11,22 +11,24 @@
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
 /
+  Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
   Link: <https://fadhil.dev/>; rel="canonical"
 
 /index.html
+  Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
   Link: <https://fadhil.dev/>; rel="canonical"
 
 /seo
+  Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=300, must-revalidate
   Link: <https://fadhil.dev/seo>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
 /seo/
+  Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=300, must-revalidate
   Link: <https://fadhil.dev/seo>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
 /seo/api/*
   Cache-Control: no-store
@@ -49,10 +51,12 @@
   X-Robots-Tag: noindex, nofollow
 
 /404.html
+  Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
   X-Robots-Tag: noindex, follow
 
 /404
+  Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
   X-Robots-Tag: noindex, follow
 
@@ -84,27 +88,35 @@
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
 
-/*.webp
+/favicon.ico
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
 
-/*.avif
+/favicon.png
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
 
-/*.png
+/favicon.svg
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
 
-/*.jpg
+/fadhil-512x512.png
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
 
-/*.svg
+/apple-touch-icon.png
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
 
-/*.ico
+/pwa-192x192.png
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/pwa-512x512.png
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/pwa-maskable-512x512.png
   Cache-Control: public, max-age=31536000, immutable
   Access-Control-Allow-Origin: *
 
@@ -148,6 +160,11 @@
   Access-Control-Allow-Origin: *
 
 /humans.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/copyright.txt
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Type: text/plain; charset=utf-8
   Access-Control-Allow-Origin: *

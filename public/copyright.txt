@@ -1,0 +1,15 @@
+Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+Website: https://fadhil.dev/
+Effective Date: January 1, 2027
+SPDX-License-Identifier: LicenseRef-Proprietary
+
+All content, source code, designs, icons, banners, images, and documentation on
+https://fadhil.dev and https://github.com/futurisme/fadhildev are exclusively
+owned by Fadhil Akbar Cariearsa.
+
+No license is granted. Unauthorized use, copying, modification, redistribution,
+mirroring, or creation of derivative works is strictly prohibited without prior
+written permission from Fadhil Akbar Cariearsa (fadhil@fadhil.dev).
+
+Protected under the Berne Convention and Law of the Republic of Indonesia
+No. 28 of 2014 on Copyright (UU No. 28 Tahun 2014 tentang Hak Cipta).

@@ -34,3 +34,9 @@ npm run build   # Build clean dist/ output + enforce Cloudflare limits
 npm run verify  # Validate wrangler.toml, _headers, _routes.json, XML, and zero leaks
 npm test        # Run automated Node unit tests
 ```
+
+## Copyright & License
+
+**Copyright © 2027 Fadhil Akbar Cariearsa. All Rights Reserved.** (`UNLICENSED` / `LicenseRef-Proprietary`)
+
+No license is granted. Unauthorized use, copying, modification, redistribution, or derivative works of any file, code, icon, banner, or asset in this repository are strictly prohibited without prior written consent. See [LICENSE](./LICENSE), [COPYRIGHT.md](./COPYRIGHT.md), and [NOTICE](./NOTICE).

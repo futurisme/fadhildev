@@ -12,5 +12,12 @@
     "verify": "node scripts/verify.mjs",
     "test": "node --test tests/*.test.mjs",
     "clean": "rm -rf dist"
+  },
+  "license": "UNLICENSED",
+  "author": "Fadhil Akbar Cariearsa <fadhil@fadhil.dev> (https://fadhil.dev/)",
+  "homepage": "https://fadhil.dev/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/futurisme/fadhildev.git"
   }
 }

@@ -1,6 +1,8 @@
 /**
  * Cloudflare Pages Functions — Hybrid Edge Backend Proxy for https://fadhil.dev
- * Owner: Fadhil Akbar Cariearsa
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ * Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+ * Unauthorized use, copying, or modification strictly prohibited.
  *
  * Serves static pages & visual assets globally from Cloudflare Pages CDN while
  * securely reverse-proxying dynamic routes, APIs, SSE streams, and Range media
@@ -255,6 +257,23 @@ export async function onRequest(context) {
     if (incomingUrl.pathname !== "/api/translate" && incomingUrl.pathname !== "/console/api/translate") {
       responseHeaders.delete("Access-Control-Allow-Origin");
     }
+  }
+
+  // Redact internal VPS telemetry on unauthenticated public /health probes
+  if (incomingUrl.pathname === "/health" && upstreamResponse.ok) {
+    return new Response(
+      JSON.stringify({ ok: true, service: publicDomain, status: "up", ts: Date.now() }),
+      {
+        status: 200,
+        headers: {
+          "Content-Type": "application/json; charset=utf-8",
+          "Cache-Control": "no-store",
+          "X-Content-Type-Options": "nosniff",
+          "Referrer-Policy": "strict-origin-when-cross-origin",
+          "Strict-Transport-Security": "max-age=31536000; includeSubDomains; preload",
+        },
+      }
+    );
   }
 
   return new Response(upstreamResponse.body, {

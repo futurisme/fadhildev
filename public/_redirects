@@ -9,7 +9,8 @@
 /fadhil/apple-touch-icon.png /apple-touch-icon.png 200
 /fadhil/site.webmanifest /site.webmanifest 200
 /fadhil/fadhil-512x512.png /fadhil-512x512.png 200
-/fadhil/fadhil.svg /fadhil.svg 200
+/fadhil/fadhil.svg /favicon.svg 200
+/fadhil.svg /favicon.svg 301
 
 # 2. Canonical trailing-slash and server route consolidation
 /ecoworld /ecoworld/ 301
@@ -49,4 +50,6 @@
 /fadhil/mobile/ / 301
 /tools/seo-inspector.html /seo 301
 /tools/seo-inspector /seo 301
+/seo/ /seo 301
 /seo-inspector /seo 301
+/seo/ /seo 301

@@ -73,7 +73,11 @@ Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, 
 
 - [XML Sitemap](https://fadhil.dev/sitemap.xml)
 - [Image Sitemap](https://fadhil.dev/sitemap-images.xml)
-- [Atom 1.0 Feed](https://fadhil.dev/feed.xml (Atom 1.0) & https://fadhil.dev/rss.xml (RSS 2.0))
+- [Atom 1.0 Feed](https://fadhil.dev/feed.xml)
+- [RSS 2.0 Feed](https://fadhil.dev/rss.xml)
 - [OpenSearch Description](https://fadhil.dev/opensearch.xml)
 - [Security Policy (RFC 9116)](https://fadhil.dev/.well-known/security.txt)
 - [Humans.txt Credits](https://fadhil.dev/humans.txt)
+- [Copyright & Proprietary Terms](https://fadhil.dev/copyright.txt)
+
+> Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved. Unauthorized use, copying, or modification is strictly prohibited.

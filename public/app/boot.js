@@ -1,5 +1,5 @@
 /**
- * AVIF decoding capability helper (Updated: November 18, 2026)
+ * AVIF decoding capability helper (Updated: January 1, 2027)
  * Uses actual 1x1 AVIF decode probe only when needed rather than unreliable canvas.toDataURL.
  */
 export const initAvifHyperLoadEngine = () => {

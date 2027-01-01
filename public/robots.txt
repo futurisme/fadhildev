@@ -1,3 +1,5 @@
+# Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+# Terms: https://fadhil.dev/copyright.txt
 # robots.txt for https://fadhil.dev (Updated: 2027-01-01)
 # RFC 9309 compliant — open indexing for search engines, social previews, and AI assistants.
 # Private consoles (/console, /admin/miyamura) & APIs are governed via X-Robots-Tag: noindex, nofollow

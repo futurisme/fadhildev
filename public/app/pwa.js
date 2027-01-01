@@ -1,6 +1,8 @@
 /**
  * @license
- * SPDX-License-Identifier: Apache-2.0
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ * Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+ * Unauthorized use, copying, or modification strictly prohibited.
  * PWA Service Worker Registration & In-App Install Prompt Controller
  */
 

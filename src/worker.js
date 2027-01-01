@@ -1,4 +1,6 @@
 /**
+ * SPDX-License-Identifier: LicenseRef-Proprietary
+ * Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
  * Cloudflare Workers with Static Assets entrypoint for https://fadhil.dev
  * Owner: Fadhil Akbar Cariearsa
  *

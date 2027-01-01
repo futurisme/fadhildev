@@ -79,7 +79,9 @@ scanDir(publicDir);
 
 // 5. Verify authoritative branding & canonicals
 const indexHtml = fs.readFileSync(path.join(publicDir, "index.html"), "utf8");
-check(indexHtml.includes("Fadhil Akbar Cariearsa"), "index.html missing Fadhil Akbar Cariearsa");
+check(indexHtml.includes("<title>Fadhil Akbar Cariearsa</title>"), "index.html <title> must be Fadhil Akbar Cariearsa");
+check(indexHtml.includes('property="og:site_name" content="Fadhil Akbar Cariearsa"'), "index.html og:site_name must be Fadhil Akbar Cariearsa");
+check(!/CC BY-NC-ND/i.test(indexHtml), "index.html must not contain CC BY-NC-ND");
 check(indexHtml.includes('href="https://fadhil.dev/"'), "index.html missing canonical https://fadhil.dev/");
 const sitemapXml = fs.readFileSync(path.join(publicDir, "sitemap.xml"), "utf8");
 check(sitemapXml.includes("<loc>https://fadhil.dev/</loc>"), "sitemap.xml missing root loc");
@@ -114,6 +116,20 @@ if (rwfMatch) {
 check(fs.existsSync(path.join(rootDir, "src/worker.js")), "Missing src/worker.js");
 check(fs.existsSync(path.join(rootDir, "src/proxy.js")), "Missing src/proxy.js");
 check(fs.existsSync(path.join(publicDir, ".assetsignore")), "Missing public/.assetsignore");
+
+// 7.8. Verify strict proprietary copyright files & zero contradictory open licenses
+for (const licFile of ["LICENSE", "COPYRIGHT.md", "NOTICE", "public/copyright.txt"]) {
+  check(fs.existsSync(path.join(rootDir, licFile)), `Missing required copyright file: ${licFile}`);
+}
+const pkgJson = JSON.parse(fs.readFileSync(path.join(rootDir, "package.json"), "utf8"));
+check(pkgJson.license === "UNLICENSED", "package.json license must be UNLICENSED");
+for (const codeRel of ["public/app/pwa.js", "public/sw.js", "public/tools/seo-engine-2026.js", "public/tools/seo-standards-2026.js", "src/proxy.js", "src/worker.js"]) {
+  const txt = fs.readFileSync(path.join(rootDir, codeRel), "utf8");
+  check(!/Apache-2\.0|MIT License/i.test(txt), `${codeRel} still contains contradictory open-source license`);
+  check(txt.includes("LicenseRef-Proprietary"), `${codeRel} missing LicenseRef-Proprietary header`);
+}
+check(!/\/\*\.jpg|\/\*\.png|\/\*\.webp|\/\*\.avif/.test(headersText), "_headers must avoid overlapping root image wildcards that cause duplicate headers");
+check(!fs.existsSync(path.join(publicDir, "fadhil.svg")), "Duplicate public/fadhil.svg should be removed (redirected to /favicon.svg)");
 
 // 8. Verify dist/ exists if built
 check(fs.existsSync(path.join(distDir, "index.html")), "dist/index.html missing (run npm run build first)");
