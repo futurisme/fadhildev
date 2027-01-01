@@ -166,3 +166,15 @@ test("repository enforces strict proprietary copyright files and title", () => {
   assert.match(idx, /<title>Fadhil Akbar Cariearsa<\/title>/);
   assert.doesNotMatch(idx, /CC BY-NC-ND/i);
 });
+
+test("public/_redirects contains zero duplicate source paths", () => {
+  const raw = fs.readFileSync(path.join(process.cwd(), "public/_redirects"), "utf8");
+  const seen = new Set();
+  for (const [idx, lineRaw] of raw.split(/\r?\n/).entries()) {
+    const line = lineRaw.trim();
+    if (!line || line.startsWith("#")) continue;
+    const src = line.split(/\s+/)[0];
+    assert.equal(seen.has(src), false, `Duplicate redirect path ${src} on line ${idx + 1}`);
+    seen.add(src);
+  }
+});

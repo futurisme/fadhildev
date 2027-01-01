@@ -48,6 +48,19 @@ if (globalBlockMatch) {
   check(/X-Content-Type-Options:\s*nosniff/i.test(globalBlockMatch[1]), "_headers missing nosniff under /*");
 }
 
+// 3.5. Verify _redirects has ZERO duplicate source paths (prevents Cloudflare API 100324)
+const redirectsText = fs.readFileSync(path.join(publicDir, "_redirects"), "utf8");
+const seenRedirectPaths = new Set();
+for (const [idx, rawLine] of redirectsText.split(/\r?\n/).entries()) {
+  const line = rawLine.trim();
+  if (!line || line.startsWith("#")) continue;
+  const parts = line.split(/\s+/);
+  check(parts.length >= 2, `_redirects line ${idx + 1} is malformed`);
+  const srcPath = parts[0];
+  check(!seenRedirectPaths.has(srcPath), `_redirects line ${idx + 1} duplicates path ${srcPath}`);
+  seenRedirectPaths.add(srcPath);
+}
+
 // 4. Verify zero staging domain or secret leaks in public/
 const TEXT_EXTS = new Set([".html", ".css", ".js", ".mjs", ".json", ".xml", ".txt", ".md", ".svg", ".webmanifest"]);
 const FORBIDDEN_PATTERNS = [
