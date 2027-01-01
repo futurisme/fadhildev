@@ -55,6 +55,7 @@ for (const required of [
   "_headers",
   "_redirects",
   "_routes.json",
+  ".assetsignore",
   "robots.txt",
   "sitemap.xml",
   "sitemap-images.xml",

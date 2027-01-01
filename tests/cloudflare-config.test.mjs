@@ -9,7 +9,8 @@ import {
   getCanonicalRedirect,
   rewriteLocation,
   rewriteSetCookie,
-} from "../functions/[[path]].js";
+} from "../src/proxy.js";
+import worker from "../src/worker.js";
 
 test("normalizeOrigin accepts https and rejects insecure public http", () => {
   assert.equal(normalizeOrigin("https://cariearsa.my.id/").origin, "https://cariearsa.my.id");
@@ -112,4 +113,24 @@ test("onRequest proxies cleanly and strips hop-by-hop + rewrites redirects & coo
 test("public/_routes.json stays within Cloudflare 100-rule limit", () => {
   const routes = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/_routes.json"), "utf8"));
   assert.ok(routes.include.length + routes.exclude.length <= 100);
+});
+
+test("src/worker.js default fetch delegates cleanly to shared proxy", async () => {
+  const req = new Request("https://fadhil.dev/3070");
+  const res = await worker.fetch(req, { VPS_ORIGIN: "https://cariearsa.my.id" }, { waitUntil() {} });
+  assert.equal(res.status, 301);
+  assert.equal(res.headers.get("Location"), "/server/3070");
+});
+
+test("wrangler.toml configures Workers Static Assets without Pages conflict", () => {
+  const toml = fs.readFileSync(path.join(process.cwd(), "wrangler.toml"), "utf8");
+  assert.match(toml, /main\s*=\s*"src\/worker\.js"/);
+  assert.match(toml, /directory\s*=\s*"\.\/dist"/);
+  assert.match(toml, /html_handling\s*=\s*"drop-trailing-slash"/);
+  assert.doesNotMatch(toml, /pages_build_output_dir/);
+});
+
+test("public/.assetsignore excludes Pages-only _routes.json", () => {
+  const ignoreText = fs.readFileSync(path.join(process.cwd(), "public/.assetsignore"), "utf8");
+  assert.match(ignoreText, /^_routes\.json$/m);
 });

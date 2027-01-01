@@ -2,7 +2,7 @@
   "name": "fadhil-dev",
   "private": true,
   "version": "2.0.0",
-  "description": "Official Cloudflare Pages frontend & VPS backend edge proxy for fadhil.dev (Fadhil Akbar Cariearsa).",
+  "description": "Official Cloudflare Workers Static Assets frontend & VPS backend edge proxy for fadhil.dev (Fadhil Akbar Cariearsa).",
   "type": "module",
   "engines": {
     "node": ">=20"

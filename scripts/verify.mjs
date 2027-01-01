@@ -97,6 +97,24 @@ check(fs.existsSync(path.join(publicDir, "2026/assets/newyear.jpg")), "Missing 2
 check(fs.existsSync(path.join(publicDir, "2026/game/assets/bgs")), "Missing 2026/game/assets/bgs");
 check(fs.existsSync(path.join(publicDir, "2026/character/assets/bgs")), "Missing 2026/character/assets/bgs");
 
+// 7.5. Verify Cloudflare Workers Static Assets wrangler.toml & entrypoints
+const wranglerToml = fs.readFileSync(path.join(rootDir, "wrangler.toml"), "utf8");
+check(/main\s*=\s*"src\/worker\.js"/.test(wranglerToml), "wrangler.toml missing main = src/worker.js");
+check(/\[assets\]/.test(wranglerToml), "wrangler.toml missing [assets] block");
+check(/directory\s*=\s*"\.\/dist"/.test(wranglerToml), "wrangler.toml missing assets directory ./dist");
+check(!/pages_build_output_dir/.test(wranglerToml), "wrangler.toml must not mix pages_build_output_dir with Workers Static Assets");
+const rwfMatch = wranglerToml.match(/run_worker_first\s*=\s*\[([\s\S]*?)\]/);
+check(Boolean(rwfMatch), "wrangler.toml missing run_worker_first array");
+if (rwfMatch) {
+  const entries = rwfMatch[1].match(/"[^"]+"/g) || [];
+  check(entries.length <= 100, `run_worker_first has ${entries.length} rules (max 100)`);
+  check(entries.includes("\"/api/*\""), "run_worker_first missing /api/*");
+  check(entries.includes("\"!/2026/assets/*\""), "run_worker_first missing !/2026/assets/*");
+}
+check(fs.existsSync(path.join(rootDir, "src/worker.js")), "Missing src/worker.js");
+check(fs.existsSync(path.join(rootDir, "src/proxy.js")), "Missing src/proxy.js");
+check(fs.existsSync(path.join(publicDir, ".assetsignore")), "Missing public/.assetsignore");
+
 // 8. Verify dist/ exists if built
 check(fs.existsSync(path.join(distDir, "index.html")), "dist/index.html missing (run npm run build first)");
 check(fs.existsSync(path.join(distDir, "_routes.json")), "dist/_routes.json missing");

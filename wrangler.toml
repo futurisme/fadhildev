@@ -1,11 +1,78 @@
 name = "fadhildev"
+main = "src/worker.js"
 compatibility_date = "2026-12-01"
-pages_build_output_dir = "dist"
+workers_dev = true
+
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+html_handling = "drop-trailing-slash"
+not_found_handling = "404-page"
+run_worker_first = [
+  "/api/*",
+  "/seo/api/*",
+  "/health",
+  "/console",
+  "/console/*",
+  "/server",
+  "/server/*",
+  "/3070",
+  "/3070/*",
+  "/remote",
+  "/remote/*",
+  "/portal",
+  "/portal/*",
+  "/carimusic",
+  "/carimusic/*",
+  "/carivideo",
+  "/carivideo/*",
+  "/2026",
+  "/2026/*",
+  "!/2026/assets/*",
+  "!/2026/game/assets/*",
+  "!/2026/character/assets/*",
+  "/character",
+  "/character/*",
+  "/hub",
+  "/hub/*",
+  "/directory",
+  "/directory/*",
+  "/services",
+  "/services/*",
+  "/apps",
+  "/apps/*",
+  "/ecoworld",
+  "/ecoworld/*",
+  "/roblox",
+  "/roblox/*",
+  "/animax",
+  "/animax/*",
+  "/cards",
+  "/cards/*",
+  "/techgame",
+  "/techgame/*",
+  "/conglomerate",
+  "/conglomerate/*",
+  "/game",
+  "/game/*",
+  "/admin",
+  "/admin/*",
+  "/chat",
+  "/chat/*",
+  "/scrapper",
+  "/scrapper/*",
+  "/autonomous",
+  "/autonomous/*",
+  "/lite",
+  "/lite/*",
+  "/discordmobile",
+  "/discordmobile/*"
+]
 
 [vars]
 PUBLIC_DOMAIN = "fadhil.dev"
 SITE_OWNER = "Fadhil Akbar Cariearsa"
 # Temporary VPS backend origin before DNS cutover to fadhil.dev.
-# Switch to DNS-only (grey cloud) https://origin.fadhil.dev in Cloudflare Pages
-# Environment Variables once fadhil.dev DNS is active on Cloudflare.
+# Switch to DNS-only (grey cloud) https://origin.fadhil.dev in Cloudflare Workers
+# Variables & Secrets once fadhil.dev DNS is active on Cloudflare.
 VPS_ORIGIN = "https://cariearsa.my.id"
