@@ -144,6 +144,26 @@ for (const codeRel of ["public/app/pwa.js", "public/sw.js", "public/tools/seo-en
 check(!/\/\*\.jpg|\/\*\.png|\/\*\.webp|\/\*\.avif/.test(headersText), "_headers must avoid overlapping root image wildcards that cause duplicate headers");
 check(!fs.existsSync(path.join(publicDir, "fadhil.svg")), "Duplicate public/fadhil.svg should be removed (redirected to /favicon.svg)");
 
+// 7.9. Verify 404-safe X-Robots-Tag, CSP, BreadcrumbList, noscript & SW /seo/api/ bypass
+if (globalBlockMatch) {
+  check(
+    !/X-Robots-Tag\s*:\s*index/i.test(globalBlockMatch[1]),
+    "_headers global /* must NOT set X-Robots-Tag: index (overrides 404 noindex)"
+  );
+  check(
+    /frame-ancestors\s+'self'/i.test(globalBlockMatch[1]),
+    "_headers global /* missing CSP frame-ancestors 'self'"
+  );
+}
+check(indexHtml.includes("BreadcrumbList"), "index.html missing BreadcrumbList JSON-LD");
+check(indexHtml.includes("<noscript>"), "index.html missing semantic <noscript> summary");
+const swJs = fs.readFileSync(path.join(publicDir, "sw.js"), "utf8");
+check(swJs.includes("'/seo/api/'"), "sw.js must bypass /seo/api/ dynamic probes");
+const feedXml = fs.readFileSync(path.join(publicDir, "feed.xml"), "utf8");
+const rssXml = fs.readFileSync(path.join(publicDir, "rss.xml"), "utf8");
+check(feedXml.includes("<rights>"), "feed.xml missing <rights>");
+check(rssXml.includes("<copyright>"), "rss.xml missing <copyright>");
+
 // 8. Verify dist/ exists if built
 check(fs.existsSync(path.join(distDir, "index.html")), "dist/index.html missing (run npm run build first)");
 check(fs.existsSync(path.join(distDir, "_routes.json")), "dist/_routes.json missing");

@@ -5,15 +5,23 @@
     <link>https://fadhil.dev/</link>
     <description>Developer Portfolio, Pure-Rust Systems, AI Knowledge Engines, Interactive 2026-2027 Showrooms &amp; Web Applications.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 07:00:00 +0700</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0700</lastBuildDate>
     <managingEditor>fadhil@fadhil.dev (Fadhil Akbar Cariearsa)</managingEditor>
     <webMaster>fadhil@fadhil.dev (Fadhil Akbar Cariearsa)</webMaster>
+    <copyright>Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.</copyright>
     <atom:link href="https://fadhil.dev/rss.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://fadhil.dev/pwa-192x192.png</url>
       <title>fadhil.dev</title>
       <link>https://fadhil.dev/</link>
     </image>
+    <item>
+      <title>Hybrid Edge Architecture, Security Hardening &amp; 2027 Metadata</title>
+      <link>https://fadhil.dev/</link>
+      <guid isPermaLink="false">https://fadhil.dev/#release-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 00:00:00 +0700</pubDate>
+      <description>Cloudflare Workers Static Assets edge delivery paired with a hardened Pure-Rust 2024 backend, clean canonical headers, strict proprietary copyright notice, and complete machine-readable discovery feeds.</description>
+    </item>
     <item>
       <title>Unified fadhil.dev Platform &amp; Complete 2027 Discovery Architecture</title>
       <link>https://fadhil.dev/</link>

@@ -1,34 +1,40 @@
 # Cloudflare Workers Static Assets Security & Cache Headers for https://fadhil.dev
 # Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
-# Note: Rules are intentionally non-overlapping so Cloudflare never appends duplicate headers.
+# Updated: 2027-01-02
+# Note: Rules are strictly non-overlapping so Cloudflare never appends duplicate headers.
+# X-Robots-Tag is intentionally scoped to indexable HTML pages (never global /*) so
+# HTTP 404 responses cleanly honor <meta name="robots" content="noindex, follow">.
 
 /*
   X-Content-Type-Options: nosniff
-  Content-Security-Policy: frame-ancestors 'self'
+  Content-Security-Policy: object-src 'none'; base-uri 'self'; frame-ancestors 'self'
   Referrer-Policy: strict-origin-when-cross-origin
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   Permissions-Policy: geolocation=(), payment=(), usb=()
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
 /
   Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
   Link: <https://fadhil.dev/>; rel="canonical"
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
 /index.html
   Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
   Link: <https://fadhil.dev/>; rel="canonical"
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
 /seo
   Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=300, must-revalidate
   Link: <https://fadhil.dev/seo>; rel="canonical"
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
 /seo/
   Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=300, must-revalidate
   Link: <https://fadhil.dev/seo>; rel="canonical"
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
 
 /seo/api/*
   Cache-Control: no-store

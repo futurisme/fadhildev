@@ -1,6 +1,6 @@
 # Fadhil Akbar Cariearsa (fadhil.dev)
 
-> Official personal portfolio, software engineering showcase, and unified Pure-Rust web platform of Fadhil Akbar Cariearsa (`@fadhil.dev`, `Cariearsa`, `futurisme`). Canonical production domain: https://fadhil.dev/
+> Official personal portfolio, software engineering showcase, and unified Pure-Rust web platform of Fadhil Akbar Cariearsa (`@fadhil.dev`, `Cariearsa`, `futurisme`). Canonical production domain: https://fadhil.dev/ | Last Updated: 2027-01-02
 
 Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, systems tinkerer, UI/UX designer, 3D animator, and defensive cybersecurity learner from Indonesia (with interests across English, Indonesian, and Japanese engineering and visual media ecosystems).
 
@@ -68,6 +68,10 @@ Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, 
 - [Duolingo](https://www.duolingo.com/profile/MTsN3Malang)
 - [Discord](https://discord.com/users/1323914885238624298)
 - [Roblox](https://www.roblox.com/users/profile?username=therealjeff_roblox)
+
+## Access & API Boundaries
+- Public showcase & info pages are open for search indexing and reading.
+- Authenticated operational routes (`/console`, `/admin/miyamura`, `/api/compute/status`, `/roblox/api/host`, `/roblox/api/logs`) require session authentication and are tagged `noindex, nofollow`.
 
 ## Machine-Readable Discovery Files
 

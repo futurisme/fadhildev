@@ -249,6 +249,9 @@ export async function onRequest(context) {
   responseHeaders.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains; preload");
 
   const contentType = (upstreamResponse.headers.get("Content-Type") || "").toLowerCase();
+  if (upstreamResponse.status === 404 || upstreamResponse.status === 410 || upstreamResponse.status >= 500) {
+    responseHeaders.set("X-Robots-Tag", "noindex, follow");
+  }
   if (isPrivatePath(incomingUrl.pathname)) {
     responseHeaders.set("X-Robots-Tag", "noindex, nofollow");
     if (!contentType.includes("text/event-stream")) {
@@ -260,7 +263,8 @@ export async function onRequest(context) {
   }
 
   // Redact internal VPS telemetry on unauthenticated public /health probes
-  if (incomingUrl.pathname === "/health" && upstreamResponse.ok) {
+  const HEALTH_PATHS = new Set(["/health", "/console/health", "/server/3070/health", "/3070/health", "/server/health"]);
+  if (HEALTH_PATHS.has(incomingUrl.pathname) && upstreamResponse.ok) {
     return new Response(
       JSON.stringify({ ok: true, service: publicDomain, status: "up", ts: Date.now() }),
       {

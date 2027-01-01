@@ -6,7 +6,7 @@
  * Fadhil.dev Progressive Web App Service Worker (Updated: January 1, 2027)
  */
 
-const CACHE_NAME = 'fadhil-pwa-v20270102';
+const CACHE_NAME = 'fadhil-pwa-v20270103';
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',
@@ -73,7 +73,7 @@ const VPS_DYNAMIC_PREFIXES = [
   '/chat', '/scrapper', '/autonomous', '/lite',
   '/discordmobile', '/roblox', '/cards', '/ecoworld',
   '/techgame', '/game', '/conglomerate', '/admin',
-  '/hub', '/directory', '/apps', '/services', '/api/', '/health'
+  '/hub', '/directory', '/apps', '/services', '/api/', '/seo/api/', '/health'
 ];
 function isVpsDynamicPath(pathname) {
   return VPS_DYNAMIC_PREFIXES.some((prefix) => pathname === prefix || pathname.startsWith(prefix + '/') || (prefix.endsWith('/') && pathname.startsWith(prefix)));

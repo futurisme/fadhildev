@@ -34,22 +34,45 @@
     />
     <link rel="stylesheet" href="/seo/styles.css?v=20270102" />
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "WebApplication",
-        "@id": "https://fadhil.dev/seo#app",
-        "name": "SEO Inspector — fadhil.dev",
-        "url": "https://fadhil.dev/seo",
-        "applicationCategory": "DeveloperApplication",
-        "operatingSystem": "Web",
-        "image": "https://fadhil.dev/assets/directories/seo-inspector/og-preview.png",
-        "description": "Real-time Pure-Rust SEO, Edge header, Schema.org, font hygiene, and concurrent route inspector for fadhil.dev.",
-        "author": {
-          "@type": "Person",
-          "name": "Fadhil Akbar Cariearsa",
-          "url": "https://fadhil.dev/"
-        }
-      }
+{
+      "@context": "https://schema.org",
+      "@graph": [
+            {
+                  "@type": "WebApplication",
+                  "@id": "https://fadhil.dev/seo#app",
+                  "name": "SEO Inspector \u2014 fadhil.dev",
+                  "url": "https://fadhil.dev/seo",
+                  "applicationCategory": "DeveloperApplication",
+                  "operatingSystem": "Web",
+                  "image": "https://fadhil.dev/assets/directories/seo-inspector/og-preview.png",
+                  "description": "Real-time Pure-Rust SEO, Edge header, Schema.org, font hygiene, and concurrent route inspector for fadhil.dev.",
+                  "author": {
+                        "@type": "Person",
+                        "name": "Fadhil Akbar Cariearsa",
+                        "url": "https://fadhil.dev/"
+                  },
+                  "dateModified": "2027-01-02T00:00:00+07:00"
+            },
+            {
+                  "@type": "BreadcrumbList",
+                  "@id": "https://fadhil.dev/seo#breadcrumb",
+                  "itemListElement": [
+                        {
+                              "@type": "ListItem",
+                              "position": 1,
+                              "name": "Fadhil Akbar Cariearsa",
+                              "item": "https://fadhil.dev/"
+                        },
+                        {
+                              "@type": "ListItem",
+                              "position": 2,
+                              "name": "SEO Inspector",
+                              "item": "https://fadhil.dev/seo"
+                        }
+                  ]
+            }
+      ]
+}
     </script>
   </head>
   <body>

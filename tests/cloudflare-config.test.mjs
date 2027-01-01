@@ -178,3 +178,34 @@ test("public/_redirects contains zero duplicate source paths", () => {
     seen.add(src);
   }
 });
+
+test("all health aliases redact telemetry and upstream 404 sets noindex", async () => {
+  const originalFetch = globalThis.fetch;
+  globalThis.fetch = async (req) => {
+    const u = new URL(req.url);
+    if (u.pathname.endsWith("/health")) {
+      return new Response(JSON.stringify({ ok: true, vps: { secret: 1 } }), {
+        status: 200,
+        headers: { "Content-Type": "application/json" },
+      });
+    }
+    return new Response("<h1>Missing</h1>", { status: 404, headers: { "Content-Type": "text/html" } });
+  };
+  try {
+    const r1 = await onRequest({
+      request: new Request("https://fadhil.dev/server/3070/health"),
+      env: { VPS_ORIGIN: "https://cariearsa.my.id", PUBLIC_DOMAIN: "fadhil.dev" },
+    });
+    const b1 = await r1.json();
+    assert.equal(b1.vps, undefined);
+    assert.equal(b1.status, "up");
+    const r2 = await onRequest({
+      request: new Request("https://fadhil.dev/hub/missing-route"),
+      env: { VPS_ORIGIN: "https://cariearsa.my.id", PUBLIC_DOMAIN: "fadhil.dev" },
+    });
+    assert.equal(r2.status, 404);
+    assert.equal(r2.headers.get("X-Robots-Tag"), "noindex, follow");
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
