@@ -1,0 +1,178 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://fadhil.dev/</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/banners/portfolio-banner.jpg</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/banners/shareideas-banner.jpg</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/banners/mindmapmaker-banner.jpg</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/banners/flagmaker-banner.jpg</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/banners/wikipediaindonesia-banner.jpg</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/skills/html.webp</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/skills/javascript.webp</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/skills/css.webp</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/skills/typescript.webp</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/skills/luau.webp</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/skills/python.webp</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/skills/art.webp</image:loc>
+</image:image>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/images/ui/theme.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/hub</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/hub/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/server/3070</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/3070/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/carimusic</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/carimusic/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/carivideo</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/carivideo/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/animax</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/animax/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/2026</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/2026/assets/hero.jpg</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/2026/v2</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/2026/assets/hero.jpg</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/2026/game</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/2026/game/assets/bgs/01.webp</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/2026/character</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/2026/character/assets/bgs/01.webp</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/2026/verse</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/2026/assets/newyear.jpg</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/2026/apk</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/2026/assets/hero.jpg</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/chat</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/chat/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/scrapper</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/scrapper/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/autonomous</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/autonomous/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/lite</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/lite/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/discordmobile</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/discordmobile/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/roblox</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/roblox/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/cards</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/cards/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/ecoworld/</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/ecoworld/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/techgame</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/techgame/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/conglomerate</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/conglomerate/og-preview.png</image:loc>
+</image:image>
+  </url>
+  <url>
+    <loc>https://fadhil.dev/seo</loc>
+    <image:image>
+      <image:loc>https://fadhil.dev/assets/directories/seo-inspector/og-preview.png</image:loc>
+</image:image>
+  </url>
+</urlset>

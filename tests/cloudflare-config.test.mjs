@@ -1,0 +1,115 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import path from "node:path";
+import {
+  onRequest,
+  normalizeOrigin,
+  isPrivatePath,
+  getCanonicalRedirect,
+  rewriteLocation,
+  rewriteSetCookie,
+} from "../functions/[[path]].js";
+
+test("normalizeOrigin accepts https and rejects insecure public http", () => {
+  assert.equal(normalizeOrigin("https://cariearsa.my.id/").origin, "https://cariearsa.my.id");
+  assert.equal(normalizeOrigin("https://origin.fadhil.dev").origin, "https://origin.fadhil.dev");
+  assert.equal(normalizeOrigin("http://127.0.0.1:3000").origin, "http://127.0.0.1:3000");
+  assert.throws(() => normalizeOrigin("http://cariearsa.my.id"));
+});
+
+test("loop guard returns 508 when X-Izumi-Edge-Hop is already 1", async () => {
+  const req = new Request("https://fadhil.dev/api/health", {
+    headers: { "X-Izumi-Edge-Hop": "1" },
+  });
+  const res = await onRequest({ request: req, env: { VPS_ORIGIN: "https://cariearsa.my.id" } });
+  assert.equal(res.status, 508);
+});
+
+test("canonical edge redirects rewrite legacy server routes cleanly", () => {
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/3070")), { status: 301, location: "/server/3070" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/3070/api/state?x=1")), { status: 301, location: "/server/3070/api/state?x=1" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/remote")), { status: 301, location: "/server/3070" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/ecoworld")), { status: 301, location: "/ecoworld/" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/portal")), { status: 302, location: "/console" });
+  assert.equal(getCanonicalRedirect(new URL("https://fadhil.dev/server/3070")), null);
+});
+
+test("rewriteLocation maps VPS origins back to fadhil.dev without touching external URLs", () => {
+  assert.equal(
+    rewriteLocation("https://cariearsa.my.id/server/3070?ok=1", "cariearsa.my.id", "fadhil.dev"),
+    "https://fadhil.dev/server/3070?ok=1"
+  );
+  assert.equal(
+    rewriteLocation("https://origin.fadhil.dev/console", "origin.fadhil.dev", "fadhil.dev"),
+    "https://fadhil.dev/console"
+  );
+  assert.equal(
+    rewriteLocation("https://github.com/futurisme/fadhildev", "cariearsa.my.id", "fadhil.dev"),
+    "https://github.com/futurisme/fadhildev"
+  );
+});
+
+test("rewriteSetCookie rebinds origin cookie domain to fadhil.dev", () => {
+  assert.equal(
+    rewriteSetCookie("sid=abc; Path=/; Domain=.cariearsa.my.id; HttpOnly; Secure", "cariearsa.my.id", "fadhil.dev"),
+    "sid=abc; Path=/; Domain=fadhil.dev; HttpOnly; Secure"
+  );
+});
+
+test("isPrivatePath identifies protected consoles and APIs", () => {
+  assert.equal(isPrivatePath("/console"), true);
+  assert.equal(isPrivatePath("/console/api/events"), true);
+  assert.equal(isPrivatePath("/admin/miyamura"), true);
+  assert.equal(isPrivatePath("/seo/api/audit"), true);
+  assert.equal(isPrivatePath("/api/translate"), true);
+  assert.equal(isPrivatePath("/carimusic"), false);
+});
+
+test("onRequest proxies cleanly and strips hop-by-hop + rewrites redirects & cookies", async () => {
+  const originalFetch = globalThis.fetch;
+  let capturedUrl = "";
+  let capturedHop = "";
+  let capturedFwdHost = "";
+  globalThis.fetch = async (req) => {
+    capturedUrl = req.url;
+    capturedHop = req.headers.get("X-Izumi-Edge-Hop");
+    capturedFwdHost = req.headers.get("X-Forwarded-Host");
+    const h = new Headers({
+      "Content-Type": "application/json",
+      Location: "https://cariearsa.my.id/console",
+      "Access-Control-Allow-Origin": "*",
+    });
+    h.append("Set-Cookie", "sid=xyz; Path=/; Domain=cariearsa.my.id; HttpOnly; Secure");
+    return new Response(JSON.stringify({ ok: true }), { status: 302, headers: h });
+  };
+
+  try {
+    const req = new Request("https://fadhil.dev/console/api/ping?a=1", {
+      headers: { "CF-Connecting-IP": "203.0.113.5" },
+    });
+    const res = await onRequest({
+      request: req,
+      env: { VPS_ORIGIN: "https://cariearsa.my.id", PUBLIC_DOMAIN: "fadhil.dev" },
+    });
+    assert.equal(capturedUrl, "https://cariearsa.my.id/console/api/ping?a=1");
+    assert.equal(capturedHop, "1");
+    assert.equal(capturedFwdHost, "fadhil.dev");
+    assert.equal(res.status, 302);
+    assert.equal(res.headers.get("Location"), "https://fadhil.dev/console");
+    assert.equal(res.headers.get("X-Robots-Tag"), "noindex, nofollow");
+    assert.equal(res.headers.get("Cache-Control"), "no-store");
+    assert.equal(res.headers.get("Access-Control-Allow-Origin"), null);
+    assert.equal(
+      res.headers.get("Set-Cookie"),
+      "sid=xyz; Path=/; Domain=fadhil.dev; HttpOnly; Secure"
+    );
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test("public/_routes.json stays within Cloudflare 100-rule limit", () => {
+  const routes = JSON.parse(fs.readFileSync(path.join(process.cwd(), "public/_routes.json"), "utf8"));
+  assert.ok(routes.include.length + routes.exclude.length <= 100);
+});

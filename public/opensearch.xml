@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/"
+                       xmlns:moz="http://www.mozilla.org/2006/browser/search/">
+  <ShortName>fadhil.dev</ShortName>
+  <Description>Search Fadhil Akbar Cariearsa portfolio, unified Rust web apps, AI tools, media studios, and knowledge directories on fadhil.dev.</Description>
+  <InputEncoding>UTF-8</InputEncoding>
+  <OutputEncoding>UTF-8</OutputEncoding>
+  <Image width="32" height="32" type="image/png">https://fadhil.dev/favicon.png</Image>
+  <Image width="192" height="192" type="image/png">https://fadhil.dev/pwa-192x192.png</Image>
+  <Url type="text/html" method="get" template="https://fadhil.dev/hub?q={searchTerms}" />
+  <Url type="application/opensearchdescription+xml" rel="self" template="https://fadhil.dev/opensearch.xml" />
+  <moz:SearchForm>https://fadhil.dev/hub</moz:SearchForm>
+</OpenSearchDescription>

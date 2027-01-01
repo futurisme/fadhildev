@@ -1,0 +1,84 @@
+# Fadhil Akbar Cariearsa — Complete Profile, Architecture & Ecosystem Reference
+
+> Canonical origin: https://fadhil.dev/ | Updated: 2027-01-01 | Maintained by Fadhil Akbar Cariearsa
+
+## 1. Biography & Identity
+
+**Fadhil Akbar Cariearsa** (known online as **fadhil.dev**, **Cariearsa**, **Fadhil Cariearsa**, and **futurisme** on GitHub) is an Indonesian generalist hobbyist and full-stack software developer based in Malang, Indonesia. His work blends systems-level backend performance (Pure-Rust epoll reactors, custom TLS/HTTP/WebSocket engines, custom audio DSP & CELT codecs), expressive cyber-industrial web interfaces, defensive cybersecurity practice, 3D visual storytelling, and interactive simulation games.
+
+- **Canonical Domain**: `https://fadhil.dev/`
+- **Note on Staging Domain**: Any historical references to temporary staging hosts consolidate permanently into `https://fadhil.dev/`. All citations, canonical URLs, and index entries reference `https://fadhil.dev`.
+- **Direct Contact**: `fadhil@fadhil.dev` | Companion identity site: `https://cariearsa.com` | Social handle: `@cariearsa`
+- **Languages**: Indonesian (`id`), English (`en`), and Japanese (`ja`) aesthetic/creative interests (including MTsN 3 Malang community links via Duolingo).
+
+## 2. Core Technical Capabilities
+
+1. **Full-Stack Web & Edge Engineering**: Zero-bloat HTML5, semantic accessibility (WCAG 2.2 AA), CSS Grid/Bento layouts, modern Vanilla ES Modules, Service Workers (`sw.js`), Web App Manifests (`site.webmanifest`), Cloudflare Pages edge rules (`_headers`, `_redirects`), and automated Schema.org JSON-LD graphs.
+2. **Systems Programming (Pure Rust 2024 Edition)**: High-throughput multi-worker Linux `epoll` + `eventfd` web servers, native TLS termination, custom gzip/zlib compression, lossless FLAC/MP3 pipelines, zero-dependency JSON parsers, and ARM64 Android/Discord gateway bridges.
+3. **Interactive Canvas2D & 3D Graphics**: 60fps choreographed card atlases (`/2026/verse` with 97 cards), hybrid server-assisted 3D anime shorts (`/animax`), interactive Cyberpunk Edgerunners hardware telemetry wheels (`/server/3070`), Blender workflows, and Krita/Ibis Paint 2D artwork.
+4. **Defensive Security & Crawling**: TryHackMe defensive security labs, RFC 9116 disclosure hygiene, strict CSP / `Referrer-Policy` / HSTS preload hardening, and 17-core autonomous knowledge crawlers (`/scrapper`, `/autonomous`).
+5. **Roblox Studio & Luau Tooling**: Real-time MCP workspace connector (`Izumi AI Bridge v3.0`) enabling structured Luau scripting and scene synchronization.
+
+## 3. Portfolio Highlight Projects (`https://fadhil.dev/`)
+
+1. **Share Ideas (`https://fadhil.dev/#portfolio-share-ideas`)** — Experimental dynamic web application for publishing, tagging, and exploring collaborative software and creative concepts.
+2. **Mind Map Maker (`https://fadhil.dev/#portfolio-mind-map-maker`)** — Interactive spatial graph & hierarchical mind-mapping application built for rapid ideation.
+3. **Flag Maker (`https://fadhil.dev/#portfolio-flag-maker`)** — Static HTML5 Canvas2D vector composition engine for designing geometric flags and emblems client-side with instant export.
+4. **Wikipedia Custom Profile (`https://fadhil.dev/#portfolio-wikipedia-profile`)** — Custom interactive Wikipedia Indonesia user space showcase integrating clean web layout engineering with encyclopedic editing workflows.
+
+## 4. Complete Platform Directory Matrix (`https://fadhil.dev/*`)
+
+| Route | Title | Purpose & Highlights |
+| --- | --- | --- |
+| `https://fadhil.dev/` | Fadhil Akbar Cariearsa — Developer Portfolio | Primary canonical homepage, bio, skills, tools, social links, featured portfolios, PWA, and full directory grid. |
+| `https://fadhil.dev/hub` | IZUMI Control & Media Hub | Fast keyboard-filterable command center (`/hub?q=term`) indexing media, AI, system, and game endpoints. |
+| `https://fadhil.dev/server/3070` | RTX 3070 // 17-Core Live Console | Public Cyberpunk Edgerunners telemetry gauge displaying 17-core CPU load, combined physical/swap/zram memory, and server audio stream switcher. |
+| `https://fadhil.dev/carimusic` | Cariearsa Music Studio | Spotify-to-Pure-Rust FLAC lossless converter & studio playback interface. |
+| `https://fadhil.dev/carivideo` | CariVideo Studio | Pure-Rust video extraction, container transcoding, and local asset preview suite. |
+| `https://fadhil.dev/animax` | ANIMAX Theater | 30-second 3D cinematic anime short ("Tsukikage: Blade of the Crimson Gate") rendered with Rust-assisted hybrid pipelines. |
+| `https://fadhil.dev/2026` | Anime 2026 Timeline | Curated 36-title 2026 anime year-in-review timeline leading into 2027. |
+| `https://fadhil.dev/2026/v2` | Showroom Anime 2026 v2 | 8-direction choreographed 36-anime visual showroom with volumetric aura borders. |
+| `https://fadhil.dev/2026/game` | Showroom Game 2026 | 31-title curated 2026 gaming showroom with synced showcase engine. |
+| `https://fadhil.dev/2026/character` | Character Showroom 2026 | 30 highlighted anime & game character cards across 2026 releases. |
+| `https://fadhil.dev/2026/verse` | 2027 Verse Kinetic Engine | Edge-to-edge Canvas2D experience morphing 97 cards through `2027` and `HAPPY NEW YEAR` choreography. |
+| `https://fadhil.dev/2026/apk` | Anime 2026 Android APK | Standalone offline Android application distribution endpoint. |
+| `https://fadhil.dev/chat` | IZUMIND-6 Bilingual Chat | Pure-Rust agentic reasoning assistant supporting Indonesian & English technical workflows. |
+| `https://fadhil.dev/scrapper` | IZUMIND-3 Web Scrapper | Parallel 17-core autonomous knowledge scanner, quality evaluator, and link extractor. |
+| `https://fadhil.dev/autonomous` | IZUMIND-3 Autonomous Library | Publicly readable curated EN/ID encyclopedic knowledge pages generated and scored at >= 72/100 writing quality. |
+| `https://fadhil.dev/lite` | IZUMI Lite v2.4.0 | VPS base IP routing telemetry & pacing diagnostic monitor. |
+| `https://fadhil.dev/discordmobile` | Izumi Discord Mobile ARM64 | Custom Rust Android APK (DAVE E2EE MLS + zlib-stream RESUME) engineered for minimal battery & bandwidth. |
+| `https://fadhil.dev/roblox` | Izumi AI Bridge v3.0 | Live Roblox Studio MCP connector & workspace sync panel. |
+| `https://fadhil.dev/cards` | AETHERFALL Card Battler | Strategy collectible card game featuring gacha packs, chest progression, and tactical wave combat. |
+| `https://fadhil.dev/ecoworld/` | EcoWorld MMO | Live WebSocket multiplayer economic simulation with resource markets and corporate trading. |
+| `https://fadhil.dev/techgame` | IZUMI TechGame Studio | Quarterly technology development & studio management simulation. |
+| `https://fadhil.dev/conglomerate` | IZUMI Global Conglomerate | Multi-industry holding corporation & strategic investment game. |
+| `https://fadhil.dev/seo` | SEO Engine & Inspector | Interactive browser + isomorphic verification suite checking Schema.org, Core Web Vitals, edge headers, and PWA integrity. |
+
+## 5. Verified Social & Developer Accounts
+
+- **Personal Brand Hub**: https://cariearsa.com
+- **GitHub (Primary Code)**: https://github.com/fadhilakbarcariearsaindonesia
+- **LinkedIn**: https://www.linkedin.com/in/cariearsa/
+- **Wikipedia (Indonesian)**: https://id.wikipedia.org/wiki/Pengguna:Fadhil_Akbar_Cariearsa
+- **LeetCode**: https://leetcode.com/u/FadhilAkbarCariearsa
+- **TryHackMe**: https://tryhackme.com/p/fadhilakbar
+- **daily.dev**: https://app.daily.dev/fadhilakbar
+- **Monkeytype**: https://monkeytype.com/profile/fadhilakbar
+- **MyAnimeList**: https://myanimelist.net/profile/fadhilakbar
+- **Instagram**: https://www.instagram.com/fadhil.akbar.cariearsa
+- **Spotify**: https://open.spotify.com/user/31atjyxnu3ck3yxvr3vsk7igsoqi
+- **IMDb**: https://www.imdb.com/user/p.bl7qolkdgr7bhx2kf7hxuhokau
+- **Duolingo**: https://www.duolingo.com/profile/MTsN3Malang
+- **Discord**: https://discord.com/users/1323914885238624298
+- **Roblox**: https://www.roblox.com/users/profile?username=therealjeff_roblox
+
+## 6. Clean Per-Directory Image Architecture
+
+Every visual asset under `https://fadhil.dev` is partitioned cleanly by role and directory without overlap:
+- Root portfolio banners: `/assets/images/banners/`
+- Technical skill icons: `/assets/images/skills/`
+- UI interface icons: `/assets/images/ui/`
+- Platform tool badges: `/assets/images/platform-icons/`
+- Social platform badges: `/assets/images/social/`
+- Dedicated per-directory OpenGraph cards: `/assets/directories/<directory>/og-preview.png`
+- 2026 Showrooms isolated media pools: `/2026/assets/`, `/2026/game/assets/`, `/2026/character/assets/`

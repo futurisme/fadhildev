@@ -1,0 +1,11 @@
+name = "fadhildev"
+compatibility_date = "2026-12-01"
+pages_build_output_dir = "dist"
+
+[vars]
+PUBLIC_DOMAIN = "fadhil.dev"
+SITE_OWNER = "Fadhil Akbar Cariearsa"
+# Temporary VPS backend origin before DNS cutover to fadhil.dev.
+# Switch to DNS-only (grey cloud) https://origin.fadhil.dev in Cloudflare Pages
+# Environment Variables once fadhil.dev DNS is active on Cloudflare.
+VPS_ORIGIN = "https://cariearsa.my.id"

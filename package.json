@@ -1,19 +1,16 @@
 {
-  "name": "fadhil-dev-portfolio",
+  "name": "fadhil-dev",
   "private": true,
-  "version": "1.0.0",
+  "version": "2.0.0",
+  "description": "Official Cloudflare Pages frontend & VPS backend edge proxy for fadhil.dev (Fadhil Akbar Cariearsa).",
   "type": "module",
-  "scripts": {
-    "dev": "vite --port=3000 --host=0.0.0.0",
-    "build": "vite build",
-    "preview": "vite preview --port=3000 --host=0.0.0.0",
-    "clean": "rm -rf dist",
-    "lint": "node scripts/lint.mjs",
-    "test": "node --test tests/*.test.mjs",
-    "seo:report": "node scripts/seo-agent.mjs",
-    "seo:audit": "node scripts/seo-agent.mjs --strict"
+  "engines": {
+    "node": ">=20"
   },
-  "devDependencies": {
-    "vite": "^8.3.0"
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "clean": "rm -rf dist"
   }
 }

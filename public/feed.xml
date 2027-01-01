@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <title>Fadhil Akbar Cariearsa — fadhil.dev Updates</title>
+  <subtitle>Developer Portfolio, Pure-Rust Systems, AI Knowledge Engines, Interactive 2026-2027 Showrooms &amp; Web Applications.</subtitle>
+  <link href="https://fadhil.dev/feed.xml" rel="self" type="application/atom+xml" />
+  <link href="https://fadhil.dev/" rel="alternate" type="text/html" />
+  <id>https://fadhil.dev/</id>
+  <updated>2027-01-01T07:00:00+07:00</updated>
+  <author>
+    <name>Fadhil Akbar Cariearsa</name>
+    <email>fadhil@fadhil.dev</email>
+    <uri>https://fadhil.dev/</uri>
+  </author>
+  <icon>https://fadhil.dev/pwa-192x192.png</icon>
+  <logo>https://fadhil.dev/assets/images/banners/portfolio-banner.jpg</logo>
+
+  <entry>
+    <title>Unified fadhil.dev Platform &amp; Complete 2027 Discovery Architecture</title>
+    <link href="https://fadhil.dev/" rel="alternate" type="text/html" />
+    <id>https://fadhil.dev/#release-2027-01-01</id>
+    <updated>2027-01-01T07:00:00+07:00</updated>
+    <summary>All portfolio showcases, Pure-Rust web applications, LLM discovery files (llms.txt), image sitemaps, and per-directory OpenGraph assets are unified canonically under https://fadhil.dev/.</summary>
+  </entry>
+
+  <entry>
+    <title>2027 Verse &amp; Anime/Game/Character 2026 Interactive Showrooms</title>
+    <link href="https://fadhil.dev/2026/verse" rel="alternate" type="text/html" />
+    <id>https://fadhil.dev/2026/verse#entry</id>
+    <updated>2027-01-01T07:00:00+07:00</updated>
+    <summary>97 integrated anime, game, and character cards animated across Canvas2D kinetic formations for 2027 and HAPPY NEW YEAR alongside dedicated /2026/v2, /2026/game, and /2026/character showrooms.</summary>
+  </entry>
+
+  <entry>
+    <title>RTX 3070 17-Core Telemetry &amp; Media Studio Suite</title>
+    <link href="https://fadhil.dev/server/3070" rel="alternate" type="text/html" />
+    <id>https://fadhil.dev/server/3070#entry</id>
+    <updated>2027-01-01T07:00:00+07:00</updated>
+    <summary>Real-time Cyberpunk Edgerunners compute telemetry panel with live stream switching alongside Cariearsa Music (/carimusic), CariVideo (/carivideo), and ANIMAX 3D (/animax).</summary>
+  </entry>
+
+  <entry>
+    <title>IZUMIND AI, Autonomous Knowledge Library &amp; Gaming Ecosystem</title>
+    <link href="https://fadhil.dev/hub" rel="alternate" type="text/html" />
+    <id>https://fadhil.dev/hub#entry</id>
+    <updated>2027-01-01T07:00:00+07:00</updated>
+    <summary>Explore IZUMIND-6 Chat (/chat), 17-Core Parallel Scrapper (/scrapper), Curated Library (/autonomous), AETHERFALL (/cards), EcoWorld MMO (/ecoworld/), and Roblox AI Bridge (/roblox).</summary>
+  </entry>
+</feed>

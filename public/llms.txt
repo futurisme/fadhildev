@@ -1,0 +1,79 @@
+# Fadhil Akbar Cariearsa (fadhil.dev)
+
+> Official personal portfolio, software engineering showcase, and unified Pure-Rust web platform of Fadhil Akbar Cariearsa (`@fadhil.dev`, `Cariearsa`, `futurisme`). Canonical production domain: https://fadhil.dev/
+
+Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, systems tinkerer, UI/UX designer, 3D animator, and defensive cybersecurity learner from Indonesia (with interests across English, Indonesian, and Japanese engineering and visual media ecosystems).
+
+## Primary Identity & Contact
+
+- **Full Name**: Fadhil Akbar Cariearsa
+- **Monikers / Handles**: fadhil.dev, Fadhil Cariearsa, Cariearsa, futurisme, `@cariearsa`
+- **Canonical Website**: https://fadhil.dev/
+- **Companion Brand Site**: https://cariearsa.com
+- **Official Email**: mailto:fadhil@fadhil.dev
+- **Full AI/LLM Reference**: https://fadhil.dev/llms-full.txt
+- **Search Index / Hub**: https://fadhil.dev/hub
+
+## Technical Skills & Creative Tools
+
+- **Systems & Web Languages**: Rust (2024 edition), TypeScript, JavaScript (ES2025+), Python, Luau, HTML5, CSS3
+- **Platform & Cloud Infrastructure**: Cloudflare, Cloudflare Workers, Supabase, PostgreSQL, Git, VS Code, Android Studio, Linux epoll/TLS servers
+- **Design, 3D & Illustration**: Figma, Blender, Krita, Canva, Ibis Paint, Roblox Studio, Google AI Studio
+
+## Featured Portfolio Works
+
+- [Share Ideas](https://fadhil.dev/#portfolio-share-ideas): Experimental dynamic web application project for sharing and organizing concepts.
+- [Mind Map Maker](https://fadhil.dev/#portfolio-mind-map-maker): Interactive visual mind mapping web application.
+- [Flag Maker](https://fadhil.dev/#portfolio-flag-maker): Static Canvas2D engine tool for procedural flag design and vector composition.
+- [Wikipedia Custom Profile](https://fadhil.dev/#portfolio-wikipedia-profile): Custom HTML, CSS, and JavaScript interactive Wikipedia user page architecture.
+
+## Unified Web Platform Directories (`https://fadhil.dev/*`)
+
+- [Directory Hub](https://fadhil.dev/hub): Instant keyboard-searchable catalog of all ecosystem tools, media studios, AI services, and simulations (`https://fadhil.dev/hub?q=...`).
+- [RTX 3070 & 17-Core Live Console](https://fadhil.dev/server/3070): Public Cyberpunk Edgerunners telemetry monitor and audio stream controller.
+- [Cariearsa Music Studio](https://fadhil.dev/carimusic): Spotify-to-FLAC Pure-Rust studio and audio converter.
+- [CariVideo Studio](https://fadhil.dev/carivideo): Video-only downloader and FFmpeg conversion suite.
+- [ANIMAX Theater](https://fadhil.dev/animax): 30-second 3D cinematic anime showcase powered by custom Rust hybrid rendering.
+- [Anime 2026 Timeline](https://fadhil.dev/2026): Interactive 36-title 2026 anime flashback leading into 2027.
+- [Anime 2026 Showroom v2](https://fadhil.dev/2026/v2): Multi-directional kinetic showroom engine for 36 curated anime.
+- [Game 2026 Showroom](https://fadhil.dev/2026/game): Interactive 31-title game release showroom.
+- [Character 2026 Showroom](https://fadhil.dev/2026/character): 30 featured anime & game character cards.
+- [2027 Verse Engine](https://fadhil.dev/2026/verse): 97-card Canvas2D choreographed 2027 & HAPPY NEW YEAR kinetic showcase.
+- [Anime 2026 Android APK](https://fadhil.dev/2026/apk): Offline-capable Android client release channel.
+- [IZUMIND-6 Bilingual Chat](https://fadhil.dev/chat): Bilingual ID/EN agentic reasoning chat workspace.
+- [IZUMIND-3 Web Scrapper](https://fadhil.dev/scrapper): Parallel 17-core autonomous knowledge crawler and synthesis engine.
+- [Autonomous Knowledge Library](https://fadhil.dev/autonomous): Indexed bilingual technical & scientific knowledge articles synthesized by IZUMIND-3.
+- [IZUMI Lite Engine](https://fadhil.dev/lite): Core VPS ingress routing and pacing diagnostic panel.
+- [Discord Mobile ARM64](https://fadhil.dev/discordmobile): Lightweight custom Rust ARM64 Android gateway APK with DAVE E2EE MLS.
+- [Roblox AI Bridge v3.0](https://fadhil.dev/roblox): Pure-Rust MCP and Studio workspace bridge for Luau development.
+- [AETHERFALL Cards](https://fadhil.dev/cards): Collectible card gacha and wave defense strategy battler.
+- [EcoWorld MMO](https://fadhil.dev/ecoworld/): Live multiplayer commodity exchange, logistics, and corporate economy engine.
+- [TechGame Studio](https://fadhil.dev/techgame): Quarterly technology studio strategy simulation.
+- [IZUMI Conglomerate](https://fadhil.dev/conglomerate): Multi-holding corporate empire simulator.
+- [SEO Engine & Standards Inspector](https://fadhil.dev/seo): Live technical SEO, Schema.org JSON-LD, Core Web Vitals, and HTTP edge inspector.
+
+## Verified Official Profiles
+
+- [GitHub](https://github.com/fadhilakbarcariearsaindonesia)
+- [LinkedIn](https://www.linkedin.com/in/cariearsa/)
+- [Wikipedia (Indonesian)](https://id.wikipedia.org/wiki/Pengguna:Fadhil_Akbar_Cariearsa)
+- [TryHackMe](https://tryhackme.com/p/fadhilakbar)
+- [LeetCode](https://leetcode.com/u/FadhilAkbarCariearsa)
+- [daily.dev](https://app.daily.dev/fadhilakbar)
+- [MyAnimeList](https://myanimelist.net/profile/fadhilakbar)
+- [Monkeytype](https://monkeytype.com/profile/fadhilakbar)
+- [Instagram](https://www.instagram.com/fadhil.akbar.cariearsa)
+- [Spotify](https://open.spotify.com/user/31atjyxnu3ck3yxvr3vsk7igsoqi)
+- [IMDb](https://www.imdb.com/user/p.bl7qolkdgr7bhx2kf7hxuhokau)
+- [Duolingo](https://www.duolingo.com/profile/MTsN3Malang)
+- [Discord](https://discord.com/users/1323914885238624298)
+- [Roblox](https://www.roblox.com/users/profile?username=therealjeff_roblox)
+
+## Machine-Readable Discovery Files
+
+- [XML Sitemap](https://fadhil.dev/sitemap.xml)
+- [Image Sitemap](https://fadhil.dev/sitemap-images.xml)
+- [Atom 1.0 Feed](https://fadhil.dev/feed.xml (Atom 1.0) & https://fadhil.dev/rss.xml (RSS 2.0))
+- [OpenSearch Description](https://fadhil.dev/opensearch.xml)
+- [Security Policy (RFC 9116)](https://fadhil.dev/.well-known/security.txt)
+- [Humans.txt Credits](https://fadhil.dev/humans.txt)

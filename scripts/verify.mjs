@@ -1,0 +1,109 @@
+import fs from "node:fs";
+import path from "node:path";
+
+const rootDir = process.cwd();
+const publicDir = path.join(rootDir, "public");
+const distDir = path.join(rootDir, "dist");
+const errors = [];
+
+function check(cond, msg) {
+  if (!cond) errors.push(msg);
+}
+
+// 1. Verify JSON files parse cleanly
+for (const rel of [
+  "package.json",
+  "metadata.json",
+  "public/_routes.json",
+  "public/site.webmanifest",
+]) {
+  try {
+    JSON.parse(fs.readFileSync(path.join(rootDir, rel), "utf8"));
+  } catch (err) {
+    errors.push(`Invalid JSON in ${rel}: ${err.message}`);
+  }
+}
+
+// 2. Verify Cloudflare Pages _routes.json limits & coverage
+const routes = JSON.parse(fs.readFileSync(path.join(publicDir, "_routes.json"), "utf8"));
+check(routes.version === 1, "_routes.json version must be 1");
+check(Array.isArray(routes.include) && routes.include.length > 0, "_routes.json include must be non-empty");
+check(Array.isArray(routes.exclude), "_routes.json exclude must be an array");
+const totalRules = (routes.include?.length || 0) + (routes.exclude?.length || 0);
+check(totalRules <= 100, `_routes.json rule count ${totalRules} exceeds Cloudflare limit of 100`);
+for (const requiredPrefix of ["/api/*", "/seo/api/*", "/console/*", "/server/*", "/carimusic/*", "/carivideo/*", "/2026/*"]) {
+  check(routes.include.includes(requiredPrefix), `_routes.json missing include rule: ${requiredPrefix}`);
+}
+
+// 3. Verify _headers does NOT set wildcard CORS under global /*
+const headersText = fs.readFileSync(path.join(publicDir, "_headers"), "utf8");
+const globalBlockMatch = headersText.match(/^\/\*\r?\n((?:[ \t].*(?:\r?\n|$))+)/m);
+check(Boolean(globalBlockMatch), "_headers missing global /* block");
+if (globalBlockMatch) {
+  check(
+    !/Access-Control-Allow-Origin\s*:\s*\*/i.test(globalBlockMatch[1]),
+    "_headers must NOT expose Access-Control-Allow-Origin: * globally under /*"
+  );
+  check(/Strict-Transport-Security/i.test(globalBlockMatch[1]), "_headers missing HSTS under /*");
+  check(/X-Content-Type-Options:\s*nosniff/i.test(globalBlockMatch[1]), "_headers missing nosniff under /*");
+}
+
+// 4. Verify zero staging domain or secret leaks in public/
+const TEXT_EXTS = new Set([".html", ".css", ".js", ".mjs", ".json", ".xml", ".txt", ".md", ".svg", ".webmanifest"]);
+const FORBIDDEN_PATTERNS = [
+  { name: "staging domain cariearsa.my.id", re: /cariearsa\.my\.id/i },
+  { name: "raw VPS IP", re: /217\.216\.146\.9/ },
+  { name: "GitHub PAT token", re: /github_pat_[A-Za-z0-9_]+/ },
+  { name: "Private key header", re: /BEGIN [A-Z ]*PRIVATE KEY/ },
+];
+
+function scanDir(dir) {
+  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) {
+      scanDir(full);
+    } else if (entry.isFile()) {
+      const ext = path.extname(entry.name).toLowerCase();
+      if (!TEXT_EXTS.has(ext) && entry.name !== "_headers" && entry.name !== "_redirects") continue;
+      const content = fs.readFileSync(full, "utf8");
+      const rel = path.relative(rootDir, full);
+      for (const pat of FORBIDDEN_PATTERNS) {
+        if (pat.re.test(content)) {
+          errors.push(`Forbidden ${pat.name} found in ${rel}`);
+        }
+      }
+    }
+  }
+}
+scanDir(publicDir);
+
+// 5. Verify authoritative branding & canonicals
+const indexHtml = fs.readFileSync(path.join(publicDir, "index.html"), "utf8");
+check(indexHtml.includes("Fadhil Akbar Cariearsa"), "index.html missing Fadhil Akbar Cariearsa");
+check(indexHtml.includes('href="https://fadhil.dev/"'), "index.html missing canonical https://fadhil.dev/");
+const sitemapXml = fs.readFileSync(path.join(publicDir, "sitemap.xml"), "utf8");
+check(sitemapXml.includes("<loc>https://fadhil.dev/</loc>"), "sitemap.xml missing root loc");
+check(!sitemapXml.includes("cariearsa.my.id"), "sitemap.xml contains staging domain");
+
+// 6. Verify XML declaration & basic well-formedness markers
+for (const xmlFile of ["sitemap.xml", "sitemap-images.xml", "feed.xml", "rss.xml", "opensearch.xml", "browserconfig.xml"]) {
+  const xml = fs.readFileSync(path.join(publicDir, xmlFile), "utf8").trim();
+  check(xml.startsWith("<?xml") || xml.startsWith("<"), `Malformed XML start in ${xmlFile}`);
+}
+
+// 7. Verify 2026 static assets copied properly
+check(fs.existsSync(path.join(publicDir, "2026/assets/hero.jpg")), "Missing 2026/assets/hero.jpg");
+check(fs.existsSync(path.join(publicDir, "2026/assets/newyear.jpg")), "Missing 2026/assets/newyear.jpg");
+check(fs.existsSync(path.join(publicDir, "2026/game/assets/bgs")), "Missing 2026/game/assets/bgs");
+check(fs.existsSync(path.join(publicDir, "2026/character/assets/bgs")), "Missing 2026/character/assets/bgs");
+
+// 8. Verify dist/ exists if built
+check(fs.existsSync(path.join(distDir, "index.html")), "dist/index.html missing (run npm run build first)");
+check(fs.existsSync(path.join(distDir, "_routes.json")), "dist/_routes.json missing");
+
+if (errors.length > 0) {
+  console.error("VERIFY_FAILED:\n" + errors.map((e) => "  - " + e).join("\n"));
+  process.exit(1);
+}
+
+console.log(`VERIFY_OK routes=${totalRules}/100 public_leaks=0 branding=fadhil.dev owner="Fadhil Akbar Cariearsa"`);

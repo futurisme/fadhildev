@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>SEO Inspector — fadhil.dev</title>
+    <meta
+      name="description"
+      content="Real-time Pure-Rust SEO, Edge header, Schema.org, font hygiene, and concurrent route inspector for fadhil.dev."
+    />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#06060a" />
+    <link rel="canonical" href="https://fadhil.dev/seo" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="fadhil.dev" />
+    <meta property="og:title" content="SEO Inspector — fadhil.dev" />
+    <meta property="og:description" content="Real-time Pure-Rust SEO, Edge header, Schema.org, font hygiene, and concurrent route inspector for fadhil.dev." />
+    <meta property="og:url" content="https://fadhil.dev/seo" />
+    <meta property="og:image" content="https://fadhil.dev/assets/directories/seo-inspector/og-preview.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="SEO Inspector — fadhil.dev" />
+    <meta name="twitter:description" content="Real-time Pure-Rust SEO, Edge header, Schema.org, font hygiene, and concurrent route inspector for fadhil.dev." />
+    <meta name="twitter:image" content="https://fadhil.dev/assets/directories/seo-inspector/og-preview.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/seo/styles.css?v=20270102" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "@id": "https://fadhil.dev/seo#app",
+        "name": "SEO Inspector — fadhil.dev",
+        "url": "https://fadhil.dev/seo",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Web",
+        "image": "https://fadhil.dev/assets/directories/seo-inspector/og-preview.png",
+        "description": "Real-time Pure-Rust SEO, Edge header, Schema.org, font hygiene, and concurrent route inspector for fadhil.dev.",
+        "author": {
+          "@type": "Person",
+          "name": "Fadhil Akbar Cariearsa",
+          "url": "https://fadhil.dev/"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#overview">Skip to content</a>
+
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="fadhil.dev Home">
+        <span class="brand-accent">SEO</span><span class="brand-sep">/</span><span class="brand-host">FADHIL.DEV</span>
+      </a>
+      <nav class="topnav" aria-label="Inspector sections">
+        <a href="#overview">Overview</a>
+        <a href="#checks">Checks</a>
+        <a href="#routes">Routes</a>
+        <a href="#probe">Probe</a>
+      </nav>
+      <button id="btn-rescan" type="button" class="btn-primary">Rescan</button>
+    </header>
+
+    <main class="shell">
+      <section id="overview" class="intro-row" aria-label="SEO Inspector summary">
+        <div class="title-block">
+          <h1 class="page-title">SEO Inspector</h1>
+          <span id="meta-line" class="meta-line">fadhil.dev &middot; Loading&hellip;</span>
+        </div>
+        <button id="btn-export" type="button" class="btn-ghost">Export JSON</button>
+      </section>
+
+      <section class="kpi-grid" aria-label="Key metrics">
+        <div class="kpi-cell">
+          <span class="kpi-label">Score</span>
+          <div class="kpi-val-row">
+            <span id="kpi-score" class="kpi-val kpi-yellow">--</span>
+            <span class="kpi-unit">/100</span>
+          </div>
+          <span id="kpi-score-sub" class="kpi-sub">Weighted audit</span>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-label">Grade</span>
+          <div class="kpi-val-row">
+            <span id="kpi-grade" class="kpi-val">--</span>
+          </div>
+          <span id="kpi-eligible" class="kpi-sub">Checking</span>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-label">Checks</span>
+          <div class="kpi-val-row">
+            <span id="kpi-checks" class="kpi-val">--</span>
+          </div>
+          <span id="kpi-breakdown" class="kpi-sub">0 warn &middot; 0 fail</span>
+        </div>
+        <div class="kpi-cell">
+          <span class="kpi-label">Latency</span>
+          <div class="kpi-val-row">
+            <span id="kpi-latency" class="kpi-val kpi-cyan">--</span>
+            <span class="kpi-unit">ms</span>
+          </div>
+          <span id="kpi-routes-sub" class="kpi-sub">Routes &amp; audit</span>
+        </div>
+      </section>
+
+      <section class="panel" aria-labelledby="domains-title">
+        <div class="panel-head">
+          <h2 id="domains-title" class="panel-title">Domains</h2>
+          <button id="btn-clear-domain" type="button" class="link-btn" hidden>Show all</button>
+        </div>
+        <div id="domains-grid" class="domains-grid">
+          <div class="empty-line">Scanning&hellip;</div>
+        </div>
+      </section>
+
+      <section id="checks" class="panel" aria-labelledby="checks-title">
+        <div class="panel-head panel-head-wrap">
+          <h2 id="checks-title" class="panel-title">Checks</h2>
+          <div class="toolbar">
+            <div class="seg" role="tablist" aria-label="Filter checks by status">
+              <button type="button" class="seg-btn is-active" data-status="ALL">All</button>
+              <button type="button" class="seg-btn" data-status="FAIL">Fail</button>
+              <button type="button" class="seg-btn" data-status="WARN">Warn</button>
+              <button type="button" class="seg-btn" data-status="PASS">Pass</button>
+            </div>
+            <label class="sr-only" for="check-search">Search checks</label>
+            <input id="check-search" type="search" class="input" placeholder="Search ID or label" autocomplete="off" />
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="checks-table">
+            <thead>
+              <tr>
+                <th>Status</th>
+                <th>ID</th>
+                <th>Check</th>
+                <th>Measured</th>
+                <th class="num">Pts</th>
+              </tr>
+            </thead>
+            <tbody id="checks-tbody">
+              <tr><td colspan="5" class="empty-line">Running audit&hellip;</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="routes" class="panel" aria-labelledby="routes-title">
+        <div class="panel-head panel-head-wrap">
+          <div class="title-inline">
+            <h2 id="routes-title" class="panel-title">Routes</h2>
+            <span id="routes-meta" class="meta-line">--</span>
+          </div>
+          <div class="seg" role="tablist" aria-label="Filter routes by group">
+            <button type="button" class="seg-btn is-active" data-rgroup="all">All</button>
+            <button type="button" class="seg-btn" data-rgroup="page">Pages</button>
+            <button type="button" class="seg-btn" data-rgroup="feed">Feeds</button>
+            <button type="button" class="seg-btn" data-rgroup="discovery">Discovery</button>
+            <button type="button" class="seg-btn" data-rgroup="private">Private</button>
+            <button type="button" class="seg-btn" data-rgroup="issues">Issues</button>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="routes-table">
+            <thead>
+              <tr>
+                <th>Route</th>
+                <th class="num">Code</th>
+                <th class="num">TTFB</th>
+                <th class="num">Size</th>
+                <th class="num">H1</th>
+                <th>Canon</th>
+                <th>LD</th>
+                <th>Robots</th>
+              </tr>
+            </thead>
+            <tbody id="routes-tbody">
+              <tr><td colspan="8" class="empty-line">Probing routes&hellip;</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="probe" class="panel" aria-labelledby="probe-title">
+        <div class="panel-head panel-head-wrap">
+          <h2 id="probe-title" class="panel-title">Live Probe</h2>
+          <div class="quick-paths">
+            <button type="button" class="qbtn" data-path="/">/</button>
+            <button type="button" class="qbtn" data-path="/2026">/2026</button>
+            <button type="button" class="qbtn" data-path="/server/3070">/server/3070</button>
+            <button type="button" class="qbtn" data-path="/ecoworld/">/ecoworld/</button>
+            <button type="button" class="qbtn" data-path="/sitemap.xml">/sitemap.xml</button>
+          </div>
+        </div>
+        <form id="probe-form" class="probe-form">
+          <label class="sr-only" for="probe-input">Relative route path</label>
+          <input id="probe-input" type="text" class="input input-mono" value="/" placeholder="/route" autocomplete="off" spellcheck="false" />
+          <button type="submit" class="btn-primary">Probe</button>
+        </form>
+        <div id="probe-result" class="probe-result">
+          <div class="empty-line">Select a route or run Probe</div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>&copy; 2027 Fadhil Akbar Cariearsa</span>
+      <nav aria-label="Footer links">
+        <a href="/">Home</a>
+        <a href="/hub">Hub</a>
+        <a href="/sitemap.xml">Sitemap</a>
+        <a href="/llms.txt">llms.txt</a>
+      </nav>
+    </footer>
+
+    <script type="module" src="/seo/app.js?v=20270101"></script>
+  </body>
+</html>

@@ -1,0 +1,173 @@
+# Cloudflare Pages & Edge Security Headers for https://fadhil.dev (Updated: 2027-01-01)
+# Note: Access-Control-Allow-Origin is scoped strictly to public static assets & feeds,
+# never globally under /*, so authenticated proxied routes remain protected.
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  Permissions-Policy: geolocation=(), payment=(), usb=()
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+  Link: <https://fadhil.dev/>; rel="canonical"
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+  Link: <https://fadhil.dev/>; rel="canonical"
+
+/seo
+  Cache-Control: public, max-age=300, must-revalidate
+  Link: <https://fadhil.dev/seo>; rel="canonical"
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+
+/seo/
+  Cache-Control: public, max-age=300, must-revalidate
+  Link: <https://fadhil.dev/seo>; rel="canonical"
+  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+
+/seo/api/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/console
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/console/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/admin/miyamura
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/admin/miyamura/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/404.html
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Robots-Tag: noindex, follow
+
+/404
+  Cache-Control: public, max-age=0, must-revalidate
+  X-Robots-Tag: noindex, follow
+
+/app/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/seo/app.js
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/seo/styles.css
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/tools/*
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/2026/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/2026/game/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/2026/character/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/*.avif
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/*.png
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/*.jpg
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/*.svg
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/*.ico
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/site.webmanifest
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/manifest+json; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/sitemap.xml
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/sitemap-images.xml
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/opensearch.xml
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/opensearchdescription+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/feed.xml
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/atom+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/rss.xml
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/rss+xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/browserconfig.xml
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/xml; charset=utf-8
+
+/robots.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/humans.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/.well-known/security.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/plain; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/llms.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/llms-full.txt
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: text/markdown; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/sw.js
+  Cache-Control: public, max-age=0, must-revalidate
+  Service-Worker-Allowed: /
+  Content-Type: application/javascript; charset=utf-8

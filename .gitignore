@@ -1,12 +1,13 @@
 node_modules/
-build/
 dist/
+.wrangler/
 coverage/
 .DS_Store
 *.log
 .env*
 !.env.example
+*.enc
+*.key
+vault*
 .playwright-cli/
 .aistudio/
-public/assets/aistudio/
-bun.lock

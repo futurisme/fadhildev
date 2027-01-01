@@ -1,6 +1,7 @@
 {
-  "name": "Fadhil Akbar Cariearsa - Developer Portfolio",
-  "description": "Official portfolio of Fadhil Akbar Cariearsa showcasing software development projects, interactive web applications, technical skills, and core tools.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "name": "fadhil.dev — Fadhil Akbar Cariearsa",
+  "description": "Official developer portfolio, SEO Inspector, and Cloudflare Pages edge frontend connected to the fadhil.dev VPS backend.",
+  "url": "https://fadhil.dev/",
+  "author": "Fadhil Akbar Cariearsa",
+  "updated": "2027-01-01"
 }

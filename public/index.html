@@ -1,0 +1,1420 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>Fadhil Akbar Cariearsa - Developer Portfolio</title>
+    <meta
+      name="description"
+      content="Official portfolio of Fadhil Akbar Cariearsa showcasing software development projects, interactive web applications, technical skills, and core tools."
+    />
+    <meta name="author" content="Fadhil Akbar Cariearsa" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="theme-color" content="#05060A" />
+    <meta name="msapplication-config" content="/browserconfig.xml" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="Fadhil Dev" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+    <!-- Canonical & Hreflang Links -->
+    <link rel="canonical" href="https://fadhil.dev/" />
+    <link rel="alternate" hreflang="x-default" href="https://fadhil.dev/" />
+    <link rel="alternate" hreflang="en" href="https://fadhil.dev/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/atom+xml" title="Fadhil Dev Atom Feed" href="https://fadhil.dev/feed.xml" />
+    <link rel="alternate" type="application/rss+xml" title="Fadhil Dev RSS Feed" href="https://fadhil.dev/rss.xml" />
+    <link rel="search" type="application/opensearchdescription+xml" title="Search fadhil.dev Hub" href="https://fadhil.dev/opensearch.xml" />
+    <link rel="author" href="https://fadhil.dev/humans.txt" />
+    <link rel="alternate" type="text/markdown" title="LLMs Context" href="https://fadhil.dev/llms.txt" />
+
+    <!-- Inline theme setup to prevent FOUC / CLS -->
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem('portfolio-theme');
+          if (t === 'light') {
+            document.documentElement.setAttribute('data-theme', 'light');
+          } else {
+            document.documentElement.setAttribute('data-theme', 'dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <!-- OpenGraph Metadata -->
+    <meta property="og:site_name" content="Fadhil Akbar Cariearsa - Developer Portfolio" />
+    <meta property="og:type" content="profile" />
+    <meta property="profile:first_name" content="Fadhil Akbar" />
+    <meta property="profile:last_name" content="Cariearsa" />
+    <meta property="profile:username" content="fadhilakbar" />
+    <meta property="og:url" content="https://fadhil.dev/" />
+    <meta property="og:title" content="Fadhil Akbar Cariearsa - Developer Portfolio" />
+    <meta
+      property="og:description"
+      content="Official portfolio of Fadhil Akbar Cariearsa showcasing software development projects, interactive web applications, technical skills, and core tools."
+    />
+    <meta property="og:updated_time" content="2027-01-01T07:00:00+07:00" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="id_ID" />
+    <meta property="og:locale:alternate" content="ja_JP" />
+    <meta property="og:image" content="https://fadhil.dev/assets/images/banners/portfolio-banner.jpg" />
+    <meta property="og:image:secure_url" content="https://fadhil.dev/assets/images/banners/portfolio-banner.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1588" />
+    <meta property="og:image:height" content="900" />
+    <meta property="og:image:alt" content="Fadhil Akbar Cariearsa - Developer Portfolio Preview" />
+
+    <!-- Twitter / X Card Metadata -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@cariearsa" />
+    <meta name="twitter:creator" content="@cariearsa" />
+    <meta name="twitter:title" content="Fadhil Akbar Cariearsa - Developer Portfolio" />
+    <meta
+      name="twitter:description"
+      content="Official portfolio of Fadhil Akbar Cariearsa showcasing software development projects, interactive web applications, technical skills, and core tools."
+    />
+    <meta name="twitter:image" content="https://fadhil.dev/assets/images/banners/portfolio-banner.jpg" />
+    <meta name="twitter:image:alt" content="Fadhil Akbar Cariearsa - Developer Portfolio Preview" />
+
+    <!-- Structured Data (Schema.org JSON-LD - Updated: January 1, 2027) -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://fadhil.dev/#website",
+            "url": "https://fadhil.dev/",
+            "name": "Fadhil Akbar Cariearsa - Developer Portfolio",
+            "description": "Official portfolio of Fadhil Akbar Cariearsa showcasing software development projects, interactive web applications, technical skills, and core tools.",
+            "datePublished": "2026-01-01T00:00:00+07:00",
+            "dateModified": "2027-01-01T07:00:00+07:00",
+            "inLanguage": ["en", "id", "ja"],
+            "publisher": {
+              "@id": "https://fadhil.dev/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://fadhil.dev/#person",
+            "name": "Fadhil Akbar Cariearsa",
+            "alternateName": ["Fadhil Cariearsa", "fadhil.dev", "futurisme", "Cariearsa"],
+            "url": "https://fadhil.dev/",
+            "email": "mailto:fadhil@fadhil.dev",
+            "description": "Generalist hobbyist and software developer exploring full-stack web engineering, UI/UX design, 3D animation, defensive security, and 2D illustration.",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://fadhil.dev/assets/images/banners/portfolio-banner.jpg",
+              "width": 1588,
+              "height": 900
+            },
+            "jobTitle": "Full-Stack Developer & Generalist Hobbyist",
+            "knowsAbout": [
+              "Full-Stack Web Development",
+              "TypeScript",
+              "JavaScript",
+              "Python",
+              "Luau",
+              "HTML5",
+              "CSS3",
+              "UI/UX Design",
+              "Cybersecurity & Defensive Security",
+              "3D Animation & Art",
+              "Rust (Pure-Rust Low-Level Systems)",
+              "OpenGL ES 3.0 & GLSL ES 3.00",
+              "Android ARM64 Native Development",
+              "HTTP/TLS & Edge Web Architecture"
+            ],
+            "sameAs": [
+              "https://cariearsa.com",
+              "https://github.com/fadhilakbarcariearsaindonesia",
+              "https://www.linkedin.com/in/cariearsa/",
+              "https://leetcode.com/u/FadhilAkbarCariearsa",
+              "https://open.spotify.com/user/31atjyxnu3ck3yxvr3vsk7igsoqi",
+              "https://monkeytype.com/profile/fadhilakbar",
+              "https://www.instagram.com/fadhil.akbar.cariearsa",
+              "https://tryhackme.com/p/fadhilakbar",
+              "https://discord.com/users/1323914885238624298",
+              "https://www.duolingo.com/profile/MTsN3Malang",
+              "https://www.imdb.com/user/p.bl7qolkdgr7bhx2kf7hxuhokau",
+              "https://id.wikipedia.org/wiki/Pengguna:Fadhil_Akbar_Cariearsa",
+              "https://myanimelist.net/profile/fadhilakbar",
+              "https://app.daily.dev/fadhilakbar",
+              "https://www.roblox.com/users/profile?username=therealjeff_roblox"
+            ]
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://fadhil.dev/#profilepage",
+            "url": "https://fadhil.dev/",
+            "name": "Fadhil Akbar Cariearsa - Developer Portfolio",
+            "dateCreated": "2026-01-01T00:00:00+07:00",
+            "dateModified": "2027-01-01T07:00:00+07:00",
+            "isPartOf": {
+              "@id": "https://fadhil.dev/#website"
+            },
+            "about": {
+              "@id": "https://fadhil.dev/#person"
+            },
+            "mainEntity": {
+              "@id": "https://fadhil.dev/#person"
+            },
+            "hasPart": {
+              "@id": "https://fadhil.dev/#portfolio-list"
+            }
+          },
+          {
+            "@type": "ItemList",
+            "@id": "https://fadhil.dev/#portfolio-list",
+            "name": "Featured Learning Portfolios",
+            "numberOfItems": 4,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Share Ideas",
+                  "description": "Experimental dynamic web application project from the Featured Learning Portfolios.",
+                  "genre": "Experimental Dynamic Web App",
+                  "url": "https://fadhil.dev/#portfolio-share-ideas",
+                  "image": "https://fadhil.dev/assets/images/banners/shareideas-banner.jpg",
+                  "author": { "@id": "https://fadhil.dev/#person" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Mind Map Maker",
+                  "description": "Experimental dynamic mind mapping web application project from the Featured Learning Portfolios.",
+                  "genre": "Experimental Dynamic Web App",
+                  "url": "https://fadhil.dev/#portfolio-mind-map-maker",
+                  "image": "https://fadhil.dev/assets/images/banners/mindmapmaker-banner.jpg",
+                  "author": { "@id": "https://fadhil.dev/#person" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Flag Maker",
+                  "description": "Static canvas engine flag design tool from the Featured Learning Portfolios.",
+                  "genre": "Static Canvas Engine Tool",
+                  "url": "https://fadhil.dev/#portfolio-flag-maker",
+                  "image": "https://fadhil.dev/assets/images/banners/flagmaker-banner.jpg",
+                  "author": { "@id": "https://fadhil.dev/#person" }
+                }
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "item": {
+                  "@type": "CreativeWork",
+                  "name": "Wikipedia Custom Profile",
+                  "description": "Custom HTML, CSS, and JavaScript Wikipedia profile showcase from the Featured Learning Portfolios.",
+                  "genre": "Custom HTML, CSS, JS Profile",
+                  "url": "https://fadhil.dev/#portfolio-wikipedia-profile",
+                  "image": "https://fadhil.dev/assets/images/banners/wikipediaindonesia-banner.jpg",
+                  "author": { "@id": "https://fadhil.dev/#person" }
+                }
+              }
+            ]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://fadhil.dev/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://fadhil.dev/"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <!-- Icons & PWA Manifest -->
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon.png" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="192x192" href="/pwa-192x192.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+
+    <!-- Fonts & Critical Asset Preconnects -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@500..700&display=swap&text=%E3%80%81%E3%80%82%E3%81%82%E3%81%8A%E3%81%8B%E3%81%8C%E3%81%97%E3%81%99%E3%81%9B%E3%81%A4%E3%81%A6%E3%81%A7%E3%81%A8%E3%81%AA%E3%81%AB%E3%81%AF%E3%81%B3%E3%81%BE%E3%82%84%E3%82%88%E3%82%8A%E3%82%92%E3%82%93%E3%82%A1%E3%82%A2%E3%82%A3%E3%82%A4%E3%82%A7%E3%82%A9%E3%82%AA%E3%82%AD%E3%82%B5%E3%82%B6%E3%82%B7%E3%82%B8%E3%82%B9%E3%82%BB%E3%83%86%E3%83%87%E3%83%88%E3%83%8B%E3%83%8D%E3%83%90%E3%83%95%E3%83%9A%E3%83%9D%E3%83%A1%E3%83%A3%E3%83%A5%E3%83%A7%E3%83%A9%E3%83%AA%E3%83%AB%E3%83%B3%E3%83%BC%E4%BA%BA%E5%80%8B%E5%91%B3%E5%97%9C%E5%A5%BD%E5%AE%B6%E5%B0%82%E5%BE%A1%E5%BF%83%E6%84%9B%E6%8C%81%E6%97%A5%E6%9C%AC%E6%A5%AD%E7%99%BA%E7%9A%84%E7%A9%B6%E7%B2%8B%E7%B4%94%E8%80%85%E8%A6%8B%E8%AA%9E%E8%B6%A3%E8%BF%BD%E9%96%80%E9%96%8B%E9%96%A2%E9%98%B2%EF%BC%88%EF%BC%89" rel="stylesheet" />
+
+    <link rel="preload" as="image" href="/assets/images/banners/portfolio-banner.avif" type="image/avif" fetchpriority="high" />
+
+    <link rel="stylesheet" href="/app/styles.css?v=20270102" />
+  </head>
+  <body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <div class="cyber-marquee" aria-label="Cyber Billboard Ticker">
+      <div class="marquee-track">
+        <span class="marquee-node neon-white">FADHIL.DEV</span>
+        <span class="marquee-node neon-yellow jp-text">キャリーアルサ</span>
+        <span class="marquee-node neon-white">CARIEARSA.COM</span>
+        <span class="marquee-node neon-yellow jp-text">ファディル</span>
+        <span class="marquee-node neon-ruby">PORTFOLIOS</span>
+        <span class="marquee-node neon-yellow jp-text">ポートフォリオ</span>
+        <span class="marquee-node neon-white">CYBER ARCHIVE</span>
+        <span class="marquee-node neon-yellow jp-text">サイバー開発者</span>
+        <span class="marquee-node neon-ruby">DEFENSIVE SECURITY</span>
+        <span class="marquee-node neon-yellow jp-text">防御的セキュリティ</span>
+      </div>
+      <div class="marquee-track" aria-hidden="true">
+        <span class="marquee-node neon-white">FADHIL.DEV</span>
+        <span class="marquee-node neon-yellow jp-text">キャリーアルサ</span>
+        <span class="marquee-node neon-white">CARIEARSA.COM</span>
+        <span class="marquee-node neon-yellow jp-text">ファディル</span>
+        <span class="marquee-node neon-ruby">PORTFOLIOS</span>
+        <span class="marquee-node neon-yellow jp-text">ポートフォリオ</span>
+        <span class="marquee-node neon-white">CYBER ARCHIVE</span>
+        <span class="marquee-node neon-yellow jp-text">サイバー開発者</span>
+        <span class="marquee-node neon-ruby">DEFENSIVE SECURITY</span>
+        <span class="marquee-node neon-yellow jp-text">防御的セキュリティ</span>
+      </div>
+    </div>
+
+    <div class="fadhil-shell">
+      <header class="fadhil-header">
+        <div class="header-left">
+          <a href="/" id="btn-cyber-logo" class="cyber-logo-badge" title="Fadhil Akbar Cariearsa Official Portfolio" aria-label="Fadhil Dev Home">
+            <div class="logo-box-wrapper" id="logo-fadhil-wrapper">
+              <div class="logo-outline-layer" aria-hidden="true"></div>
+              <div class="logo-inner-plate" id="logo-inner-plate">
+                <h1 class="cyber-logo-title" id="cyber-logo-heading">
+                  <span class="logo-bracket bracket-open">&lt;</span><span class="logo-part-white">FA</span><span class="logo-part-pink">DH</span><span class="logo-part-sky">IL</span><span class="logo-part-yellow">.DEV</span><span class="logo-bracket bracket-close">&gt;</span>
+                </h1>
+              </div>
+              <div class="logo-vertical-blue-bar" aria-hidden="true"></div>
+            </div>
+          </a>
+
+          <a href="https://cariearsa.com" id="btn-cariearsa-tag" class="cyber-cariearsa-tag-btn" title="Visit CARIEARSA.COM" target="_blank" rel="noopener noreferrer" aria-label="Visit CARIEARSA.COM">
+            <div class="cariearsa-outline-layer" aria-hidden="true"></div>
+            <div class="cariearsa-btn-plate" id="cariearsa-tag-plate">
+              <span class="cariearsa-btn-text">CARIEARSA.COM</span>
+            </div>
+          </a>
+        </div>
+
+        <nav class="header-actions" aria-label="Portfolio navigation">
+          <button type="button" class="cyber-action-btn btn-cloud-db is-in-dev" id="btn-cloud-database" data-project-name="Cloud Database" title="Cloud Database — Under Active Development">
+            <span aria-hidden="true">☁</span>
+            <span>CLOUD DATABASE</span>
+          </button>
+
+          <a href="mailto:fadhil@fadhil.dev" class="email-cyber-btn" id="btn-email-fadhil" title="Send email to fadhil@fadhil.dev">
+            <span>
+              <span class="email-user">fadhil</span><span class="email-domain">@fadhil.dev</span>
+            </span>
+          </a>
+
+          <a href="#portfolios-section" class="cyber-action-btn" title="Jump to featured portfolios">
+            <span aria-hidden="true">📂</span>
+            <span>PORTFOLIOS</span>
+          </a>
+          <a href="#directories-section" class="cyber-action-btn btn-directories-jump" title="Browse all unified VPS directories">
+            <span aria-hidden="true">⚡</span>
+            <span>DIRECTORIES</span>
+          </a>
+
+          <button
+            type="button"
+            id="btn-pwa-install"
+            class="cyber-action-btn cyber-install-btn hidden"
+            aria-label="Install Fadhil Dev as Progressive Web App"
+            title="Install App (PWA)"
+          >
+            <span aria-hidden="true">📥</span>
+            <span>INSTALL APP</span>
+          </button>
+
+          <button
+            type="button"
+            class="cyber-theme-btn theme-toggle"
+            aria-label="Switch between Dark Manga and Light Manga theme"
+            aria-pressed="false"
+            title="Switch Theme (Dark / Light)"
+          >
+            <picture>
+              <source srcset="/assets/images/ui/theme.avif" type="image/avif" />
+              <source srcset="/assets/images/ui/theme.webp" type="image/webp" />
+              <img src="/assets/images/ui/theme.png" alt="" width="24" height="24" aria-hidden="true" />
+            </picture>
+          </button>
+        </nav>
+      </header>
+
+      <main id="main-content" class="bento-grid" tabindex="-1">
+        <div class="hero-column">
+          <h2 class="sr-only">Interactive Showcase &amp; Media</h2>
+
+          <div class="cyber-frame cyber-frame-cut-all hero-banner-frame">
+            <div class="cyber-card-content hero-card-bleed">
+              <div
+                class="hero-media-wrap hero-video-trigger"
+                data-youtube-video-id="r_UrlnA-6z4"
+                data-youtube-start="6"
+              >
+                <div class="hero-video-frame-layer">
+                  <div
+                    id="fadhil-hero-yt"
+                    class="hero-yt-iframe"
+                    data-youtube-src="https://www.youtube-nocookie.com/embed/r_UrlnA-6z4?start=6&amp;enablejsapi=1&amp;controls=1&amp;playsinline=1&amp;rel=0"
+                  ></div>
+                </div>
+
+                <picture class="hero-picture-layer" id="hero-banner-picture">
+                  <source srcset="/assets/images/banners/portfolio-banner.avif" type="image/avif" />
+                  <source srcset="/assets/images/banners/portfolio-banner.webp" type="image/webp" />
+                  <img
+                    src="/assets/images/banners/portfolio-banner.jpg"
+                    alt="Fadhil Akbar Portfolio Banner"
+                    width="1588"
+                    height="900"
+                    loading="eager"
+                    fetchpriority="high"
+                    decoding="async"
+                  />
+                </picture>
+
+                <button
+                  type="button"
+                  id="hero-play-trigger"
+                  class="hero-play-trigger"
+                  aria-label="Play Fadhil Akbar portfolio video from 0:06 with audio"
+                  title="Click to play interactive YouTube video (Start 0:06)"
+                ></button>
+
+                <div class="hero-overlay-content">
+                  <div class="hero-sound-wrap">
+                    <button
+                      type="button"
+                      id="hero-sound-btn"
+                      class="hero-sound-pill is-muted"
+                      aria-pressed="false"
+                      title="Click to play video with 100% audio"
+                    >
+                      <span class="sound-icon" aria-hidden="true">🔇</span>
+                      <span class="sound-label">CLICK FOR SOUND 100%</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="cyber-frame skills-cyber-frame" id="skills-cyber-frame">
+            <div class="cyber-card-content">
+              <div class="card-header-bar">
+                <div class="card-title-tag">
+                  <span class="cyber-title-box">SKILLS</span>
+                </div>
+                <span class="card-status-pill">6 CAPABILITIES</span>
+              </div>
+              <h2 class="sr-only">Core Capabilities &amp; Skills</h2>
+              <div class="skills-box-inner" id="skills-box-inner">
+                <div class="skill-subcard" id="skill-subcard-creative">
+                  <div class="skill-subcard-label">CREATIVE AND ART</div>
+                  <div class="skill-subcard-grid">
+                    <button type="button" class="skill-pill-item skill-variant-1" aria-label="3D Animation">
+                      <span>3D Animation</span>
+                    </button>
+                    <button type="button" class="skill-pill-item skill-variant-2" aria-label="2D Art & Illustration">
+                      <span>2D Art &amp; Illustration</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="skill-subcard" id="skill-subcard-technology">
+                  <div class="skill-subcard-label">TECHNOLOGY AND DEVELOPMENT</div>
+                  <div class="skill-subcard-grid">
+                    <button type="button" class="skill-pill-item skill-variant-2" aria-label="Full-Stack Development">
+                      <span>Full-Stack Development</span>
+                    </button>
+                    <button type="button" class="skill-pill-item skill-variant-1" aria-label="UI/UX Design">
+                      <span>UI/UX Design</span>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="skill-subcard" id="skill-subcard-cyber">
+                  <div class="skill-subcard-label">CYBER AND RESEARCH</div>
+                  <div class="skill-subcard-grid">
+                    <button type="button" class="skill-pill-item skill-variant-1" aria-label="Digital Psychology">
+                      <span>Digital Psychology</span>
+                    </button>
+                    <button type="button" class="skill-pill-item skill-variant-2" aria-label="Technical Writing">
+                      <span>Technical Writing</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="profile-column">
+          <div class="cyber-frame about-cyber-frame">
+            <div class="cyber-card-content">
+              <div class="card-header-bar">
+                <div class="card-title-tag">
+                  <span class="cyber-title-box">ABOUT ME</span>
+                </div>
+
+                <div class="lang-flags-group" role="group" aria-label="Language Selector">
+                  <button type="button" class="lang-flag-btn" data-lang="id" aria-pressed="false" title="Indonesian (ID)" aria-label="Switch language to Indonesian">
+                    <svg class="flag-icon" viewBox="0 0 24 16" width="18" height="12" aria-hidden="true">
+                      <rect width="24" height="8" fill="#E70011" />
+                      <rect y="8" width="24" height="8" fill="#FFFFFF" />
+                      <rect width="24" height="16" fill="none" stroke="#000000" stroke-width="1" />
+                    </svg>
+                    <span class="flag-code">ID</span>
+                  </button>
+                  <button type="button" class="lang-flag-btn active" data-lang="en" aria-pressed="true" title="English" aria-label="Switch language to English">
+                    <svg class="flag-icon" viewBox="0 0 60 40" width="18" height="12" aria-hidden="true">
+                      <clipPath id="uk-flag-clip-fadhil">
+                        <rect width="60" height="40" />
+                      </clipPath>
+                      <g clip-path="url(#uk-flag-clip-fadhil)">
+                        <rect width="60" height="40" fill="#012169" />
+                        <path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8" />
+                        <path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="4" />
+                        <path d="M30,0 v40 M0,20 h60" stroke="#fff" stroke-width="12" />
+                        <path d="M30,0 v40 M0,20 h60" stroke="#C8102E" stroke-width="7" />
+                        <rect width="60" height="40" fill="none" stroke="#000000" stroke-width="2" />
+                      </g>
+                    </svg>
+                    <span class="flag-code">EN</span>
+                  </button>
+                  <button type="button" class="lang-flag-btn" data-lang="jp" aria-pressed="false" title="日本語 (Japanese)" aria-label="Switch language to Japanese">
+                    <svg class="flag-icon" viewBox="0 0 24 16" width="18" height="12" aria-hidden="true">
+                      <rect width="24" height="16" fill="#FFFFFF" />
+                      <circle cx="12" cy="8" r="4.8" fill="#BC002D" />
+                      <rect width="24" height="16" fill="none" stroke="#000000" stroke-width="1" />
+                    </svg>
+                    <span class="flag-code">JP</span>
+                  </button>
+                </div>
+              </div>
+
+              <div class="about-card-body">
+                <h2 class="sr-only">About Fadhil Akbar Cariearsa</h2>
+                <div class="about-author-header">
+                  <div class="about-author-title-group">
+                    <div class="about-author-name">FADHIL AKBAR CARIEARSA</div>
+                    <div class="cyber-badge-student" title="Status: Student">
+                      <span class="cyber-badge-student-inner">STUDENT</span>
+                    </div>
+                    <div class="cyber-badge-hobbyist" title="Status: Hobbyist">
+                      <span class="cyber-badge-hobbyist-inner">HOBBYIST</span>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="about-quote-box">
+                  <p id="about-desc-content">
+                    A generalist hobbyist with interests in design, development, animation, cybersecurity, and 2D art (strictly as a hobby and personal interest, not pursued seriously).
+                  </p>
+                </div>
+
+                <ul class="core-lang-grid" aria-label="Core Skills and Languages">
+                  <li class="core-lang-item core-lang-variant-1">
+                    <button type="button" class="slot-inner-btn" title="HTML5" aria-label="HTML5">
+                      <picture>
+                        <source srcset="/assets/images/skills/html.avif" type="image/avif" />
+                        <source srcset="/assets/images/skills/html.webp" type="image/webp" />
+                        <img src="/assets/images/skills/html.webp" alt="HTML5" width="48" height="48" loading="eager" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="core-lang-item core-lang-variant-2">
+                    <button type="button" class="slot-inner-btn" title="JavaScript" aria-label="JavaScript">
+                      <picture>
+                        <source srcset="/assets/images/skills/javascript.avif" type="image/avif" />
+                        <source srcset="/assets/images/skills/javascript.webp" type="image/webp" />
+                        <img src="/assets/images/skills/javascript.webp" alt="JavaScript" width="48" height="48" loading="eager" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="core-lang-item core-lang-variant-3">
+                    <button type="button" class="slot-inner-btn" title="CSS3" aria-label="CSS3">
+                      <picture>
+                        <source srcset="/assets/images/skills/css.avif" type="image/avif" />
+                        <source srcset="/assets/images/skills/css.webp" type="image/webp" />
+                        <img src="/assets/images/skills/css.webp" alt="CSS3" width="48" height="48" loading="eager" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="core-lang-item core-lang-variant-1">
+                    <button type="button" class="slot-inner-btn" title="TypeScript" aria-label="TypeScript">
+                      <picture>
+                        <source srcset="/assets/images/skills/typescript.avif" type="image/avif" />
+                        <source srcset="/assets/images/skills/typescript.webp" type="image/webp" />
+                        <img src="/assets/images/skills/typescript.webp" alt="TypeScript" width="48" height="48" loading="eager" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="core-lang-item core-lang-variant-2">
+                    <button type="button" class="slot-inner-btn" title="Luau" aria-label="Luau">
+                      <picture>
+                        <source srcset="/assets/images/skills/luau.avif" type="image/avif" />
+                        <source srcset="/assets/images/skills/luau.webp" type="image/webp" />
+                        <img src="/assets/images/skills/luau.webp" alt="Luau" width="48" height="48" loading="eager" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="core-lang-item core-lang-variant-3">
+                    <button type="button" class="slot-inner-btn" title="Python" aria-label="Python">
+                      <picture>
+                        <source srcset="/assets/images/skills/python.avif" type="image/avif" />
+                        <source srcset="/assets/images/skills/python.webp" type="image/webp" />
+                        <img src="/assets/images/skills/python.webp" alt="Python" width="48" height="48" loading="eager" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="core-lang-item core-lang-variant-1">
+                    <button type="button" class="slot-inner-btn" title="Art" aria-label="2D Art & Illustration">
+                      <picture>
+                        <source srcset="/assets/images/skills/art.avif" type="image/avif" />
+                        <source srcset="/assets/images/skills/art.webp" type="image/webp" />
+                        <img src="/assets/images/skills/art.webp" alt="Art" width="48" height="48" loading="eager" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="cyber-frame socials-cyber-frame">
+            <div class="cyber-card-content">
+              <div class="card-header-bar">
+                <div class="card-title-tag">
+                  <span class="cyber-title-box">SOCIAL PROFILES</span>
+                </div>
+                <span class="card-status-pill">14 CLICKABLE</span>
+              </div>
+              <div class="socials-card-body">
+                <h2 class="sr-only">Verified Social Profiles &amp; Networks</h2>
+                <ul class="socials-14-grid" aria-label="Active social profiles">
+                  <li>
+                    <a href="https://myanimelist.net/profile/fadhilakbar" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-1" title="MyAnimeList">
+                      <picture>
+                        <source srcset="/assets/images/social/myanimelist.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/myanimelist.webp" type="image/webp" />
+                        <img src="/assets/images/social/myanimelist.webp" alt="MyAnimeList" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://discord.com/users/1323914885238624298" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-2" title="Discord">
+                      <picture>
+                        <source srcset="/assets/images/social/discord.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/discord.webp" type="image/webp" />
+                        <img src="/assets/images/social/discord.webp" alt="Discord" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.instagram.com/fadhil.akbar.cariearsa?igsh=MWxraXQ2cjh0b3JyZA==" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-3" title="Instagram">
+                      <picture>
+                        <source srcset="/assets/images/social/instagram.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/instagram.webp" type="image/webp" />
+                        <img src="/assets/images/social/instagram.webp" alt="Instagram" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.duolingo.com/profile/MTsN3Malang" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-1" title="Duolingo">
+                      <picture>
+                        <source srcset="/assets/images/social/duolingo.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/duolingo.webp" type="image/webp" />
+                        <img src="/assets/images/social/duolingo.webp" alt="Duolingo" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://leetcode.com/u/FadhilAkbarCariearsa" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-2" title="LeetCode">
+                      <picture>
+                        <source srcset="/assets/images/social/leetcode.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/leetcode.webp" type="image/webp" />
+                        <img src="/assets/images/social/leetcode.webp" alt="LeetCode" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://monkeytype.com/profile/fadhilakbar" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-3" title="Monkeytype">
+                      <picture>
+                        <source srcset="/assets/images/social/monkeytype.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/monkeytype.webp" type="image/webp" />
+                        <img src="/assets/images/social/monkeytype.webp" alt="Monkeytype" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://github.com/fadhilakbarcariearsaindonesia" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-1" title="GitHub">
+                      <picture>
+                        <source srcset="/assets/images/social/github.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/github.webp" type="image/webp" />
+                        <img src="/assets/images/social/github.webp" alt="GitHub" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://tryhackme.com/p/fadhilakbar" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-2" title="TryHackMe">
+                      <picture>
+                        <source srcset="/assets/images/social/tryhackme.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/tryhackme.webp" type="image/webp" />
+                        <img src="/assets/images/social/tryhackme.webp" alt="TryHackMe" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://open.spotify.com/user/31atjyxnu3ck3yxvr3vsk7igsoqi" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-3" title="Spotify">
+                      <picture>
+                        <source srcset="/assets/images/social/spotify.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/spotify.webp" type="image/webp" />
+                        <img src="/assets/images/social/spotify.webp" alt="Spotify" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.imdb.com/user/p.bl7qolkdgr7bhx2kf7hxuhokau?ref_=hm_nv_profile" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-1" title="IMDb">
+                      <picture>
+                        <source srcset="/assets/images/social/imdb.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/imdb.webp" type="image/webp" />
+                        <img src="/assets/images/social/imdb.webp" alt="IMDb" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://id.wikipedia.org/wiki/Pengguna:Fadhil_Akbar_Cariearsa" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-2" title="Wikipedia Profile">
+                      <picture>
+                        <source srcset="/assets/images/social/wikipedia.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/wikipedia.webp" type="image/webp" />
+                        <img src="/assets/images/social/wikipedia.webp" alt="Wikipedia" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.linkedin.com/in/cariearsa/" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-3" title="LinkedIn">
+                      <picture>
+                        <source srcset="/assets/images/social/linkedin.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/linkedin.webp" type="image/webp" />
+                        <img src="/assets/images/social/linkedin.webp" alt="LinkedIn" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://www.roblox.com/users/profile?username=therealjeff_roblox" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-1" title="Roblox">
+                      <picture>
+                        <source srcset="/assets/images/social/roblox.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/roblox.webp" type="image/webp" />
+                        <img src="/assets/images/social/roblox.webp" alt="Roblox" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="https://app.daily.dev/fadhilakbar" target="_blank" rel="noopener noreferrer" class="social-slot-link social-variant-2" title="daily.dev">
+                      <picture>
+                        <source srcset="/assets/images/social/dailydev.avif" type="image/avif" />
+                        <source srcset="/assets/images/social/dailydev.webp" type="image/webp" />
+                        <img src="/assets/images/social/dailydev.webp" alt="daily.dev" width="36" height="36" loading="lazy" decoding="async" />
+                      </picture>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="cyber-frame tools-cyber-frame" id="tools-cyber-frame">
+            <div class="cyber-card-content">
+              <div class="card-header-bar">
+                <div class="card-title-tag">
+                  <span class="cyber-title-box">TOOLS AND PLATFORMS</span>
+                </div>
+                <span class="card-status-pill">14 PLATFORMS</span>
+              </div>
+              <div class="tools-card-body">
+                <h2 class="sr-only">Developer Tools, Frameworks &amp; Platforms</h2>
+                <ul class="tools-14-grid" aria-label="Development tools and platforms">
+                  <li class="tool-slot-item tool-variant-1">
+                    <button type="button" class="slot-inner-btn" title="ibisPaint" aria-label="ibisPaint">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/ibis_paint.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/ibis_paint.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/ibis_paint.webp" alt="ibisPaint" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-2">
+                    <button type="button" class="slot-inner-btn" title="VS Code" aria-label="VS Code">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/vs_code.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/vs_code.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/vs_code.webp" alt="VS Code" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-3">
+                    <button type="button" class="slot-inner-btn" title="Cloudflare" aria-label="Cloudflare">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/cloudflare.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/cloudflare.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/cloudflare.webp" alt="Cloudflare" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-1">
+                    <button type="button" class="slot-inner-btn" title="Cloudflare Workers" aria-label="Cloudflare Workers">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/cloudflare_workers.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/cloudflare_workers.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/cloudflare_workers.webp" alt="Cloudflare Workers" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-2">
+                    <button type="button" class="slot-inner-btn" title="Supabase" aria-label="Supabase">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/supabase.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/supabase.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/supabase.webp" alt="Supabase" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-3">
+                    <button type="button" class="slot-inner-btn" title="Git" aria-label="Git">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/git.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/git.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/git.webp" alt="Git" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-1">
+                    <button type="button" class="slot-inner-btn" title="Figma" aria-label="Figma">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/figma.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/figma.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/figma.webp" alt="Figma" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-2">
+                    <button type="button" class="slot-inner-btn" title="PostgreSQL" aria-label="PostgreSQL">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/postgresql.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/postgresql.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/postgresql.webp" alt="PostgreSQL" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-3">
+                    <button type="button" class="slot-inner-btn" title="Android Studio" aria-label="Android Studio">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/android_studio.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/android_studio.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/android_studio.webp" alt="Android Studio" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-1">
+                    <button type="button" class="slot-inner-btn" title="Blender" aria-label="Blender">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/blender.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/blender.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/blender.webp" alt="Blender" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-2">
+                    <button type="button" class="slot-inner-btn" title="Krita" aria-label="Krita">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/krita.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/krita.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/krita.webp" alt="Krita" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-3">
+                    <button type="button" class="slot-inner-btn" title="Canva" aria-label="Canva">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/canva.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/canva.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/canva.webp" alt="Canva" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-1">
+                    <button type="button" class="slot-inner-btn" title="Roblox Studio" aria-label="Roblox Studio">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/roblox_studio.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/roblox_studio.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/roblox_studio.webp" alt="Roblox Studio" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                  <li class="tool-slot-item tool-variant-2">
+                    <button type="button" class="slot-inner-btn" title="Google AI Studio" aria-label="Google AI Studio">
+                      <picture>
+                        <source srcset="/assets/images/platform-icons/google_ai_studio.avif" type="image/avif" />
+                        <source srcset="/assets/images/platform-icons/google_ai_studio.webp" type="image/webp" />
+                        <img src="/assets/images/platform-icons/google_ai_studio.webp" alt="Google AI Studio" width="40" height="40" loading="lazy" decoding="async" />
+                      </picture>
+                    </button>
+                  </li>
+                </ul>
+              </div>
+              <div class="tools-bottom-plate" id="tools-bottom-plate" aria-label="DESIGN x DEVELOP x DEPLOY">
+                <div class="tools-bottom-plate-text">
+                  <span class="plate-part plate-part-design">DESIGN</span>
+                  <span class="plate-cross">x</span>
+                  <span class="plate-part plate-part-develop">DEVELOP</span>
+                  <span class="plate-cross">x</span>
+                  <span class="plate-part plate-part-deploy">DEPLOY</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <section id="portfolios-section" class="portfolios-section" aria-labelledby="portfolios-heading">
+          <div class="card-header-bar portfolios-header-bar">
+            <div class="card-title-tag">
+              <h2 class="cyber-title-box portfolios-heading-title" id="portfolios-heading">FEATURED LEARNING PORTFOLIOS</h2>
+            </div>
+            <span class="card-status-pill pill-green">ALL LIVE</span>
+          </div>
+
+          <div class="portfolios-grid-4">
+            <article id="portfolio-share-ideas" class="portfolio-card-item">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">EXPERIMENTAL DYNAMIC</span>
+                  <span class="card-status-pill">WEB APP</span>
+                </div>
+                <div class="portfolio-figure-wrap">
+                  <picture>
+                    <source srcset="/assets/images/banners/shareideas-banner.avif" type="image/avif" />
+                    <source srcset="/assets/images/banners/shareideas-banner.webp" type="image/webp" />
+                    <img src="/assets/images/banners/shareideas-banner.jpg" alt="Share Ideas Banner" width="480" height="270" loading="lazy" decoding="async" />
+                  </picture>
+                </div>
+                <div class="portfolio-meta-body">
+                  <h3 class="portfolio-app-title">Share Ideas</h3>
+                  <button type="button" class="portfolio-launch-btn is-in-dev" data-project-name="Share Ideas" title="Share Ideas — Under Active Development" aria-label="Launch Share Ideas (Under Active Development)">
+                    <span>LAUNCH APP</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article id="portfolio-mind-map-maker" class="portfolio-card-item">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">EXPERIMENTAL DYNAMIC</span>
+                  <span class="card-status-pill">WEB APP</span>
+                </div>
+                <div class="portfolio-figure-wrap">
+                  <picture>
+                    <source srcset="/assets/images/banners/mindmapmaker-banner.avif" type="image/avif" />
+                    <source srcset="/assets/images/banners/mindmapmaker-banner.webp" type="image/webp" />
+                    <img src="/assets/images/banners/mindmapmaker-banner.jpg" alt="Mind Map Maker Banner" width="480" height="270" loading="lazy" decoding="async" />
+                  </picture>
+                </div>
+                <div class="portfolio-meta-body">
+                  <h3 class="portfolio-app-title">Mind Map Maker</h3>
+                  <button type="button" class="portfolio-launch-btn is-in-dev" data-project-name="Mind Map Maker" title="Mind Map Maker — Under Active Development" aria-label="Launch Mind Map Maker (Under Active Development)">
+                    <span>LAUNCH APP</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article id="portfolio-flag-maker" class="portfolio-card-item">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">STATIC CANVAS ENGINE</span>
+                  <span class="card-status-pill">TOOL</span>
+                </div>
+                <div class="portfolio-figure-wrap">
+                  <picture>
+                    <source srcset="/assets/images/banners/flagmaker-banner.avif" type="image/avif" />
+                    <source srcset="/assets/images/banners/flagmaker-banner.webp" type="image/webp" />
+                    <img src="/assets/images/banners/flagmaker-banner.jpg" alt="Flag Maker Banner" width="480" height="270" loading="lazy" decoding="async" />
+                  </picture>
+                </div>
+                <div class="portfolio-meta-body">
+                  <h3 class="portfolio-app-title">Flag Maker</h3>
+                  <button type="button" class="portfolio-launch-btn is-in-dev" data-project-name="Flag Maker" title="Flag Maker — Under Active Development" aria-label="Launch Flag Maker (Under Active Development)">
+                    <span>LAUNCH APP</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <article id="portfolio-wikipedia-profile" class="portfolio-card-item">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">CUSTOM HTML, CSS, JS</span>
+                  <span class="card-status-pill">PROFILE</span>
+                </div>
+                <div class="portfolio-figure-wrap">
+                  <picture>
+                    <source srcset="/assets/images/banners/wikipediaindonesia-banner.avif" type="image/avif" />
+                    <source srcset="/assets/images/banners/wikipediaindonesia-banner.webp" type="image/webp" />
+                    <img src="/assets/images/banners/wikipediaindonesia-banner.jpg" alt="Wikipedia Custom Profile Banner" width="480" height="270" loading="lazy" decoding="async" />
+                  </picture>
+                </div>
+                <div class="portfolio-meta-body">
+                  <h3 class="portfolio-app-title">Wikipedia Custom Profile</h3>
+                  <button type="button" class="portfolio-launch-btn is-in-dev" data-project-name="Wikipedia Custom Profile" title="Wikipedia Custom Profile — Under Active Development" aria-label="Launch Wikipedia Custom Profile (Under Active Development)">
+                    <span>LAUNCH APP</span>
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+        <section id="directories-section" class="directories-section" aria-labelledby="directories-heading">
+          <div class="card-header-bar portfolios-header-bar directories-header-bar">
+            <div class="card-title-tag">
+              <h2 class="cyber-title-box portfolios-heading-title" id="directories-heading">ACTIVE PLATFORM DIRECTORIES</h2>
+            </div>
+            <div class="dir-header-right">
+              <div class="dir-filter-bar" role="group" aria-label="Filter active directories">
+                <button type="button" class="dir-filter-btn is-active" data-dir-cat="all">ALL</button>
+                <button type="button" class="dir-filter-btn" data-dir-cat="media">MEDIA</button>
+                <button type="button" class="dir-filter-btn" data-dir-cat="ai">AI</button>
+                <button type="button" class="dir-filter-btn" data-dir-cat="system">SYSTEM</button>
+                <button type="button" class="dir-filter-btn" data-dir-cat="game">GAME</button>
+                <button type="button" class="dir-filter-btn" data-dir-cat="tools">TOOLS</button>
+              </div>
+              <span class="card-status-pill pill-green" id="dir-count-pill">18 ACTIVE</span>
+            </div>
+          </div>
+          <div class="directories-grid" id="directories-grid">
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="system">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">EDGERUNNERS / AUDIO</span>
+                  <span class="card-status-pill">LIVE</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">Server Control</h3>
+                      <span class="dir-route-chip">/server/3070</span>
+                    </div>
+                    <p class="dir-card-desc">Realtime 17-Core telemetry, stream & audio switcher.</p>
+                  </div>
+                  <a href="/server/3070" class="portfolio-launch-btn dir-launch-link" title="Open Server Control (/server/3070)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="system">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">ARMADA / SYSTEMD</span>
+                  <span class="card-status-pill">PORTAL</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">Admin Console</h3>
+                      <span class="dir-route-chip">/console</span>
+                    </div>
+                    <p class="dir-card-desc">Full VPS cluster management, systemd, logs & files.</p>
+                  </div>
+                  <a href="/console" class="portfolio-launch-btn dir-launch-link" title="Open Admin Console (/console)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="media">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">FLAC / STREAM</span>
+                  <span class="card-status-pill">LIVE</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">CariMusic</h3>
+                      <span class="dir-route-chip">/carimusic</span>
+                    </div>
+                    <p class="dir-card-desc">Lossless audio engine, search & offline PWA cache.</p>
+                  </div>
+                  <a href="/carimusic" class="portfolio-launch-btn dir-launch-link" title="Open CariMusic (/carimusic)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="media">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">17-CORE / YT</span>
+                  <span class="card-status-pill">LIVE</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">CariVideo</h3>
+                      <span class="dir-route-chip">/carivideo</span>
+                    </div>
+                    <p class="dir-card-desc">High-speed multi-core video downloader & converter.</p>
+                  </div>
+                  <a href="/carivideo" class="portfolio-launch-btn dir-launch-link" title="Open CariVideo (/carivideo)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="media">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">ANIME / HLS</span>
+                  <span class="card-status-pill">LIVE</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">Animax</h3>
+                      <span class="dir-route-chip">/animax</span>
+                    </div>
+                    <p class="dir-card-desc">Anime streaming theater, HLS playback & library.</p>
+                  </div>
+                  <a href="/animax" class="portfolio-launch-btn dir-launch-link" title="Open Animax (/animax)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="media">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">TIMELINE / VERSE</span>
+                  <span class="card-status-pill">2026</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">Anime 2026</h3>
+                      <span class="dir-route-chip">/2026</span>
+                    </div>
+                    <p class="dir-card-desc">36-title interactive flashback, character & APK hub.</p>
+                  </div>
+                  <a href="/2026" class="portfolio-launch-btn dir-launch-link" title="Open Anime 2026 (/2026)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="ai">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">AI / STREAMING</span>
+                  <span class="card-status-pill">LIVE</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">IZUMIND-6 Chat</h3>
+                      <span class="dir-route-chip">/chat</span>
+                    </div>
+                    <p class="dir-card-desc">Agentic reasoning chat & technical workspace.</p>
+                  </div>
+                  <a href="/chat" class="portfolio-launch-btn dir-launch-link" title="Open IZUMIND-6 Chat (/chat)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="ai">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">CRAWLER / 17-CORE</span>
+                  <span class="card-status-pill">LIVE</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">Web Scrapper</h3>
+                      <span class="dir-route-chip">/scrapper</span>
+                    </div>
+                    <p class="dir-card-desc">Parallel high-throughput knowledge crawler & parser.</p>
+                  </div>
+                  <a href="/scrapper" class="portfolio-launch-btn dir-launch-link" title="Open Web Scrapper (/scrapper)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="ai">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">ARCHIVE / 0-500</span>
+                  <span class="card-status-pill">LIVE</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">Autonomous Directory</h3>
+                      <span class="dir-route-chip">/autonomous</span>
+                    </div>
+                    <p class="dir-card-desc">Autonomous curated knowledge pages & articles.</p>
+                  </div>
+                  <a href="/autonomous" class="portfolio-launch-btn dir-launch-link" title="Open Autonomous Directory (/autonomous)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="system">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">BUILDER / MUSL</span>
+                  <span class="card-status-pill">TOOL</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">IZUMI Lite</h3>
+                      <span class="dir-route-chip">/lite</span>
+                    </div>
+                    <p class="dir-card-desc">Static musl binary builder & portable package generator.</p>
+                  </div>
+                  <a href="/lite" class="portfolio-launch-btn dir-launch-link" title="Open IZUMI Lite (/lite)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="system">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">ANDROID / ARM64</span>
+                  <span class="card-status-pill">APK</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">Discord Mobile</h3>
+                      <span class="dir-route-chip">/discordmobile</span>
+                    </div>
+                    <p class="dir-card-desc">Self-hosted Android client APK & device pair sync.</p>
+                  </div>
+                  <a href="/discordmobile" class="portfolio-launch-btn dir-launch-link" title="Open Discord Mobile (/discordmobile)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="system">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">STUDIO / MCP</span>
+                  <span class="card-status-pill">TOOL</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">Roblox Bridge</h3>
+                      <span class="dir-route-chip">/roblox</span>
+                    </div>
+                    <p class="dir-card-desc">Live Roblox Studio explorer sync & MCP endpoint.</p>
+                  </div>
+                  <a href="/roblox" class="portfolio-launch-btn dir-launch-link" title="Open Roblox Bridge (/roblox)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="game">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">CARDS / DEFENSE</span>
+                  <span class="card-status-pill">GAME</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">AETHERFALL</h3>
+                      <span class="dir-route-chip">/cards</span>
+                    </div>
+                    <p class="dir-card-desc">Collectible card gacha & wave defense battler.</p>
+                  </div>
+                  <a href="/cards" class="portfolio-launch-btn dir-launch-link" title="Open AETHERFALL (/cards)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="game">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">ECONOMY / MMO</span>
+                  <span class="card-status-pill">GAME</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">EcoWorld MMO</h3>
+                      <span class="dir-route-chip">/ecoworld</span>
+                    </div>
+                    <p class="dir-card-desc">Live multiplayer commodity exchange & corp engine.</p>
+                  </div>
+                  <a href="/ecoworld" class="portfolio-launch-btn dir-launch-link" title="Open EcoWorld MMO (/ecoworld)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="game">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">STUDIO / SIM</span>
+                  <span class="card-status-pill">GAME</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">TechGame Studio</h3>
+                      <span class="dir-route-chip">/techgame</span>
+                    </div>
+                    <p class="dir-card-desc">Quarterly tech studio strategy simulation.</p>
+                  </div>
+                  <a href="/techgame" class="portfolio-launch-btn dir-launch-link" title="Open TechGame Studio (/techgame)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="game">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">CORPORATE / SIM</span>
+                  <span class="card-status-pill">GAME</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">Conglomerate</h3>
+                      <span class="dir-route-chip">/conglomerate</span>
+                    </div>
+                    <p class="dir-card-desc">Multi-holding business empire simulator.</p>
+                  </div>
+                  <a href="/conglomerate" class="portfolio-launch-btn dir-launch-link" title="Open Conglomerate (/conglomerate)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="tools">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">AUDIT / 2027</span>
+                  <span class="card-status-pill">TOOL</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">SEO Inspector</h3>
+                      <span class="dir-route-chip">/seo</span>
+                    </div>
+                    <p class="dir-card-desc">Live schema, Core Web Vitals, edge & parity auditor.</p>
+                  </div>
+                  <a href="/seo" class="portfolio-launch-btn dir-launch-link" title="Open SEO Inspector (/seo)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+            <article class="portfolio-card-item directory-card-item" data-dir-cat="tools">
+              <div class="portfolio-inner-plate">
+                <div class="portfolio-header-strip">
+                  <span class="portfolio-type-pill">SEARCH / INDEX</span>
+                  <span class="card-status-pill">HUB</span>
+                </div>
+                <div class="portfolio-meta-body dir-meta-body">
+                  <div>
+                    <div class="dir-title-row">
+                      <h3 class="portfolio-app-title">Directory Hub</h3>
+                      <span class="dir-route-chip">/hub</span>
+                    </div>
+                    <p class="dir-card-desc">Instant keyboard-searchable index of all endpoints.</p>
+                  </div>
+                  <a href="/hub" class="portfolio-launch-btn dir-launch-link" title="Open Directory Hub (/hub)">
+                    <span>OPEN DIRECTORY</span>
+                  </a>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="fadhil-footer">
+        <div>
+          © 2027 <strong>FADHIL AKBAR CARIEARSA</strong>. ALL RIGHTS RESERVED. LICENSED UNDER CC BY-NC-ND 4.0.
+        </div>
+        <div class="footer-links-row">
+          <a href="/hub" class="footer-top-jump" title="Open searchable Directory Hub">
+            <span>⚡ DIRECTORY HUB</span>
+          </a>
+          <a href="/seo" class="footer-top-jump" title="Open SEO Inspector">
+            <span>🛰 SEO AUDIT</span>
+          </a>
+          <a href="#" class="footer-top-jump" title="Return to top of page">
+          <span>▲ TOP OF PAGE</span>
+          </a>
+        </div>
+      </footer>
+    </div>
+
+    <!-- PWA Offline Status Toast -->
+    <div id="pwa-offline-toast" class="pwa-offline-banner hidden" role="status" aria-live="polite">
+      <span class="offline-pulse-dot"></span>
+      <span>Offline Mode — Viewing cached portfolio archive.</span>
+    </div>
+
+    <!-- PWA iOS Safari Install Guidance Modal -->
+    <div id="pwa-ios-modal" class="pwa-modal-overlay hidden" role="dialog" aria-modal="true" aria-labelledby="pwa-ios-title">
+      <div class="pwa-modal-card">
+        <h3 id="pwa-ios-title" class="pwa-modal-title">Install Fadhil Dev on iOS</h3>
+        <p class="pwa-modal-desc">
+          1. Tap the <strong>Share</strong> button <span class="ios-icon">⎋</span> in the Safari toolbar.<br />
+          2. Scroll down and tap <strong>Add to Home Screen</strong> <span class="ios-icon">⊞</span>.
+        </p>
+        <button type="button" id="pwa-ios-close" class="portfolio-launch-btn">
+          <span>GOT IT</span>
+        </button>
+      </div>
+    </div>
+
+    <script type="module" src="/app/main.js"></script>
+  </body>
+</html>
