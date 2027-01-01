@@ -64,7 +64,8 @@ test("isPrivatePath identifies protected consoles and APIs", () => {
   assert.equal(isPrivatePath("/admin/miyamura"), true);
   assert.equal(isPrivatePath("/seo/api/audit"), true);
   assert.equal(isPrivatePath("/api/translate"), true);
-  assert.equal(isPrivatePath("/carimusic"), false);
+  assert.equal(isPrivatePath("/carimusic"), true);
+  assert.equal(isPrivatePath("/carivideo"), true);
 });
 
 test("onRequest proxies cleanly and strips hop-by-hop + rewrites redirects & cookies", async () => {

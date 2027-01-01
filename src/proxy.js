@@ -65,11 +65,6 @@ const HEALTH_PATHS = new Set([
 ]);
 
 const SERP_META_OVERRIDES = {
-  "/carimusic": {
-    title: "CariMusic — Pure-Rust FLAC Studio | fadhil.dev",
-    description:
-      "CariMusic di fadhil.dev/carimusic — Pencarian musik, Spotify Link Resolver, dan konverter audio lossless Pure-Rust FLAC, MP3, OGG, dan WAV.",
-  },
   "/chat": {
     title: "IZUMIND-6 Chat — Bilingual Pure-Rust AI | fadhil.dev",
     description:
@@ -127,7 +122,7 @@ const THIN_PAGE_CONTEXT = {
     links: [
       { href: "/", label: "fadhil.dev Home" },
       { href: "/hub", label: "Directory Hub" },
-      { href: "/carimusic", label: "CariMusic" },
+      { href: "/autonomous", label: "Autonomous Library" },
       { href: "/seo", label: "SEO Inspector" },
     ],
   },
@@ -200,12 +195,17 @@ export function isPrivatePath(pathname) {
   return (
     pathname === "/console" ||
     pathname.startsWith("/console/") ||
+    pathname === "/carimusic" ||
+    pathname.startsWith("/carimusic/") ||
+    pathname === "/carivideo" ||
+    pathname.startsWith("/carivideo/") ||
     pathname === "/admin" ||
     pathname.startsWith("/admin/") ||
     pathname.startsWith("/api/") ||
     pathname.startsWith("/seo/api/") ||
     pathname.startsWith("/server/3070/api/") ||
-    pathname.startsWith("/discordmobile/api/")
+    pathname.startsWith("/discordmobile/api/") ||
+    pathname.startsWith("/lite/api/")
   );
 }
 
@@ -757,7 +757,7 @@ export async function onRequest(context) {
 
   // Serve unified branded 404.html for upstream 404 HTML routes while strictly preserving HTTP 404 + noindex
   if (upstreamResponse.status === 404) {
-    const isApiReq = incomingUrl.pathname.startsWith("/api/") || incomingUrl.pathname.startsWith("/seo/api/");
+    const isApiReq = incomingUrl.pathname.includes("/api/") || contentType.includes("application/json");
     if (!isApiReq && env.ASSETS && typeof env.ASSETS.fetch === "function") {
       try {
         const notFoundAsset = await env.ASSETS.fetch(new Request(new URL("/404.html", incomingUrl.origin)));

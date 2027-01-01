@@ -31,8 +31,6 @@ Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, 
 
 - [Directory Hub](https://fadhil.dev/hub): Instant keyboard-searchable catalog of all ecosystem tools, media studios, AI services, and simulations (`https://fadhil.dev/hub?q=...`).
 - [RTX 3070 & 17-Core Live Console](https://fadhil.dev/server/3070): Public Cyberpunk Edgerunners telemetry monitor and audio stream controller.
-- [Cariearsa Music Studio](https://fadhil.dev/carimusic): Spotify-to-FLAC Pure-Rust studio and audio converter.
-- [CariVideo Studio](https://fadhil.dev/carivideo): Video-only downloader and FFmpeg conversion suite.
 - [ANIMAX Theater](https://fadhil.dev/animax): 30-second 3D cinematic anime showcase powered by custom Rust hybrid rendering.
 - [Anime 2026 Timeline](https://fadhil.dev/2026): Interactive 36-title 2026 anime flashback leading into 2027.
 - [Anime 2026 Showroom v2](https://fadhil.dev/2026/v2): Multi-directional kinetic showroom engine for 36 curated anime.
@@ -76,7 +74,8 @@ Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, 
 ## Machine-Readable Discovery Files
 
 - [XML Sitemap](https://fadhil.dev/sitemap.xml)
-- [Image Sitemap](https://fadhil.dev/sitemap-images.xml)
+- [Image Sitemap](https://fadhil.dev/sitemap-images.xml
+- [Autonomous Articles Sitemap](https://fadhil.dev/sitemap-autonomous.xml))
 - [Atom 1.0 Feed](https://fadhil.dev/feed.xml)
 - [RSS 2.0 Feed](https://fadhil.dev/rss.xml)
 - [OpenSearch Description](https://fadhil.dev/opensearch.xml)

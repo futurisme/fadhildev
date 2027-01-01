@@ -56,6 +56,22 @@
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow
 
+/carimusic
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/carimusic/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/carivideo
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
+/carivideo/*
+  Cache-Control: no-store
+  X-Robots-Tag: noindex, nofollow
+
 /404.html
   Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
@@ -138,6 +154,11 @@
 
 /sitemap-images.xml
   Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/xml; charset=utf-8
+  Access-Control-Allow-Origin: *
+
+/sitemap-autonomous.xml
+  Cache-Control: public, max-age=1800, must-revalidate
   Content-Type: application/xml; charset=utf-8
   Access-Control-Allow-Origin: *
 

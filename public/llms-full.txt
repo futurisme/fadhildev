@@ -33,8 +33,6 @@
 | `https://fadhil.dev/` | Fadhil Akbar Cariearsa — Developer Portfolio | Primary canonical homepage, bio, skills, tools, social links, featured portfolios, PWA, and full directory grid. |
 | `https://fadhil.dev/hub` | IZUMI Control & Media Hub | Fast keyboard-filterable command center (`/hub?q=term`) indexing media, AI, system, and game endpoints. |
 | `https://fadhil.dev/server/3070` | RTX 3070 // 17-Core Live Console | Public Cyberpunk Edgerunners telemetry gauge displaying 17-core CPU load, combined physical/swap/zram memory, and server audio stream switcher. |
-| `https://fadhil.dev/carimusic` | Cariearsa Music Studio | Spotify-to-Pure-Rust FLAC lossless converter & studio playback interface. |
-| `https://fadhil.dev/carivideo` | CariVideo Studio | Pure-Rust video extraction, container transcoding, and local asset preview suite. |
 | `https://fadhil.dev/animax` | ANIMAX Theater | 30-second 3D cinematic anime short ("Tsukikage: Blade of the Crimson Gate") rendered with Rust-assisted hybrid pipelines. |
 | `https://fadhil.dev/2026` | Anime 2026 Timeline | Curated 36-title 2026 anime year-in-review timeline leading into 2027. |
 | `https://fadhil.dev/2026/v2` | Showroom Anime 2026 v2 | 8-direction choreographed 36-anime visual showroom with volumetric aura borders. |

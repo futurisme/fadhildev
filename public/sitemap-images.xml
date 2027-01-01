@@ -56,18 +56,6 @@
 </image:image>
   </url>
   <url>
-    <loc>https://fadhil.dev/carimusic</loc>
-    <image:image>
-      <image:loc>https://fadhil.dev/assets/directories/carimusic/og-preview.png</image:loc>
-</image:image>
-  </url>
-  <url>
-    <loc>https://fadhil.dev/carivideo</loc>
-    <image:image>
-      <image:loc>https://fadhil.dev/assets/directories/carivideo/og-preview.png</image:loc>
-</image:image>
-  </url>
-  <url>
     <loc>https://fadhil.dev/animax</loc>
     <image:image>
       <image:loc>https://fadhil.dev/assets/directories/animax/og-preview.png</image:loc>

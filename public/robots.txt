@@ -3,7 +3,7 @@
 # robots.txt for https://fadhil.dev (Updated: 2027-01-02)
 # RFC 9309 compliant — open indexing & full information access for all search engines,
 # browsers, social previews, AI search citations, and AI research assistants.
-# Private consoles (/console, /admin/miyamura) & APIs are governed via X-Robots-Tag: noindex, nofollow
+# Private consoles & studios (/console, /admin/miyamura, /carimusic, /carivideo) & APIs are governed via X-Robots-Tag: noindex, nofollow
 # rather than Disallow so crawlers cleanly observe the noindex directive.
 
 User-agent: *
@@ -146,3 +146,4 @@ Allow: /
 
 Sitemap: https://fadhil.dev/sitemap.xml
 Sitemap: https://fadhil.dev/sitemap-images.xml
+Sitemap: https://fadhil.dev/sitemap-autonomous.xml
