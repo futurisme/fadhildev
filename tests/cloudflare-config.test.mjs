@@ -209,3 +209,93 @@ test("all health aliases redact telemetry and upstream 404 sets noindex", async 
     globalThis.fetch = originalFetch;
   }
 });
+
+import { isBlockedInternalPath, upgradeCspHeader } from "../src/proxy.js";
+
+test("isBlockedInternalPath stops edge config/secret leaks cleanly", () => {
+  assert.equal(isBlockedInternalPath("/_headers"), true);
+  assert.equal(isBlockedInternalPath("/_redirects"), true);
+  assert.equal(isBlockedInternalPath("/_routes.json"), true);
+  assert.equal(isBlockedInternalPath("/.assetsignore"), true);
+  assert.equal(isBlockedInternalPath("/.env"), true);
+  assert.equal(isBlockedInternalPath("/.git/config"), true);
+  assert.equal(isBlockedInternalPath("/eropa-di-tiongkok-bab-4"), false);
+  assert.equal(isBlockedInternalPath("/autonomous"), false);
+});
+
+test("getCanonicalRedirect consolidates trailing slashes & legacy aliases across all routes", () => {
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/hub/")), { status: 301, location: "/hub" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/server/3070/")), { status: 301, location: "/server/3070" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/2026/verse/?ref=1")), { status: 301, location: "/2026/verse?ref=1" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/fadhil.svg")), { status: 301, location: "/favicon.svg" });
+  assert.equal(getCanonicalRedirect(new URL("https://fadhil.dev/ecoworld/")), null);
+  assert.equal(getCanonicalRedirect(new URL("https://fadhil.dev/eropa-di-tiongkok-bab-4")), null);
+});
+
+test("blocked internal files return 404 noindex without querying VPS origin", async () => {
+  const originalFetch = globalThis.fetch;
+  let fetchCalled = false;
+  globalThis.fetch = async () => {
+    fetchCalled = true;
+    return new Response("SHOULD NOT BE CALLED", { status: 200 });
+  };
+  try {
+    const res = await onRequest({
+      request: new Request("https://fadhil.dev/_headers"),
+      env: { VPS_ORIGIN: "https://cariearsa.my.id", PUBLIC_DOMAIN: "fadhil.dev" },
+    });
+    assert.equal(fetchCalled, false);
+    assert.equal(res.status, 404);
+    assert.equal(res.headers.get("X-Robots-Tag"), "noindex, follow");
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test("upgradeCspHeader allows Cloudflare Insights without weakening directives", () => {
+  const orig = "default-src 'self' https:; script-src 'self' 'unsafe-inline'; connect-src 'self' wss:; frame-ancestors 'self'";
+  const upgraded = upgradeCspHeader(orig);
+  assert.match(upgraded, /script-src[^;]*https:\/\/static\.cloudflareinsights\.com/);
+  assert.match(upgraded, /connect-src[^;]*https:\/\/cloudflareinsights\.com/);
+  assert.match(upgraded, /frame-ancestors 'self'/);
+});
+
+test("WebSocket upgrade uses https:// origin fetch and preserves Upgrade header", async () => {
+  const originalFetch = globalThis.fetch;
+  let capturedUrl = "";
+  let capturedUpgrade = "";
+  globalThis.fetch = async (url, init) => {
+    capturedUrl = String(url);
+    capturedUpgrade = new Headers(init?.headers || {}).get("Upgrade") || "";
+    return new Response(null, { status: 200 });
+  };
+  try {
+    await onRequest({
+      request: new Request("https://fadhil.dev/ecoworld/ws", {
+        headers: {
+          Upgrade: "websocket",
+          Connection: "Upgrade",
+          "Sec-WebSocket-Key": "dGhlIHNhbXBsZSBub25jZQ==",
+          "Sec-WebSocket-Version": "13",
+        },
+      }),
+      env: { VPS_ORIGIN: "https://cariearsa.my.id", PUBLIC_DOMAIN: "fadhil.dev" },
+    });
+    assert.equal(capturedUrl, "https://cariearsa.my.id/ecoworld/ws");
+    assert.equal(capturedUpgrade.toLowerCase(), "websocket");
+  } finally {
+    globalThis.fetch = originalFetch;
+  }
+});
+
+test("wrangler.toml enforces catch-all Worker routing with static negative exclusions under 100 rules", () => {
+  const toml = fs.readFileSync(path.join(process.cwd(), "wrangler.toml"), "utf8");
+  const m = toml.match(/run_worker_first\s*=\s*\[([\s\S]*?)\]/);
+  assert.ok(m);
+  const entries = m[1].match(/"[^"]+"/g) || [];
+  assert.ok(entries.length <= 100);
+  assert.ok(entries.includes('"/*"'));
+  assert.ok(entries.includes('"!/"'));
+  assert.ok(entries.includes('"!/robots.txt"'));
+  assert.ok(!entries.includes('"!/seo/*"'), "Must not exclude /seo/* so /seo/api/* still hits Worker");
+});

@@ -4,10 +4,11 @@
  * Cloudflare Workers with Static Assets entrypoint for https://fadhil.dev
  * Owner: Fadhil Akbar Cariearsa
  *
- * Static files in ./dist are served directly by Cloudflare Edge CDN (free, unlimited).
- * Only dynamic backend routes matched by [assets].run_worker_first invoke this Worker,
- * which reverse-proxies them to env.VPS_ORIGIN via src/proxy.js.
+ * Static files in ./dist bypass the Worker via negative exclusions in [assets].run_worker_first
+ * for zero-overhead Edge CDN caching. All dynamic routes, root /autonomous knowledge articles,
+ * WebSocket upgrades (/ecoworld/ws), and APIs enter this Worker and proxy cleanly via src/proxy.js.
  */
+
 import { onRequest } from "./proxy.js";
 
 export default {

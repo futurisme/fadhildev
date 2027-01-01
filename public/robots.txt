@@ -1,13 +1,15 @@
 # Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
 # Terms: https://fadhil.dev/copyright.txt
 # robots.txt for https://fadhil.dev (Updated: 2027-01-02)
-# RFC 9309 compliant — open indexing for search engines, social previews, and AI assistants.
+# RFC 9309 compliant — open indexing & full information access for all search engines,
+# browsers, social previews, AI search citations, and AI research assistants.
 # Private consoles (/console, /admin/miyamura) & APIs are governed via X-Robots-Tag: noindex, nofollow
 # rather than Disallow so crawlers cleanly observe the noindex directive.
 
 User-agent: *
 Allow: /
 
+# Google
 User-agent: Googlebot
 Allow: /
 
@@ -17,27 +19,58 @@ Allow: /
 User-agent: Googlebot-Video
 Allow: /
 
+User-agent: Googlebot-News
+Allow: /
+
+User-agent: Storebot-Google
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
 User-agent: Google-Extended
 Allow: /
 
+# Microsoft Bing & Copilot
 User-agent: Bingbot
 Allow: /
 
-User-agent: DuckDuckBot
+User-agent: msnbot
 Allow: /
 
+User-agent: BingPreview
+Allow: /
+
+User-agent: AdIdxBot
+Allow: /
+
+# Apple (Safari, Spotlight, Siri, Apple Intelligence)
 User-agent: Applebot
 Allow: /
 
 User-agent: Applebot-Extended
 Allow: /
 
+# Independent & Regional Search Engines
+User-agent: DuckDuckBot
+Allow: /
+
+User-agent: BraveSearchBot
+Allow: /
+
 User-agent: Yandex
+Allow: /
+
+User-agent: YandexBot
 Allow: /
 
 User-agent: Amazonbot
 Allow: /
 
+User-agent: Amzn-SearchBot
+Allow: /
+
+# OpenAI (ChatGPT Search, Live Fetch, Model Research)
 User-agent: OAI-SearchBot
 Allow: /
 
@@ -47,25 +80,50 @@ Allow: /
 User-agent: GPTBot
 Allow: /
 
+# Anthropic (Claude Search, Live Fetch, Indexing)
 User-agent: ClaudeBot
 Allow: /
 
 User-agent: Claude-SearchBot
 Allow: /
 
+User-agent: Claude-User
+Allow: /
+
 User-agent: anthropic-ai
 Allow: /
 
+# Perplexity AI
 User-agent: PerplexityBot
 Allow: /
 
+User-agent: Perplexity-User
+Allow: /
+
+# Meta AI & Previews
 User-agent: meta-externalagent
 Allow: /
 
-User-agent: CCBot
+User-agent: meta-externalfetcher
 Allow: /
 
 User-agent: facebookexternalhit
+Allow: /
+
+# xAI, Mistral, ByteDance, CommonCrawl & Social Browsers
+User-agent: GrokBot
+Allow: /
+
+User-agent: xAI-Bot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
 Allow: /
 
 User-agent: Twitterbot
@@ -75,6 +133,15 @@ User-agent: LinkedInBot
 Allow: /
 
 User-agent: Discordbot
+Allow: /
+
+User-agent: TelegramBot
+Allow: /
+
+User-agent: WhatsApp
+Allow: /
+
+User-agent: Slackbot
 Allow: /
 
 Sitemap: https://fadhil.dev/sitemap.xml

@@ -123,8 +123,10 @@ check(Boolean(rwfMatch), "wrangler.toml missing run_worker_first array");
 if (rwfMatch) {
   const entries = rwfMatch[1].match(/"[^"]+"/g) || [];
   check(entries.length <= 100, `run_worker_first has ${entries.length} rules (max 100)`);
-  check(entries.includes("\"/api/*\""), "run_worker_first missing /api/*");
+  check(entries.includes("\"/*\""), "run_worker_first missing catch-all /*");
+  check(entries.includes("\"!/\""), "run_worker_first missing static exclusion !/");
   check(entries.includes("\"!/2026/assets/*\""), "run_worker_first missing !/2026/assets/*");
+  check(entries.includes("\"!/.well-known/search\""), "run_worker_first missing !/.well-known/search");
 }
 check(fs.existsSync(path.join(rootDir, "src/worker.js")), "Missing src/worker.js");
 check(fs.existsSync(path.join(rootDir, "src/proxy.js")), "Missing src/proxy.js");
@@ -142,6 +144,7 @@ for (const codeRel of ["public/app/pwa.js", "public/sw.js", "public/tools/seo-en
   check(txt.includes("LicenseRef-Proprietary"), `${codeRel} missing LicenseRef-Proprietary header`);
 }
 check(!/\/\*\.jpg|\/\*\.png|\/\*\.webp|\/\*\.avif/.test(headersText), "_headers must avoid overlapping root image wildcards that cause duplicate headers");
+check(!/href="\/ecoworld"/.test(indexHtml), "index.html must link to canonical /ecoworld/ directly");
 check(!fs.existsSync(path.join(publicDir, "fadhil.svg")), "Duplicate public/fadhil.svg should be removed (redirected to /favicon.svg)");
 
 // 7.9. Verify 404-safe X-Robots-Tag, CSP, BreadcrumbList, noscript & SW /seo/api/ bypass
