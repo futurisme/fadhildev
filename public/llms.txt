@@ -40,7 +40,7 @@ Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, 
 - [Anime 2026 Android APK](https://fadhil.dev/2026/apk): Offline-capable Android client release channel.
 - [IZUMIND-6 Bilingual Chat](https://fadhil.dev/chat): Bilingual ID/EN agentic reasoning chat workspace.
 - [IZUMIND-3 Web Scrapper](https://fadhil.dev/scrapper): Parallel 17-core autonomous knowledge crawler and synthesis engine.
-- [Autonomous Knowledge Library](https://fadhil.dev/autonomous): Indexed bilingual technical & scientific knowledge articles synthesized by IZUMIND-3.
+- [fadhil.dev Wiki](https://fadhil.dev/wiki): Structured bilingual Indonesian and English encyclopedia covering science, technology, history, health, and economics.
 - [IZUMI Lite Engine](https://fadhil.dev/lite): Core VPS ingress routing and pacing diagnostic panel.
 - [Discord Mobile ARM64](https://fadhil.dev/discordmobile): Lightweight custom Rust ARM64 Android gateway APK with DAVE E2EE MLS.
 - [Roblox AI Bridge v3.0](https://fadhil.dev/roblox): Pure-Rust MCP and Studio workspace bridge for Luau development.
@@ -74,8 +74,8 @@ Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, 
 ## Machine-Readable Discovery Files
 
 - [XML Sitemap](https://fadhil.dev/sitemap.xml)
-- [Image Sitemap](https://fadhil.dev/sitemap-images.xml
-- [Autonomous Articles Sitemap](https://fadhil.dev/sitemap-autonomous.xml))
+- [Image Sitemap](https://fadhil.dev/sitemap-images.xml)
+- [Wiki Encyclopedia Sitemap](https://fadhil.dev/sitemap-wiki.xml)
 - [Atom 1.0 Feed](https://fadhil.dev/feed.xml)
 - [RSS 2.0 Feed](https://fadhil.dev/rss.xml)
 - [OpenSearch Description](https://fadhil.dev/opensearch.xml)

@@ -70,7 +70,7 @@ self.addEventListener('activate', (event) => {
 const VPS_DYNAMIC_PREFIXES = [
   '/server/3070', '/server', '/remote', '/console', '/portal',
   '/carimusic', '/carivideo', '/animax', '/2026',
-  '/chat', '/scrapper', '/autonomous', '/lite',
+  '/chat', '/scrapper', '/wiki', '/autonomous', '/lite',
   '/discordmobile', '/roblox', '/cards', '/ecoworld',
   '/techgame', '/game', '/conglomerate', '/admin',
   '/hub', '/directory', '/apps', '/services', '/api/', '/seo/api/', '/health'

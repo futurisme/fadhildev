@@ -52,3 +52,7 @@
 /tools/seo-inspector /seo 301
 /seo/ /seo 301
 /seo-inspector /seo 301
+/autonomous /wiki 301
+/autonomous/ /wiki 301
+/autonomous/* /wiki/:splat 301
+/wiki/ /wiki 301

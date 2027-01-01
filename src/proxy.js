@@ -122,7 +122,7 @@ const THIN_PAGE_CONTEXT = {
     links: [
       { href: "/", label: "fadhil.dev Home" },
       { href: "/hub", label: "Directory Hub" },
-      { href: "/autonomous", label: "Autonomous Library" },
+      { href: "/wiki", label: "fadhil.dev Wiki" },
       { href: "/seo", label: "SEO Inspector" },
     ],
   },
@@ -260,6 +260,9 @@ export function getCanonicalRedirect(url) {
   }
 
   // Canonical service routes
+  if (p === "/autonomous" || p === "/autonomous/") return { status: 301, location: `/wiki${qs}` };
+  if (p.startsWith("/autonomous/")) return { status: 301, location: `/wiki/${p.slice(12).replace(/\/+$/, "")}${qs}` };
+  if (p === "/wiki/") return { status: 301, location: `/wiki${qs}` };
   if (p === "/ecoworld") return { status: 301, location: `/ecoworld/${qs}` };
   if (
     p === "/3070" || p === "/3070/" ||
@@ -525,7 +528,7 @@ function enhanceDynamicHtml(response, pathname, publicDomain) {
             }
           }
           if (isArticlePage && !hasJsonLd) {
-            const cleanTitle = (pageTitle || pathname.slice(1)).replace(/\s+—\s+IZUMIND-3.*$/i, "").trim();
+            const cleanTitle = (pageTitle || pathname.replace(/^\/wiki\//, "").slice(1)).replace(/\s+—\s+(?:IZUMIND-3|fadhil\.dev\s+Wiki).*$/i, "").trim();
             const canonicalUrl = `https://${publicDomain}${pathname}`;
             const jsonLd = {
               "@context": "https://schema.org",
@@ -541,13 +544,13 @@ function enhanceDynamicHtml(response, pathname, publicDomain) {
                   dateModified: "2027-01-02T00:00:00+07:00",
                   author: { "@id": `https://${publicDomain}/#person` },
                   publisher: { "@id": `https://${publicDomain}/#person` },
-                  isPartOf: { "@id": `https://${publicDomain}/autonomous#page` },
+                  isPartOf: { "@id": `https://${publicDomain}/wiki#collection` },
                 },
                 {
                   "@type": "BreadcrumbList",
                   itemListElement: [
                     { "@type": "ListItem", position: 1, name: "Fadhil Akbar Cariearsa", item: `https://${publicDomain}/` },
-                    { "@type": "ListItem", position: 2, name: "Autonomous Library", item: `https://${publicDomain}/autonomous` },
+                    { "@type": "ListItem", position: 2, name: "Wiki", item: `https://${publicDomain}/wiki` },
                     { "@type": "ListItem", position: 3, name: cleanTitle || pathname.slice(1), item: canonicalUrl },
                   ],
                 },

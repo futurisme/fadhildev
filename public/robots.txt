@@ -146,4 +146,4 @@ Allow: /
 
 Sitemap: https://fadhil.dev/sitemap.xml
 Sitemap: https://fadhil.dev/sitemap-images.xml
-Sitemap: https://fadhil.dev/sitemap-autonomous.xml
+Sitemap: https://fadhil.dev/sitemap-wiki.xml

@@ -42,7 +42,7 @@
 | `https://fadhil.dev/2026/apk` | Anime 2026 Android APK | Standalone offline Android application distribution endpoint. |
 | `https://fadhil.dev/chat` | IZUMIND-6 Bilingual Chat | Pure-Rust agentic reasoning assistant supporting Indonesian & English technical workflows. |
 | `https://fadhil.dev/scrapper` | IZUMIND-3 Web Scrapper | Parallel 17-core autonomous knowledge scanner, quality evaluator, and link extractor. |
-| `https://fadhil.dev/autonomous` | IZUMIND-3 Autonomous Library | Publicly readable curated EN/ID encyclopedic knowledge pages generated and scored at >= 72/100 writing quality. |
+| `https://fadhil.dev/wiki` | IZUMIND-3 Autonomous Library | Publicly readable curated EN/ID encyclopedic knowledge pages generated and scored at >= 72/100 writing quality. |
 | `https://fadhil.dev/lite` | IZUMI Lite v2.4.0 | VPS base IP routing telemetry & pacing diagnostic monitor. |
 | `https://fadhil.dev/discordmobile` | Izumi Discord Mobile ARM64 | Custom Rust Android APK (DAVE E2EE MLS + zlib-stream RESUME) engineered for minimal battery & bandwidth. |
 | `https://fadhil.dev/roblox` | Izumi AI Bridge v3.0 | Live Roblox Studio MCP connector & workspace sync panel. |

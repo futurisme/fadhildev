@@ -221,6 +221,8 @@ test("isBlockedInternalPath stops edge config/secret leaks cleanly", () => {
   assert.equal(isBlockedInternalPath("/.env"), true);
   assert.equal(isBlockedInternalPath("/.git/config"), true);
   assert.equal(isBlockedInternalPath("/eropa-di-tiongkok-bab-4"), false);
+  assert.equal(isBlockedInternalPath("/wiki"), false);
+  assert.equal(isBlockedInternalPath("/wiki/ada-lovelace-cf8e"), false);
   assert.equal(isBlockedInternalPath("/autonomous"), false);
 });
 
@@ -230,6 +232,9 @@ test("getCanonicalRedirect consolidates trailing slashes & legacy aliases across
   assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/2026/verse/?ref=1")), { status: 301, location: "/2026/verse?ref=1" });
   assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/fadhil.svg")), { status: 301, location: "/favicon.svg" });
   assert.equal(getCanonicalRedirect(new URL("https://fadhil.dev/ecoworld/")), null);
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/autonomous")), { status: 301, location: "/wiki" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/autonomous/")), { status: 301, location: "/wiki" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/wiki/")), { status: 301, location: "/wiki" });
   assert.equal(getCanonicalRedirect(new URL("https://fadhil.dev/eropa-di-tiongkok-bab-4")), null);
 });
 
