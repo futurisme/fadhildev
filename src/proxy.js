@@ -788,14 +788,24 @@ export async function onRequest(context) {
 
   if (isPrivatePath(incomingUrl.pathname)) {
     responseHeaders.set("X-Robots-Tag", "noindex, nofollow");
+    responseHeaders.set("TDM-Reservation", "1");
+    responseHeaders.set("Content-Signal", "search=no, ai-input=no, ai-train=no");
     if (!contentType.includes("text/event-stream")) {
       responseHeaders.set("Cache-Control", "no-store");
     }
     if (incomingUrl.pathname !== "/api/translate" && incomingUrl.pathname !== "/console/api/translate") {
       responseHeaders.delete("Access-Control-Allow-Origin");
     }
-  } else if (upstreamResponse.status === 200 && contentType.includes("text/html") && !HEALTH_PATHS.has(incomingUrl.pathname)) {
-    responseHeaders.set("X-Robots-Tag", INDEXABLE_DIRECTIVE);
+  } else if (!HEALTH_PATHS.has(incomingUrl.pathname) && upstreamResponse.status < 400) {
+    responseHeaders.set("Content-Signal", "search=yes, ai-input=yes, ai-train=yes");
+    responseHeaders.set("TDM-Reservation", "0");
+    responseHeaders.set("TDM-Policy", `https://${publicDomain}/ai-policy`);
+    if (!responseHeaders.has("Access-Control-Allow-Origin")) {
+      responseHeaders.set("Access-Control-Allow-Origin", "*");
+    }
+    if (upstreamResponse.status === 200 && contentType.includes("text/html")) {
+      responseHeaders.set("X-Robots-Tag", INDEXABLE_DIRECTIVE);
+    }
   }
 
   // Redact internal VPS telemetry on unauthenticated public /health probes
