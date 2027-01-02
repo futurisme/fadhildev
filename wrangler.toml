@@ -56,7 +56,7 @@ run_worker_first = [
   "!/accessibility",
   "!/accessibility/*",
   "!/legal-contact",
-  "!/legal-contact/*",,,,,,,,,,,,,,,,,,
+  "!/legal-contact/*",
   "!/.well-known/search",
   "!/favicon.ico",
   "!/favicon.png",

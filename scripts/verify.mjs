@@ -122,6 +122,8 @@ const rwfMatch = wranglerToml.match(/run_worker_first\s*=\s*\[([\s\S]*?)\]/);
 check(Boolean(rwfMatch), "wrangler.toml missing run_worker_first array");
 if (rwfMatch) {
   const entries = rwfMatch[1].match(/"[^"]+"/g) || [];
+  check(!/,\s*,/.test(rwfMatch[1]), "run_worker_first contains stray/empty consecutive commas (fatal TOML parse error)");
+  check(!/^\s*,/m.test(rwfMatch[1]), "run_worker_first contains leading stray comma (fatal TOML parse error)");
   check(entries.length <= 100, `run_worker_first has ${entries.length} rules (max 100)`);
   check(entries.includes("\"/*\""), "run_worker_first missing catch-all /*");
   check(entries.includes("\"!/\""), "run_worker_first missing static exclusion !/");
