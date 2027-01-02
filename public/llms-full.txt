@@ -7,7 +7,7 @@
 **Fadhil Akbar Cariearsa** (known online as **fadhil.dev**, **Cariearsa**, **Fadhil Cariearsa**, and **futurisme** on GitHub) is an Indonesian generalist hobbyist and full-stack software developer based in Malang, Indonesia. His work blends systems-level backend performance (Pure-Rust epoll reactors, custom TLS/HTTP/WebSocket engines, custom audio DSP & CELT codecs), expressive cyber-industrial web interfaces, defensive cybersecurity practice, 3D visual storytelling, and interactive simulation games.
 
 - **Canonical Domain**: `https://fadhil.dev/`
-- **Note on Staging Domain**: Any historical references to temporary staging hosts consolidate permanently into `https://fadhil.dev/`. All citations, canonical URLs, and index entries reference `https://fadhil.dev`.
+- **Note on Staging Domain**: Any historical references to temporary staging hosts consolidate permanently into `https://fadhil.dev/`. All citations, canonical URLs, and index entries reference `https://fadhil.dev/`.
 - **Direct Contact**: `fadhil@fadhil.dev` | Companion identity site: `https://cariearsa.com` | Social handle: `@cariearsa`
 - **Languages**: Indonesian (`id`), English (`en`), and Japanese (`ja`) aesthetic/creative interests (including MTsN 3 Malang community links via Duolingo).
 
@@ -26,7 +26,7 @@
 3. **Flag Maker (`https://fadhil.dev/#portfolio-flag-maker`)** — Static HTML5 Canvas2D vector composition engine for designing geometric flags and emblems client-side with instant export.
 4. **Wikipedia Custom Profile (`https://fadhil.dev/#portfolio-wikipedia-profile`)** — Custom interactive Wikipedia Indonesia user space showcase integrating clean web layout engineering with encyclopedic editing workflows.
 
-## 4. Complete Platform Directory Matrix (`https://fadhil.dev/*`)
+## 4. Complete Platform Directory Matrix (`https://fadhil.dev/`)
 
 | Route | Title | Purpose & Highlights |
 | --- | --- | --- |
@@ -72,7 +72,7 @@
 
 ## 6. Clean Per-Directory Image Architecture
 
-Every visual asset under `https://fadhil.dev` is partitioned cleanly by role and directory without overlap:
+Every visual asset under `https://fadhil.dev/` is partitioned cleanly by role and directory without overlap:
 - Root portfolio banners: `/assets/images/banners/`
 - Technical skill icons: `/assets/images/skills/`
 - UI interface icons: `/assets/images/ui/`
@@ -99,6 +99,10 @@ All public routes on `https://fadhil.dev` are expressly open for free human acce
 - Open-Source Licenses: https://fadhil.dev/open-source
 - Accessibility Statement: https://fadhil.dev/accessibility
 - Legal Contact: https://fadhil.dev/legal-contact
+- Sitemap Index: https://fadhil.dev/sitemap-index.xml
+- XML Sitemap: https://fadhil.dev/sitemap.xml
+- Image Sitemap: https://fadhil.dev/sitemap-images.xml
+- Wiki Sitemap: https://fadhil.dev/sitemap-wiki.xml
 - W3C TDMRep: https://fadhil.dev/.well-known/tdmrep.json
 - Robots.txt: https://fadhil.dev/robots.txt
 - Security.txt: https://fadhil.dev/.well-known/security.txt

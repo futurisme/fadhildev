@@ -6,7 +6,7 @@
  * Fadhil.dev Progressive Web App Service Worker (Updated: January 1, 2027)
  */
 
-const CACHE_NAME = 'fadhil-pwa-v20270103';
+const CACHE_NAME = 'fadhil-pwa-v20270104';
 const PRECACHE_ASSETS = [
   '/',
   '/index.html',
@@ -79,6 +79,29 @@ function isVpsDynamicPath(pathname) {
   return VPS_DYNAMIC_PREFIXES.some((prefix) => pathname === prefix || pathname.startsWith(prefix + '/') || (prefix.endsWith('/') && pathname.startsWith(prefix)));
 }
 
+const DISCOVERY_FILES = new Set([
+  '/robots.txt',
+  '/humans.txt',
+  '/copyright.txt',
+  '/llms.txt',
+  '/llms-full.txt',
+  '/sitemap-index.xml',
+  '/sitemap.xml',
+  '/sitemap-images.xml',
+  '/sitemap-wiki.xml',
+  '/sitemap-autonomous.xml',
+  '/feed.xml',
+  '/rss.xml',
+  '/opensearch.xml',
+  '/site.webmanifest',
+  '/browserconfig.xml',
+  '/security.txt'
+]);
+
+function isDiscoveryFile(pathname) {
+  return DISCOVERY_FILES.has(pathname) || pathname.startsWith('/.well-known/');
+}
+
 self.addEventListener('fetch', (event) => {
   const req = event.request;
   if (!req.url || !req.url.startsWith('http')) return;
@@ -93,7 +116,7 @@ self.addEventListener('fetch', (event) => {
     (!isSameOrigin && !isGoogleFonts) ||
     url.pathname.startsWith('/@') ||
     url.pathname.startsWith('/node_modules') ||
-    (isSameOrigin && isVpsDynamicPath(url.pathname))
+    (isSameOrigin && (isVpsDynamicPath(url.pathname) || isDiscoveryFile(url.pathname)))
   ) {
     return;
   }

@@ -304,4 +304,16 @@ test("wrangler.toml enforces catch-all Worker routing with static negative exclu
   assert.ok(entries.includes('"!/"'));
   assert.ok(entries.includes('"!/robots.txt"'));
   assert.ok(!entries.includes('"!/seo/*"'), "Must not exclude /seo/* so /seo/api/* still hits Worker");
+  assert.ok(!entries.includes('"!/seo/"'), "Must route /seo/ through Worker for permanent 301 canonicalization");
+  assert.ok(!entries.includes('"!/legal/*"'), "Must route /legal/ and /legal/index.html through Worker for 301 canonicalization");
+  assert.ok(entries.includes('"!/legal/styles.css"'), "Must keep static exclusion for /legal/styles.css");
+  assert.ok(entries.includes('"!/sitemap-index.xml"'), "Must keep static exclusion for /sitemap-index.xml");
+});
+
+test("edge Worker permanently consolidates trailing-slash, /index.html, and legacy sitemap routes via 301", () => {
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/legal/")), { status: 301, location: "/legal" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/legal/index.html")), { status: 301, location: "/legal" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/seo/index.html")), { status: 301, location: "/seo" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/ai-policy/")), { status: 301, location: "/ai-policy" });
+  assert.deepEqual(getCanonicalRedirect(new URL("https://fadhil.dev/sitemap-autonomous.xml")), { status: 301, location: "/sitemap-wiki.xml" });
 });

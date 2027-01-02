@@ -100,9 +100,13 @@ const sitemapXml = fs.readFileSync(path.join(publicDir, "sitemap.xml"), "utf8");
 check(sitemapXml.includes("<loc>https://fadhil.dev/</loc>"), "sitemap.xml missing root loc");
 check(!sitemapXml.includes("cariearsa.my.id"), "sitemap.xml contains staging domain");
 check(!/<(?:priority|changefreq)>/i.test(sitemapXml), "sitemap.xml contains deprecated <priority> or <changefreq> tags");
+const sitemapImagesXml = fs.readFileSync(path.join(publicDir, "sitemap-images.xml"), "utf8");
+check(!sitemapImagesXml.includes("<loc>https://fadhil.dev/autonomous</loc>"), "sitemap-images.xml must use canonical /wiki instead of /autonomous");
+const sitemapIndexXml = fs.readFileSync(path.join(publicDir, "sitemap-index.xml"), "utf8");
+check(sitemapIndexXml.includes("https://fadhil.dev/sitemap.xml") && sitemapIndexXml.includes("https://fadhil.dev/sitemap-wiki.xml"), "sitemap-index.xml missing child sitemaps");
 
 // 6. Verify XML declaration & basic well-formedness markers
-for (const xmlFile of ["sitemap.xml", "sitemap-images.xml", "feed.xml", "rss.xml", "opensearch.xml", "browserconfig.xml"]) {
+for (const xmlFile of ["sitemap-index.xml", "sitemap.xml", "sitemap-images.xml", "feed.xml", "rss.xml", "opensearch.xml", "browserconfig.xml"]) {
   const xml = fs.readFileSync(path.join(publicDir, xmlFile), "utf8").trim();
   check(xml.startsWith("<?xml") || xml.startsWith("<"), `Malformed XML start in ${xmlFile}`);
 }

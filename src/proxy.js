@@ -246,7 +246,7 @@ export function getCanonicalRedirect(url) {
   ) {
     return { status: 301, location: `/${qs}` };
   }
-  if (p === "/tools/seo-inspector" || p === "/tools/seo-inspector.html" || p === "/seo-inspector" || p === "/seo/") {
+  if (p === "/tools/seo-inspector" || p === "/tools/seo-inspector.html" || p === "/seo-inspector" || p === "/seo/" || p === "/seo/index.html") {
     return { status: 301, location: `/seo${qs}` };
   }
   if (
@@ -259,7 +259,8 @@ export function getCanonicalRedirect(url) {
     return { status: 302, location: `/${qs}` };
   }
 
-  // Canonical service routes
+  // Canonical service & sitemap routes
+  if (p === "/sitemap-autonomous.xml" || p === "/sitemap-autonomous.xml/") return { status: 301, location: `/sitemap-wiki.xml${qs}` };
   if (p === "/autonomous" || p === "/autonomous/") return { status: 301, location: `/wiki${qs}` };
   if (p.startsWith("/autonomous/")) return { status: 301, location: `/wiki/${p.slice(12).replace(/\/+$/, "")}${qs}` };
   if (p === "/wiki/") return { status: 301, location: `/wiki${qs}` };
@@ -279,6 +280,17 @@ export function getCanonicalRedirect(url) {
   }
   if (p === "/portal" || p === "/portal/") {
     return { status: 302, location: `/console${qs}` };
+  }
+
+  // Canonical subpath /index.html consolidation (keeps /ecoworld/ canonical)
+  if (p.length > 11 && p.endsWith("/index.html") && !p.includes("/api/")) {
+    const base = p.slice(0, -11) || "/";
+    if (base === "/ecoworld") {
+      return { status: 301, location: `/ecoworld/${qs}` };
+    }
+    if (!p.startsWith("/ecoworld/")) {
+      return { status: 301, location: `${base}${qs}` };
+    }
   }
 
   // Universal trailing-slash cleanup for non-root, non-API routes (keeps /ecoworld/ canonical)

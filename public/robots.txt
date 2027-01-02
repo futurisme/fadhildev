@@ -87,6 +87,7 @@ Disallow: /carivideo
 Disallow: /carimusic
 Disallow: /console
 
+Sitemap: https://fadhil.dev/sitemap-index.xml
 Sitemap: https://fadhil.dev/sitemap.xml
 Sitemap: https://fadhil.dev/sitemap-images.xml
 Sitemap: https://fadhil.dev/sitemap-wiki.xml

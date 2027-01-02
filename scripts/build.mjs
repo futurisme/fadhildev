@@ -57,6 +57,7 @@ for (const required of [
   "_routes.json",
   ".assetsignore",
   "robots.txt",
+  "sitemap-index.xml",
   "sitemap.xml",
   "sitemap-images.xml",
   "llms.txt",

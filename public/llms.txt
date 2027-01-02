@@ -27,9 +27,9 @@ Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, 
 - [Flag Maker](https://fadhil.dev/#portfolio-flag-maker): Static Canvas2D engine tool for procedural flag design and vector composition.
 - [Wikipedia Custom Profile](https://fadhil.dev/#portfolio-wikipedia-profile): Custom HTML, CSS, and JavaScript interactive Wikipedia user page architecture.
 
-## Unified Web Platform Directories (`https://fadhil.dev/*`)
+## Unified Web Platform Directories (`https://fadhil.dev/`)
 
-- [Directory Hub](https://fadhil.dev/hub): Instant keyboard-searchable catalog of all ecosystem tools, media studios, AI services, and simulations (`https://fadhil.dev/hub?q=...`).
+- [Directory Hub](https://fadhil.dev/hub): Instant keyboard-searchable catalog of all ecosystem tools, media studios, AI services, and simulations (`?q=term` search filter supported on `https://fadhil.dev/hub`).
 - [RTX 3070 & 17-Core Live Console](https://fadhil.dev/server/3070): Public Cyberpunk Edgerunners telemetry monitor and audio stream controller.
 - [ANIMAX Theater](https://fadhil.dev/animax): 30-second 3D cinematic anime showcase powered by custom Rust hybrid rendering.
 - [Anime 2026 Timeline](https://fadhil.dev/2026): Interactive 36-title 2026 anime flashback leading into 2027.
@@ -90,6 +90,7 @@ Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, 
 
 ## Machine-Readable Discovery Files
 
+- [Sitemap Index](https://fadhil.dev/sitemap-index.xml)
 - [XML Sitemap](https://fadhil.dev/sitemap.xml)
 - [Image Sitemap](https://fadhil.dev/sitemap-images.xml)
 - [Wiki Encyclopedia Sitemap](https://fadhil.dev/sitemap-wiki.xml)
