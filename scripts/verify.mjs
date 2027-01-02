@@ -99,6 +99,7 @@ check(indexHtml.includes('href="https://fadhil.dev/"'), "index.html missing cano
 const sitemapXml = fs.readFileSync(path.join(publicDir, "sitemap.xml"), "utf8");
 check(sitemapXml.includes("<loc>https://fadhil.dev/</loc>"), "sitemap.xml missing root loc");
 check(!sitemapXml.includes("cariearsa.my.id"), "sitemap.xml contains staging domain");
+check(!/<(?:priority|changefreq)>/i.test(sitemapXml), "sitemap.xml contains deprecated <priority> or <changefreq> tags");
 
 // 6. Verify XML declaration & basic well-formedness markers
 for (const xmlFile of ["sitemap.xml", "sitemap-images.xml", "feed.xml", "rss.xml", "opensearch.xml", "browserconfig.xml"]) {
