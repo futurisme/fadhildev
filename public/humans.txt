@@ -3,7 +3,7 @@
   Site: https://fadhil.dev/
   Email: fadhil@fadhil.dev
   Social: @cariearsa
-  GitHub: https://github.com/fadhilakbarcariearsaindonesia
+  GitHub: https://github.com/futurisme/fadhildev
   Location: Malang, East Java, Indonesia
 
 /* ARCHITECTURE */
@@ -12,18 +12,25 @@
   Backend Engine: Pure Rust 2024 epoll + Native TLS + WebSocket Core
   Frontend Stack: Vanilla HTML5, Semantic CSS3 Bento/Cyberpunk UI, ES2025+ Modules, Canvas2D
   PWA & Offline: Service Worker Cache-First / SWR + Web App Manifest
-  Standards: Schema.org JSON-LD, OpenGraph, Twitter Cards, Sitemaps 0.9, Image Sitemap 1.1, Atom 1.0, OpenSearch 1.1, llmstxt.org, RFC 9116
+  Standards: Schema.org JSON-LD, OpenGraph, Twitter Cards, Sitemaps 0.9, Image Sitemap 1.1, Atom 1.0, OpenSearch 1.1, llmstxt.org, RFC 9116, RFC 9309, W3C TDMRep, Content-Signal, WCAG 2.2 AA
   Last Update: 2027-01-02
 
-/* COPYRIGHT */
+/* LEGAL & GOVERNANCE (100% INTERNATIONAL ENGLISH) */
   Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
-  Terms: https://fadhil.dev/copyright.txt
-  License: Proprietary (No unauthorized use, copying, or modification)
+  License: Proprietary (SPDX: LicenseRef-Proprietary)
+  TDM Reservation: 1 (https://fadhil.dev/ai-policy)
   Legal Hub: https://fadhil.dev/legal
-  Privacy: https://fadhil.dev/privacy
-  Terms: https://fadhil.dev/terms
+  Terms of Use: https://fadhil.dev/terms
+  Privacy Policy: https://fadhil.dev/privacy
+  Cookie Notice: https://fadhil.dev/cookies
   Disclaimer: https://fadhil.dev/disclaimer
   Credits & IP: https://fadhil.dev/credits
-  DMCA: https://fadhil.dev/dmca
-  Security: https://fadhil.dev/security
+  DMCA & Takedown: https://fadhil.dev/dmca
+  Trademarks: https://fadhil.dev/trademarks
+  Acceptable Use: https://fadhil.dev/acceptable-use
+  AI & TDM Policy: https://fadhil.dev/ai-policy
+  Security & CVD: https://fadhil.dev/security
+  Subprocessors: https://fadhil.dev/subprocessors
+  Open-Source Notice: https://fadhil.dev/open-source
   Accessibility: https://fadhil.dev/accessibility
+  Legal Contact: https://fadhil.dev/legal-contact

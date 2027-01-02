@@ -3,103 +3,90 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Security &amp; Vulnerability Disclosure — fadhil.dev</title>
-  <meta name="description" content="Coordinated vulnerability disclosure policy, safe harbor commitment, scope, and RFC 9116 companion document for fadhil.dev." />
+  <title>Security, Safe Harbor &amp; Vulnerability Disclosure (CVD) — fadhil.dev</title>
+  <meta name="description" content="Coordinated Vulnerability Disclosure (CVD) policy companion to RFC 9116 /.well-known/security.txt for fadhil.dev, including conditional good-faith legal safe harbor." />
   <meta name="author" content="Fadhil Akbar Cariearsa" />
   <meta name="copyright" content="Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
   <meta name="tdm-reservation" content="1" />
-  <meta name="tdm-policy" content="https://fadhil.dev/terms" />
-  <meta name="theme-color" content="#06060a" />
+  <meta name="tdm-policy" content="https://fadhil.dev/ai-policy" />
   <link rel="canonical" href="https://fadhil.dev/security" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="fadhil.dev" />
-  <meta property="og:title" content="Security &amp; Vulnerability Disclosure — fadhil.dev" />
-  <meta property="og:description" content="Coordinated vulnerability disclosure policy, safe harbor commitment, scope, and RFC 9116 companion document for fadhil.dev." />
-  <meta property="og:url" content="https://fadhil.dev/security" />
-  <meta property="og:image" content="https://fadhil.dev/assets/images/banners/portfolio-banner.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Security &amp; Vulnerability Disclosure — fadhil.dev" />
-  <meta name="twitter:description" content="Coordinated vulnerability disclosure policy, safe harbor commitment, scope, and RFC 9116 companion document for fadhil.dev." />
-  <meta name="twitter:image" content="https://fadhil.dev/assets/images/banners/portfolio-banner.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" />
   <link rel="stylesheet" href="/legal/styles.css" />
-  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Security & Vulnerability Disclosure", "url": "https://fadhil.dev/security", "description": "Coordinated vulnerability disclosure policy, safe harbor commitment, scope, and RFC 9116 companion document for fadhil.dev.", "inLanguage": ["en", "id"], "datePublished": "2027-01-02", "dateModified": "2027-01-02", "isPartOf": {"@type": "WebSite", "name": "fadhil.dev", "url": "https://fadhil.dev/"}, "author": {"@type": "Person", "name": "Fadhil Akbar Cariearsa", "url": "https://fadhil.dev/", "email": "mailto:fadhil@fadhil.dev"}, "publisher": {"@type": "Person", "name": "Fadhil Akbar Cariearsa", "url": "https://fadhil.dev/"}, "copyrightYear": 2027, "copyrightHolder": {"@type": "Person", "name": "Fadhil Akbar Cariearsa"}}</script>
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="fadhil.dev" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:title" content="Security, Safe Harbor &amp; Vulnerability Disclosure (CVD) — fadhil.dev" />
+  <meta property="og:description" content="Coordinated Vulnerability Disclosure (CVD) policy companion to RFC 9116 /.well-known/security.txt for fadhil.dev, including conditional good-faith legal safe harbor." />
+  <meta property="og:url" content="https://fadhil.dev/security" />
+  <meta property="og:image" content="https://fadhil.dev/fadhil-512x512.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Security, Safe Harbor &amp; Vulnerability Disclosure (CVD) — fadhil.dev" />
+  <meta name="twitter:description" content="Coordinated Vulnerability Disclosure (CVD) policy companion to RFC 9116 /.well-known/security.txt for fadhil.dev, including conditional good-faith legal safe harbor." />
+  <meta name="twitter:image" content="https://fadhil.dev/fadhil-512x512.png" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Security, Safe Harbor & Vulnerability Disclosure (CVD)", "url": "https://fadhil.dev/security", "description": "Coordinated Vulnerability Disclosure (CVD) policy companion to RFC 9116 /.well-known/security.txt for fadhil.dev, including conditional good-faith legal safe harbor.", "inLanguage": "en", "datePublished": "2027-01-02", "dateModified": "2027-01-02", "version": "2.0.0", "isPartOf": {"@type": "WebSite", "name": "fadhil.dev", "url": "https://fadhil.dev/"}, "author": {"@type": "Person", "name": "Fadhil Akbar Cariearsa", "url": "https://fadhil.dev/", "email": "mailto:fadhil@fadhil.dev"}, "publisher": {"@type": "Person", "name": "Fadhil Akbar Cariearsa", "url": "https://fadhil.dev/"}, "copyrightYear": 2027, "copyrightHolder": {"@type": "Person", "name": "Fadhil Akbar Cariearsa"}, "breadcrumb": {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://fadhil.dev/"}, {"@type": "ListItem", "position": 2, "name": "Legal Hub", "item": "https://fadhil.dev/legal"}, {"@type": "ListItem", "position": 3, "name": "Security, Safe Harbor & Vulnerability Disclosure (CVD)", "item": "https://fadhil.dev/security"}]}}</script>
 </head>
 <body>
   <a href="#main-content" class="skip-link">Skip to main content</a>
-  <header class="topbar" role="banner">
+  <header class="topbar">
     <div class="topbar-in">
-      <a href="/" class="brand" aria-label="fadhil.dev home"><b>FADHIL</b>.DEV <span>// LEGAL</span></a>
-      <nav class="topnav" aria-label="Legal navigation">
-        <a href="/legal">Legal Hub</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
-        <a href="/disclaimer">Disclaimer</a>
-        <a href="/credits">Credits</a>
-        <a href="/dmca">DMCA</a>
-        <a href="/security" aria-current="page">Security</a>
-        <a href="/accessibility">Accessibility</a>
-      </nav>
+      <a class="brand" href="/"><b>FADHIL</b>.DEV // LEGAL</a>
+      <nav class="topnav" aria-label="Legal Navigation"><a href="/legal">Hub</a> <a href="/terms">Terms</a> <a href="/privacy">Privacy</a> <a href="/cookies">Cookies</a> <a href="/disclaimer">Disclaimer</a> <a href="/credits">Credits</a> <a href="/dmca">DMCA</a> <a href="/trademarks">Marks</a> <a href="/acceptable-use">AUP</a> <a href="/ai-policy">AI / TDM</a> <a href="/security" aria-current="page">Security</a> <a href="/legal-contact">Contact</a></nav>
     </div>
   </header>
-  <main id="main-content" class="wrap" role="main">
-    <span class="eyebrow">RFC 9116 · SAFE HARBOR · DISCLOSURE</span>
-    <h1>Security Policy</h1>
-    <p class="lead">Responsible disclosure rules, safe harbor protections for good-faith security researchers, and active defensive standards across fadhil.dev.</p>
-    <div class="meta-bar" aria-label="Document metadata">
-      <span><strong>Operator:</strong> Fadhil Akbar Cariearsa</span>
+  <main id="main-content" class="wrap">
+    <span class="eyebrow">Document 11 // RFC 9116 &amp; Defensive Security</span>
+    <h1>Security &amp; Vulnerability Disclosure Policy</h1>
+    <p class="lead">We welcome responsible, good-faith security research protecting https://fadhil.dev. This Policy operates alongside /.well-known/security.txt (RFC 9116) and establishes strict scope boundaries and conditional legal safe harbor.</p>
+    <div class="meta-bar">
+      <span><strong>Owner / Operator:</strong> Fadhil Akbar Cariearsa</span>
+      <span><strong>Domain:</strong> https://fadhil.dev</span>
+      <span><strong>Version:</strong> 2.0.0</span>
       <span><strong>Effective:</strong> January 2, 2027</span>
-      <span><strong>Last Updated:</strong> 2027-01-02</span>
+      <span><strong>Language:</strong> International English</span>
       <span><strong>Jurisdiction:</strong> Republic of Indonesia</span>
-      <span><strong>Contact:</strong> <a href="mailto:fadhil@fadhil.dev">fadhil@fadhil.dev</a></span>
+      <span><strong>Notice Email:</strong> <a href="mailto:fadhil@fadhil.dev">fadhil@fadhil.dev</a></span>
     </div>
+    <nav class="toc" aria-label="Table of Contents"><h2>Table of Contents</h2><ol><li><a href="#channel">Reporting Channel &amp; Required Details</a></li><li><a href="#scope">In-Scope &amp; Strictly Out-of-Scope</a></li><li><a href="#rules">Rules of Engagement</a></li><li><a href="#safeharbor">Conditional Good-Faith Safe Harbor</a></li><li><a href="#disclosure">Coordinated Disclosure &amp; Timelines</a></li></ol></nav>
     
-<section class="card">
-  <h2>1. Coordinated Vulnerability Disclosure (RFC 9116)</h2>
-  <p>This policy accompanies <a href="/.well-known/security.txt"><code>/.well-known/security.txt</code></a>. Report security vulnerabilities responsibly to <a href="mailto:fadhil@fadhil.dev">fadhil@fadhil.dev</a> (subject: <code>[SECURITY REPORT]</code>).</p>
+<section class="card" id="channel">
+  <h2>1. Reporting Channel (RFC 9116)</h2>
+  <p>Machine-readable metadata is published at <a href="/.well-known/security.txt">https://fadhil.dev/.well-known/security.txt</a>. Report suspected security vulnerabilities privately to <a href="mailto:fadhil@fadhil.dev">fadhil@fadhil.dev</a> with Subject: <code>[SECURITY CVD]</code>. Include: (a) affected URL/component; (b) clear, minimal reproduction steps or non-destructive proof-of-concept; (c) potential impact; and (d) your preferred attribution name (if any). <strong>Do not report vulnerabilities publicly via GitHub issues, social media, or forums prior to coordinated remediation.</strong></p>
 </section>
-<section class="card">
-  <h2>2. Scope</h2>
+<section class="card" id="scope">
+  <h2>2. Scope &amp; Out-of-Scope Boundaries</h2>
   <ul>
-    <li><strong>In Scope:</strong> Public production routes, APIs, auth/session logic, TLS/security headers, XSS/injection/SSRF, and data-exposure bugs on <code>https://fadhil.dev</code>.</li>
-    <li><strong>Out of Scope:</strong> Volumetric DoS/DDoS, phishing/social engineering, brute-force attacks, third-party platforms (Cloudflare, Google, GitHub, YouTube), or noisy automated scanners.</li>
+    <li><strong>In Scope:</strong> Publicly served web routes, HTTP headers, client-side JavaScript, and authentication boundary logic operated directly on <code>https://fadhil.dev</code>.</li>
+    <li><strong>Strictly Out of Scope:</strong> Third-party infrastructure (Cloudflare, GitHub, Google Fonts, YouTube, DNS registrars); physical security; social engineering/phishing of the Owner; DoS/DDoS or resource-exhaustion testing; automated noisy vulnerability scanners causing excessive traffic; non-impactful informational headers or theoretical best-practice checklists without demonstrable exploitability; and any domain or host not expressly owned by Fadhil Akbar Cariearsa.</li>
   </ul>
 </section>
-<section class="card">
-  <h2>3. Safe Harbor</h2>
-  <div class="callout ok"><strong>Good-Faith Safe Harbor:</strong> We will not take legal action against researchers who act in good faith, avoid privacy harm/data destruction/service disruption, halt immediately on discovering sensitive data, and allow a reasonable remediation window (typically <strong>90 days</strong>) before public disclosure.</div>
+<section class="card" id="rules">
+  <h2>3. Mandatory Rules of Engagement</h2>
+  <ol>
+    <li>Make a good-faith effort to avoid privacy violations, service disruption, degraded availability, data destruction, or modification of any system state;</li>
+    <li>Do <strong>not</strong> access, download, exfiltrate, retain, or share any personal data, credentials, private files, backups, or environment configurations—stop immediately upon encountering sensitive data and report the exposure;</li>
+    <li>Use only the minimum interaction necessary to confirm the existence of a vulnerability; do not install persistence, backdoors, or web shells;</li>
+    <li>Never demand ransom, payment, extortion, or coercive publicity as a condition of disclosure (<strong>fadhil.dev does not operate a paid bug-bounty program</strong>).</li>
+  </ol>
 </section>
-<section class="card">
-  <h2>4. Security Posture &amp; Response SLA</h2>
-  <ul>
-    <li><strong>Defense-in-Depth:</strong> Zero-3P Pure-Rust 2024 backend, Cloudflare global edge, HTTPS + HSTS preload, CSP, <code>nosniff</code>, <code>Permissions-Policy</code>, and <code>HttpOnly; Secure; SameSite=Strict</code> admin cookies.</li>
-    <li><strong>SLA:</strong> Acknowledgment within <strong>48 hours</strong>, triage within <strong>5 business days</strong>. Public recognition credit available on request (no paid bounty program).</li>
-  </ul>
+<section class="card" id="safeharbor">
+  <h2>4. Conditional Good-Faith Safe Harbor</h2>
+  <p>Security research conducted strictly within the scope and rules above—solely to identify and privately report defects—will be treated by Fadhil Akbar Cariearsa as <strong>authorized, good-faith security research</strong>. Provided you comply fully with every condition of this Policy, Owner waives initiation of civil claims and will not seek criminal referral against you under applicable computer-access laws (including <strong>18 U.S.C. &sect; 1030</strong> and <strong>Indonesia Law No. 11/2008 as amended by Law No. 1/2024</strong>) solely for that authorized testing. <strong>Safe harbor does not bind third-party providers or cover any violation of these rules, extortion, data theft, or public zero-day release.</strong></p>
+</section>
+<section class="card" id="disclosure">
+  <h2>5. Triage Targets &amp; Coordinated Disclosure</h2>
+  <p>We target acknowledgement within <strong>3 business days</strong>, initial severity validation within <strong>7 business days</strong>, and remediation proportional to severity (normally 14&ndash;90 days). Researchers are asked to hold public disclosure until written confirmation that remediation is deployed and verified.</p>
 </section>
 
+    <footer class="foot">
+      <div>&copy; 2027 <strong>Fadhil Akbar Cariearsa</strong> (Malang, East Java, Indonesia). All Rights Reserved. <code>SPDX: LicenseRef-Proprietary</code> &middot; <code>TDM-Reservation: 1</code>. Official Legal &amp; Compliance Documents for the <strong>fadhil.dev</strong> Network.</div>
+      <div class="foot-links"><a href="/legal">Legal Hub</a> <a href="/terms">Terms</a> <a href="/privacy">Privacy</a> <a href="/cookies">Cookies</a> <a href="/disclaimer">Disclaimer</a> <a href="/credits">Credits</a> <a href="/dmca">DMCA</a> <a href="/trademarks">Trademarks</a> <a href="/acceptable-use">Acceptable Use</a> <a href="/ai-policy">AI & TDM Policy</a> <a href="/security">Security</a> <a href="/subprocessors">Subprocessors</a> <a href="/open-source">Open Source</a> <a href="/accessibility">Accessibility</a> <a href="/legal-contact">Legal Contact</a> <a href="/copyright.txt">copyright.txt</a> <a href="/.well-known/tdmrep.json">tdmrep.json</a> <a href="/.well-known/security.txt">security.txt</a></div>
+    </footer>
   </main>
-  <footer class="legal-footer" role="contentinfo">
-    <div class="legal-footer-in">
-      <span>&copy; 2027 <strong>FADHIL AKBAR CARIEARSA</strong>. All Rights Reserved.</span>
-      <div class="legal-footer-links">
-        <a href="/">Home</a>
-        <a href="/legal">Legal</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
-        <a href="/disclaimer">Disclaimer</a>
-        <a href="/credits">Credits</a>
-        <a href="/dmca">DMCA</a>
-        <a href="/security">Security</a>
-        <a href="/accessibility">Accessibility</a>
-        <a href="/copyright.txt">copyright.txt</a>
-      </div>
-    </div>
-  </footer>
 </body>
 </html>

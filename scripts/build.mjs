@@ -73,6 +73,13 @@ for (const required of [
   "dmca/index.html",
   "security/index.html",
   "accessibility/index.html",
+  "legal-contact/index.html",
+  "open-source/index.html",
+  "subprocessors/index.html",
+  "ai-policy/index.html",
+  "acceptable-use/index.html",
+  "trademarks/index.html",
+  "cookies/index.html",
 ]) {
   const full = path.join(distDir, required);
   if (!fs.existsSync(full)) {

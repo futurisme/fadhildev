@@ -1,41 +1,56 @@
 PROPRIETARY LICENSE — ALL RIGHTS RESERVED
-Effective Date: January 1, 2027
+
+Effective Date: January 1, 2027 (Updated: January 2, 2027)
 Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+SPDX-License-Identifier: LicenseRef-Proprietary
 
 Owner / Rights Holder : Fadhil Akbar Cariearsa
+Domicile              : Malang, East Java, Republic of Indonesia
 Official Domain       : https://fadhil.dev/
 Contact Email         : fadhil@fadhil.dev
 Repository            : https://github.com/futurisme/fadhildev
+TDM Reservation       : tdm-reservation: 1 (https://fadhil.dev/ai-policy)
 
 NO LICENSE GRANTED.
-This repository and every file contained herein — including, without limitation,
-all source code, scripts, configuration files, infrastructure definitions,
-documentation, metadata, visual designs, layouts, icons, logos, banners,
-illustrations, images, animations, and derivative works — are the exclusive
-intellectual property of Fadhil Akbar Cariearsa.
+
+This repository and every original file contained herein — including, without
+limitation, all source code, scripts, configuration files, infrastructure
+definitions, documentation, metadata, visual designs, layouts, original icons,
+logos, banners, illustrations, images, animations, and derivative works — are
+the exclusive intellectual property of Fadhil Akbar Cariearsa.
 
 STRICT PROHIBITIONS:
 Without prior, explicit, signed written permission from Fadhil Akbar Cariearsa,
 you are strictly prohibited from:
-  1. Using, executing, deploying, hosting, or displaying any portion of this
-     repository for personal, commercial, educational, or automated purposes.
+  1. Using, executing, deploying, hosting, or displaying any original portion
+     of this repository for personal, commercial, educational, or automated
+     purposes.
   2. Copying, cloning for redistribution, reproducing, mirroring, publishing,
-     sublicensing, selling, renting, or sharing any file or asset.
+     sublicensing, selling, renting, or sharing any original file or asset.
   3. Modifying, adapting, translating, refactoring, decompiling, reverse
-     engineering, or creating derivative works based on any part of this work.
-  4. Scraping, harvesting, indexing for model training, or ingesting this source
-     code or assets into machine-learning or automated generation systems.
-  5. Removing, obscuring, or altering any copyright notice, trademark, or
-     proprietary attribution.
+     engineering, or creating derivative works based on any original work.
+  4. Scraping, harvesting, text-and-data mining (TDM), indexing for model
+     training, or ingesting this source code or assets into machine-learning,
+     AI training, fine-tuning, or RAG systems (express reservation under
+     Directive (EU) 2019/790 Art. 4(3) and EU AI Act Regulation (EU)
+     2024/1689 Art. 53(1)(c)).
+  5. Removing, obscuring, or altering any copyright notice, trademark,
+     proprietary attribution, or TDM-Reservation signal.
 
-GOVERNING LAW:
+THIRD-PARTY ASSETS:
+Third-party trademarks, fonts (SIL OFL 1.1), external embeds, open factual
+references (CC BY-SA 4.0), and curated showroom visuals remain exclusively the
+property of their respective owners; see https://fadhil.dev/credits and
+https://fadhil.dev/open-source.
+
+GOVERNING LAW & RESERVATION:
 Protected internationally under the Berne Convention for the Protection of
-Literary and Artistic Works, the WIPO Copyright Treaty, and applicable laws
-including Law of the Republic of Indonesia No. 28 of 2014 on Copyright
-(Undang-Undang Nomor 28 Tahun 2014 tentang Hak Cipta).
+Literary and Artistic Works, the WIPO Copyright Treaty (1996), the WTO TRIPS
+Agreement, and applicable laws including Law of the Republic of Indonesia
+No. 28 of 2014 on Copyright and Law No. 20 of 2016 on Trademarks and
+Geographical Indications. Public viewing of this repository or website does
+NOT grant any express or implied license, waiver, or right of use. All rights
+not expressly granted in writing by the Rights Holder remain strictly reserved.
 
-Public viewing of this repository or website does NOT grant any express or
-implied license, waiver, or right of use. All rights not expressly granted in
-writing by the Rights Holder remain strictly reserved.
-
+Full Legal Suite: https://fadhil.dev/legal
 Permission & Licensing Inquiries: fadhil@fadhil.dev

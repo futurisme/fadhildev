@@ -2,35 +2,59 @@ Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
 Website: https://fadhil.dev/
 Effective Date: January 1, 2027
 Last Updated: January 2, 2027
+Version: 2.0.0
 SPDX-License-Identifier: LicenseRef-Proprietary
+TDM-Reservation: 1
+TDM-Policy: https://fadhil.dev/ai-policy
 
-ORIGINAL WORKS
-All original source code, architecture, designs, custom banners, SVG icons,
-favicons, compiled binaries, and documentation authored by Fadhil Akbar
-Cariearsa on https://fadhil.dev and https://github.com/futurisme/fadhildev
-are exclusively owned by Fadhil Akbar Cariearsa.
+OWNER & RIGHTS HOLDER
+Fadhil Akbar Cariearsa
+Malang, East Java, Republic of Indonesia
+Official Legal Contact: fadhil@fadhil.dev
+Repository: https://github.com/futurisme/fadhildev
 
-No license is granted. Unauthorized use, copying, modification, redistribution,
-mirroring, creation of derivative works, or unlicensed AI training ingestion
-(W3C TDMRep: tdm-reservation: 1) is strictly prohibited without prior written
-permission from Fadhil Akbar Cariearsa (fadhil@fadhil.dev).
+PROPRIETARY RIGHTS & RESERVATIONS
+All original source code, custom Rust/web engines, scripts, configurations,
+designs, visual layouts, original banners, SVG icons, favicons, compiled
+binaries, metadata schemas, and authored documentation on https://fadhil.dev
+and in github.com/futurisme/fadhildev are exclusively owned by Fadhil Akbar
+Cariearsa.
 
-Protected under the Berne Convention, Indonesia Law No. 28 of 2014 on Copyright
-(UU Hak Cipta), Law No. 27 of 2022 (UU PDP), and Law No. 1 of 2024 (UU ITE).
+No license is granted. Unauthorized copying, reproduction, mirroring,
+distribution, modification, reverse engineering, derivative works, brand
+impersonation, bypassing of code-based access gates, or unlicensed AI/TDM
+training ingestion (Directive (EU) 2019/790 Art. 4(3); EU AI Act Regulation
+(EU) 2024/1689 Art. 53(1)(c); W3C TDMRep tdm-reservation: 1) is strictly
+prohibited without prior signed written permission from Fadhil Akbar Cariearsa.
 
-THIRD-PARTY IP & CREDITS
-Third-party trademarks, platform/social logos, fonts (SIL OFL 1.1), external
-embeds, open reference citations (Wikipedia CC BY-SA 4.0), and 97 curated
-anime/game/character showcase visuals remain the property of their respective
-owners and are attributed strictly under nominative/editorial reference.
+Protected internationally under the Berne Convention, WIPO Copyright Treaty
+(1996), WTO TRIPS Agreement, Indonesia Law No. 28 of 2014 on Copyright,
+Law No. 20 of 2016 on Trademarks and Geographical Indications, Law No. 27 of
+2022 on Personal Data Protection & Government Regulation No. 33 of 2026, and
+Law No. 11 of 2008 as amended by Law No. 19 of 2016 and Law No. 1 of 2024 on
+Electronic Information and Transactions.
 
-OFFICIAL LEGAL DOCUMENTS
-Legal Hub:     https://fadhil.dev/legal
-Privacy:       https://fadhil.dev/privacy
-Terms of Use:  https://fadhil.dev/terms
-Disclaimer:    https://fadhil.dev/disclaimer
-Credits & IP:  https://fadhil.dev/credits
-DMCA/Takedown: https://fadhil.dev/dmca
-Security:      https://fadhil.dev/security
-Accessibility: https://fadhil.dev/accessibility
-TDMRep JSON:   https://fadhil.dev/.well-known/tdmrep.json
+THIRD-PARTY INTELLECTUAL PROPERTY
+Third-party trademarks, platform/skill/social logos, fonts (SIL OFL 1.1),
+embedded players, open factual citations (Wikipedia CC BY-SA 4.0), and all
+97 curated 2026 anime/game/character showroom visuals remain the sole property
+of their respective owners and are attributed for descriptive/editorial reference.
+
+OFFICIAL LEGAL SUITE (100% INTERNATIONAL ENGLISH)
+Legal Hub:          https://fadhil.dev/legal
+Terms of Use:       https://fadhil.dev/terms
+Privacy Policy:     https://fadhil.dev/privacy
+Cookie Notice:      https://fadhil.dev/cookies
+Disclaimer:         https://fadhil.dev/disclaimer
+Credits & IP:       https://fadhil.dev/credits
+DMCA & Takedown:    https://fadhil.dev/dmca
+Trademarks:         https://fadhil.dev/trademarks
+Acceptable Use:     https://fadhil.dev/acceptable-use
+AI & TDM Policy:    https://fadhil.dev/ai-policy
+Security & CVD:     https://fadhil.dev/security
+Subprocessors:      https://fadhil.dev/subprocessors
+Open-Source Notice: https://fadhil.dev/open-source
+Accessibility:      https://fadhil.dev/accessibility
+Legal Contact:      https://fadhil.dev/legal-contact
+TDMRep JSON:        https://fadhil.dev/.well-known/tdmrep.json
+Security.txt:       https://fadhil.dev/.well-known/security.txt

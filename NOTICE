@@ -1,12 +1,18 @@
 fadhil.dev — Official Portfolio & Edge Platform
 Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
-
 SPDX-License-Identifier: LicenseRef-Proprietary
+TDM-Reservation: 1 (https://fadhil.dev/ai-policy)
 
-All source code, configurations, visual designs, icons, banners, images, and
-documentation in this repository are strictly proprietary. Unauthorized use,
-copying, modification, redistribution, or derivative works are strictly
-prohibited without prior written consent from Fadhil Akbar Cariearsa
-(fadhil@fadhil.dev).
+All original source code, configurations, visual designs, banners, icons,
+animations, and documentation in this repository are strictly proprietary.
+Unauthorized use, copying, modification, redistribution, scraping, or AI/TDM
+training ingestion is prohibited without prior signed written consent from
+Fadhil Akbar Cariearsa (fadhil@fadhil.dev).
 
-See LICENSE and COPYRIGHT.md for full legal terms.
+Third-party fonts (SIL OFL 1.1), trademarks, logos, open-encyclopedia
+references (CC BY-SA 4.0), and 97 curated 2026 showcase visuals remain the
+property of their respective owners and are attributed at:
+  - https://fadhil.dev/credits
+  - https://fadhil.dev/open-source
+
+See LICENSE, COPYRIGHT.md, and https://fadhil.dev/legal for full legal terms.

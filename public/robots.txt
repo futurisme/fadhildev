@@ -1,15 +1,22 @@
 # Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
-# Terms: https://fadhil.dev/copyright.txt
+# Terms: https://fadhil.dev/terms | AI & TDM Policy: https://fadhil.dev/ai-policy
 # robots.txt for https://fadhil.dev (Updated: 2027-01-02)
-# RFC 9309 compliant — open indexing & full information access for all search engines,
-# browsers, social previews, AI search citations, and AI research assistants.
-# Private consoles & studios (/console, /admin/miyamura, /carimusic, /carivideo) & APIs are governed via X-Robots-Tag: noindex, nofollow
-# rather than Disallow so crawlers cleanly observe the noindex directive.
+#
+# As a condition of accessing this website, you agree to abide by the following
+# content signals (Cloudflare Content Signals Policy):
+#   search   = yes (building a search index and providing standard links/snippets)
+#   ai-input = no  (no bulk RAG / live AI answer grounding ingestion without license)
+#   ai-train = no  (no AI/ML model training, fine-tuning, or dataset compilation)
+#
+# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF
+# RIGHTS UNDER ARTICLE 4(3) OF DIRECTIVE (EU) 2019/790 AND ARTICLE 53(1)(c) OF
+# REGULATION (EU) 2024/1689 (EU AI ACT). TDMRep: https://fadhil.dev/.well-known/tdmrep.json
 
 User-agent: *
+Content-Signal: search=yes, ai-input=no, ai-train=no
 Allow: /
 
-# Google
+# Search Engines (Permitted for discovery & standard indexing)
 User-agent: Googlebot
 Allow: /
 
@@ -25,13 +32,6 @@ Allow: /
 User-agent: Storebot-Google
 Allow: /
 
-User-agent: GoogleOther
-Allow: /
-
-User-agent: Google-Extended
-Allow: /
-
-# Microsoft Bing & Copilot
 User-agent: Bingbot
 Allow: /
 
@@ -44,14 +44,9 @@ Allow: /
 User-agent: AdIdxBot
 Allow: /
 
-# Apple (Safari, Spotlight, Siri, Apple Intelligence)
 User-agent: Applebot
 Allow: /
 
-User-agent: Applebot-Extended
-Allow: /
-
-# Independent & Regional Search Engines
 User-agent: DuckDuckBot
 Allow: /
 
@@ -70,62 +65,7 @@ Allow: /
 User-agent: Amzn-SearchBot
 Allow: /
 
-# OpenAI (ChatGPT Search, Live Fetch, Model Research)
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: GPTBot
-Allow: /
-
-# Anthropic (Claude Search, Live Fetch, Indexing)
-User-agent: ClaudeBot
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: anthropic-ai
-Allow: /
-
-# Perplexity AI
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
-
-# Meta AI & Previews
-User-agent: meta-externalagent
-Allow: /
-
-User-agent: meta-externalfetcher
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
-# xAI, Mistral, ByteDance, CommonCrawl & Social Browsers
-User-agent: GrokBot
-Allow: /
-
-User-agent: xAI-Bot
-Allow: /
-
-User-agent: MistralAI-User
-Allow: /
-
-User-agent: Bytespider
-Allow: /
-
-User-agent: CCBot
-Allow: /
-
+# Social Link Previews (Permitted)
 User-agent: Twitterbot
 Allow: /
 
@@ -143,6 +83,59 @@ Allow: /
 
 User-agent: Slackbot
 Allow: /
+
+User-agent: facebookexternalhit
+Allow: /
+
+# AI Search & User-Initiated Citation Fetch (Allowed for search discovery only; no training)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+# AI Model Training & Bulk Dataset Crawlers (EXPRESSLY RESERVED / DISALLOWED)
+User-agent: GPTBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: Applebot-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: anthropic-ai
+Disallow: /
+
+User-agent: meta-externalagent
+Disallow: /
+
+User-agent: meta-externalfetcher
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: GoogleOther
+Disallow: /
 
 Sitemap: https://fadhil.dev/sitemap.xml
 Sitemap: https://fadhil.dev/sitemap-images.xml
