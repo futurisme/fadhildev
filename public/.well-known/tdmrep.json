@@ -1,7 +1,22 @@
 [
   {
-    "location": "/",
+    "location": "/carivideo",
     "tdm-reservation": 1,
+    "tdm-policy": "https://fadhil.dev/ai-policy"
+  },
+  {
+    "location": "/carimusic",
+    "tdm-reservation": 1,
+    "tdm-policy": "https://fadhil.dev/ai-policy"
+  },
+  {
+    "location": "/console",
+    "tdm-reservation": 1,
+    "tdm-policy": "https://fadhil.dev/ai-policy"
+  },
+  {
+    "location": "/",
+    "tdm-reservation": 0,
     "tdm-policy": "https://fadhil.dev/ai-policy"
   }
 ]

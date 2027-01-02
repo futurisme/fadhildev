@@ -1,13 +1,14 @@
 fadhil.dev — Official Portfolio & Edge Platform
-Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+Copyright (c) 2027 Fadhil Akbar Cariearsa.
 SPDX-License-Identifier: LicenseRef-Proprietary
-TDM-Reservation: 1 (https://fadhil.dev/ai-policy)
+TDM-Reservation: 0 (https://fadhil.dev/ai-policy)
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
-All original source code, configurations, visual designs, banners, icons,
-animations, and documentation in this repository are strictly proprietary.
-Unauthorized use, copying, modification, redistribution, scraping, or AI/TDM
-training ingestion is prohibited without prior signed written consent from
-Fadhil Akbar Cariearsa (fadhil@fadhil.dev).
+All publicly accessible pages and original informational content on https://fadhil.dev
+are expressly OPEN for free access, use, crawling, search indexing, real-time AI
+grounding (including Google Chrome AI / Gemini in Chrome), RAG, citations, and TDM.
+Only the authenticated private routes /carivideo, /carimusic, and /console (plus
+internal operational/admin APIs) remain strictly private (TDM-Reservation: 1).
 
 Third-party fonts (SIL OFL 1.1), trademarks, logos, open-encyclopedia
 references (CC BY-SA 4.0), and 97 curated 2026 showcase visuals remain the
@@ -15,4 +16,4 @@ property of their respective owners and are attributed at:
   - https://fadhil.dev/credits
   - https://fadhil.dev/open-source
 
-See LICENSE, COPYRIGHT.md, and https://fadhil.dev/legal for full legal terms.
+See LICENSE, COPYRIGHT.md, https://fadhil.dev/ai-policy, and https://fadhil.dev/legal.

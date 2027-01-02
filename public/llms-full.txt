@@ -81,6 +81,28 @@ Every visual asset under `https://fadhil.dev` is partitioned cleanly by role and
 - Dedicated per-directory OpenGraph cards: `/assets/directories/<directory>/og-preview.png`
 - 2026 Showrooms isolated media pools: `/2026/assets/`, `/2026/game/assets/`, `/2026/character/assets/`
 
-## Copyright & Terms
+## 7. Open Public Access, Real-Time AI & Legal Suite (15 Documents)
+All public routes on `https://fadhil.dev` are expressly open for free human access, use, crawling, search indexing, real-time Google Chrome AI / Gemini grounding, RAG, citations, and AI/TDM processing (`Content-Signal: search=yes, ai-input=yes, ai-train=yes`; `tdm-reservation: 0`). Only `/carivideo`, `/carimusic`, and `/console` (plus internal operational/admin APIs) remain private (`noindex, nofollow`, `tdm-reservation: 1`).
 
-Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved. Unauthorized use, copying, modification, or redistribution is strictly prohibited without written permission. Terms: https://fadhil.dev/copyright.txt
+- Legal Hub: https://fadhil.dev/legal
+- Terms of Use: https://fadhil.dev/terms
+- Privacy Policy: https://fadhil.dev/privacy
+- Cookie Notice: https://fadhil.dev/cookies
+- Disclaimer: https://fadhil.dev/disclaimer
+- Credits & IP (97 Works): https://fadhil.dev/credits
+- DMCA & Notice-and-Action: https://fadhil.dev/dmca
+- Trademarks: https://fadhil.dev/trademarks
+- Acceptable Use Policy: https://fadhil.dev/acceptable-use
+- Open AI & TDM Policy: https://fadhil.dev/ai-policy
+- Security & Safe Harbor: https://fadhil.dev/security
+- Subprocessors: https://fadhil.dev/subprocessors
+- Open-Source Licenses: https://fadhil.dev/open-source
+- Accessibility Statement: https://fadhil.dev/accessibility
+- Legal Contact: https://fadhil.dev/legal-contact
+- W3C TDMRep: https://fadhil.dev/.well-known/tdmrep.json
+- Robots.txt: https://fadhil.dev/robots.txt
+- Security.txt: https://fadhil.dev/.well-known/security.txt
+- Copyright Notice: https://fadhil.dev/copyright.txt
+
+## Copyright & Open-Access Policy
+Copyright (c) 2027 Fadhil Akbar Cariearsa. Public routes are open (`tdm-reservation: 0`, `search=yes, ai-input=yes, ai-train=yes`), excluding `/carivideo`, `/carimusic`, and `/console`. Third-party assets listed at https://fadhil.dev/credits remain the property of their respective owners. Policy: https://fadhil.dev/ai-policy

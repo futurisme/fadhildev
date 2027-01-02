@@ -67,9 +67,26 @@ Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, 
 - [Discord](https://discord.com/users/1323914885238624298)
 - [Roblox](https://www.roblox.com/users/profile?username=therealjeff_roblox)
 
-## Access & API Boundaries
-- Public showcase & info pages are open for search indexing and reading.
-- Authenticated operational routes (`/console`, `/admin/miyamura`, `/api/compute/status`, `/roblox/api/host`, `/roblox/api/logs`) require session authentication and are tagged `noindex, nofollow`.
+## Access & AI Policy Boundaries (Open Public Network)
+- **ALL public routes on `https://fadhil.dev` are 100% open** for free human access, use, crawling, search indexing, real-time AI grounding (including **Google Chrome AI / Gemini in Chrome**, `Google-Extended`, `GoogleOther`, and `Googlebot`), RAG, citation, and AI/TDM processing (`Content-Signal: search=yes, ai-input=yes, ai-train=yes`; `tdm-reservation: 0`).
+- **Strictly excluded private routes:** `/carivideo`, `/carimusic`, and `/console` (plus internal operational APIs and `/admin/miyamura`) require authentication and are marked `noindex, nofollow` and `tdm-reservation: 1`.
+
+## Legal, Governance & Open-Access Policy Suite (15 Documents)
+- [Legal, Compliance & Governance Hub](https://fadhil.dev/legal): Master index and version ledger for all 15 legal documents.
+- [Terms of Use](https://fadhil.dev/terms): Open public access, use, indexing, crawling, and real-time AI grounding terms.
+- [Privacy Policy](https://fadhil.dev/privacy): Global data protection notice (Indonesia UU PDP / GR 33/2026, GDPR, UK GDPR, CCPA/CPRA).
+- [Cookie & Local Storage Notice](https://fadhil.dev/cookies): Strictly necessary storage disclosure; zero ad cookies.
+- [Legal & Editorial Disclaimer](https://fadhil.dev/disclaimer): Non-affiliation, synthesized `/wiki` notice, and telemetry caveats.
+- [Credits & IP Attribution Registry](https://fadhil.dev/credits): Verified attribution for 97 curated 2026 anime/game/character works, logos, and fonts.
+- [DMCA & Notice-and-Action](https://fadhil.dev/dmca): Takedown and counter-notice procedure.
+- [Trademark & Brand Notice](https://fadhil.dev/trademarks): Brand identity and nominative fair use notice.
+- [Acceptable Use Policy](https://fadhil.dev/acceptable-use): Open crawling etiquette and private-route security boundaries.
+- [Open AI, Real-Time Grounding & TDM Policy](https://fadhil.dev/ai-policy): Express open permission (`tdm-reservation: 0`, `search=yes, ai-input=yes, ai-train=yes`) for Google Chrome AI / Gemini, search, RAG, and TDM.
+- [Security & Safe Harbor (RFC 9116)](https://fadhil.dev/security): Coordinated Vulnerability Disclosure (CVD) safe harbor.
+- [Subprocessors & Infrastructure](https://fadhil.dev/subprocessors): Hosting, CDN, font, and transfer disclosures.
+- [Open-Source & Font Licenses](https://fadhil.dev/open-source): Upstream license boundaries (SIL OFL 1.1, CC BY-SA 4.0).
+- [Accessibility Statement](https://fadhil.dev/accessibility): WCAG 2.2 AA accessibility disclosures.
+- [Official Legal Contact](https://fadhil.dev/legal-contact): Single point of contact (`fadhil@fadhil.dev`).
 
 ## Machine-Readable Discovery Files
 
@@ -81,6 +98,8 @@ Fadhil Akbar Cariearsa is a generalist hobbyist, full-stack software developer, 
 - [OpenSearch Description](https://fadhil.dev/opensearch.xml)
 - [Security Policy (RFC 9116)](https://fadhil.dev/.well-known/security.txt)
 - [Humans.txt Credits](https://fadhil.dev/humans.txt)
-- [Copyright & Proprietary Terms](https://fadhil.dev/copyright.txt)
+- [W3C TDMRep Open Manifest](https://fadhil.dev/.well-known/tdmrep.json)
+- [Robots.txt Open AI Directives](https://fadhil.dev/robots.txt)
+- [Copyright & Open-Access Terms](https://fadhil.dev/copyright.txt)
 
-> Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved. Unauthorized use, copying, or modification is strictly prohibited.
+> Copyright (c) 2027 Fadhil Akbar Cariearsa. Open Public Access (`tdm-reservation: 0`, `search=yes, ai-input=yes, ai-train=yes`) across all public routes of https://fadhil.dev, excluding `/carivideo`, `/carimusic`, and `/console`. Full policy: https://fadhil.dev/ai-policy

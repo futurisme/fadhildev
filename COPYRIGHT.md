@@ -8,7 +8,7 @@
 - **Jurisdiction / Domicile:** Malang, East Java, Republic of Indonesia
 - **Official Legal Contact:** `fadhil@fadhil.dev`
 - **SPDX Identifier:** `LicenseRef-Proprietary`
-- **W3C TDMRep:** `tdm-reservation: 1` (`https://fadhil.dev/.well-known/tdmrep.json`)
+- **W3C TDMRep:** `tdm-reservation: 0` (open on `/`; `1` only on `/carivideo`, `/carimusic`, `/console`) (`https://fadhil.dev/.well-known/tdmrep.json`)
 - **Effective Date:** January 1, 2027 &middot; **Last Updated:** January 2, 2027 &middot; **Version:** 2.0.0
 
 ## Exclusive Ownership & Strict Prohibitions
@@ -20,7 +20,7 @@ All original source code, scripts, configuration files, infrastructure definitio
 1. Using, executing, deploying, hosting, or displaying any original code or asset.
 2. Copying, cloning for redistribution, reproducing, mirroring, publishing, sublicensing, selling, or sharing any file or asset.
 3. Modifying, adapting, translating, refactoring, decompiling, reverse engineering, or creating derivative works.
-4. Scraping, harvesting, text-and-data mining (TDM), or ingesting any original content or code into machine-learning or AI model training, fine-tuning, or RAG systems (**express reservation of rights under Directive (EU) 2019/790 Art. 4(3) and EU AI Act Regulation (EU) 2024/1689 Art. 53(1)(c)**).
+4. Accessing or extracting authenticated private routes (`/carivideo`, `/carimusic`, `/console`, and internal operational/admin APIs). By contrast, all **public routes** on `https://fadhil.dev` are expressly open for free access, use, crawling, search indexing, real-time AI grounding (including Google Chrome AI / Gemini in Chrome), RAG, citations, and AI/TDM processing (`Content-Signal: search=yes, ai-input=yes, ai-train=yes`, `tdm-reservation: 0`).
 5. Removing, obscuring, or altering any copyright notice, trademark, attribution, or `TDM-Reservation` header/tag.
 
 ## Applicable Legal Frameworks

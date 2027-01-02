@@ -1,13 +1,12 @@
-# Cloudflare Workers Static Assets Security & Cache Headers for https://fadhil.dev
-# Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
-# Updated: 2027-01-02
+# Cloudflare Workers Static Assets Security, Cache & Open-AI Headers for https://fadhil.dev
+# Copyright (c) 2027 Fadhil Akbar Cariearsa. Updated: 2027-01-02
 # Note: Rules are strictly non-overlapping so Cloudflare never appends duplicate headers.
-# X-Robots-Tag is intentionally scoped to indexable HTML pages (never global /*) so
-# HTTP 404 responses cleanly honor <meta name="robots" content="noindex, follow">.
+# Public routes declare Content-Signal: search=yes, ai-input=yes, ai-train=yes and TDM-Reservation: 0.
+# Only private routes (/console, /admin/miyamura, /carimusic, /carivideo) remain strictly excluded.
 
 /*
   X-Content-Type-Options: nosniff
-  Content-Security-Policy: object-src 'none'; base-uri 'self'; frame-ancestors 'self'
+  Content-Security-Policy: default-src 'self' https: data: blob:; script-src 'self' 'unsafe-inline' https://www.youtube.com https://s.ytimg.com; style-src 'self' 'unsafe-inline' https:; img-src 'self' https: data: blob:; media-src 'self' https: data: blob:; connect-src 'self' https: wss:; font-src 'self' https: data:; object-src 'none'; base-uri 'self'; form-action 'self'; frame-ancestors 'self'; upgrade-insecure-requests
   Referrer-Policy: strict-origin-when-cross-origin
   Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
   Permissions-Policy: geolocation=(), payment=(), usb=()
@@ -15,28 +14,42 @@
 /
   Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
-  Link: <https://fadhil.dev/>; rel="canonical"
+  Access-Control-Allow-Origin: *
+  Link: <https://fadhil.dev/>; rel="canonical", <https://fadhil.dev/sitemap.xml>; rel="sitemap"; type="application/xml", <https://fadhil.dev/llms.txt>; rel="describedby"; type="text/markdown", <https://fadhil.dev/ai-policy>; rel="tdm-policy"
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
   TDM-Policy: https://fadhil.dev/ai-policy
 
 /index.html
   Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=0, must-revalidate
-  Link: <https://fadhil.dev/>; rel="canonical"
+  Access-Control-Allow-Origin: *
+  Link: <https://fadhil.dev/>; rel="canonical", <https://fadhil.dev/sitemap.xml>; rel="sitemap"; type="application/xml", <https://fadhil.dev/llms.txt>; rel="describedby"; type="text/markdown", <https://fadhil.dev/ai-policy>; rel="tdm-policy"
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
+  TDM-Policy: https://fadhil.dev/ai-policy
 
 /seo
   Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=300, must-revalidate
+  Access-Control-Allow-Origin: *
   Link: <https://fadhil.dev/seo>; rel="canonical"
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
+  TDM-Policy: https://fadhil.dev/ai-policy
 
 /seo/
   Content-Type: text/html; charset=utf-8
   Cache-Control: public, max-age=300, must-revalidate
+  Access-Control-Allow-Origin: *
   Link: <https://fadhil.dev/seo>; rel="canonical"
   X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
+  TDM-Policy: https://fadhil.dev/ai-policy
 
 /seo/api/*
   Cache-Control: no-store
@@ -45,34 +58,50 @@
 /console
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow
+  TDM-Reservation: 1
+  Content-Signal: search=no, ai-input=no, ai-train=no
 
 /console/*
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow
+  TDM-Reservation: 1
+  Content-Signal: search=no, ai-input=no, ai-train=no
 
 /admin/miyamura
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow
+  TDM-Reservation: 1
+  Content-Signal: search=no, ai-input=no, ai-train=no
 
 /admin/miyamura/*
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow
+  TDM-Reservation: 1
+  Content-Signal: search=no, ai-input=no, ai-train=no
 
 /carimusic
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow
+  TDM-Reservation: 1
+  Content-Signal: search=no, ai-input=no, ai-train=no
 
 /carimusic/*
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow
+  TDM-Reservation: 1
+  Content-Signal: search=no, ai-input=no, ai-train=no
 
 /carivideo
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow
+  TDM-Reservation: 1
+  Content-Signal: search=no, ai-input=no, ai-train=no
 
 /carivideo/*
   Cache-Control: no-store
   X-Robots-Tag: noindex, nofollow
+  TDM-Reservation: 1
+  Content-Signal: search=no, ai-input=no, ai-train=no
 
 /404.html
   Content-Type: text/html; charset=utf-8
@@ -153,21 +182,29 @@
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Type: application/xml; charset=utf-8
   Access-Control-Allow-Origin: *
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
 
 /sitemap-images.xml
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Type: application/xml; charset=utf-8
   Access-Control-Allow-Origin: *
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
 
 /sitemap-wiki.xml
   Cache-Control: public, max-age=1800, must-revalidate
   Content-Type: application/xml; charset=utf-8
   Access-Control-Allow-Origin: *
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
 
 /sitemap-autonomous.xml
   Cache-Control: public, max-age=1800, must-revalidate
   Content-Type: application/xml; charset=utf-8
   Access-Control-Allow-Origin: *
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
 
 /opensearch.xml
   Cache-Control: public, max-age=3600, must-revalidate
@@ -192,162 +229,50 @@
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Type: text/plain; charset=utf-8
   Access-Control-Allow-Origin: *
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
 
 /humans.txt
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Type: text/plain; charset=utf-8
   Access-Control-Allow-Origin: *
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
 
 /copyright.txt
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Type: text/plain; charset=utf-8
   Access-Control-Allow-Origin: *
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
 
 /.well-known/security.txt
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Type: text/plain; charset=utf-8
   Access-Control-Allow-Origin: *
 
+/.well-known/tdmrep.json
+  Cache-Control: public, max-age=3600, must-revalidate
+  Content-Type: application/json; charset=utf-8
+  Access-Control-Allow-Origin: *
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
+
 /llms.txt
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Type: text/markdown; charset=utf-8
   Access-Control-Allow-Origin: *
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
 
 /llms-full.txt
   Cache-Control: public, max-age=3600, must-revalidate
   Content-Type: text/markdown; charset=utf-8
   Access-Control-Allow-Origin: *
+  Content-Signal: search=yes, ai-input=yes, ai-train=yes
+  TDM-Reservation: 0
 
 /sw.js
   Cache-Control: public, max-age=0, must-revalidate
   Service-Worker-Allowed: /
   Content-Type: application/javascript; charset=utf-8
-
-/legal
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/legal>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/terms
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/terms>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/privacy
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/privacy>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/cookies
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/cookies>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/disclaimer
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/disclaimer>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/credits
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/credits>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/dmca
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/dmca>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/trademarks
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/trademarks>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/acceptable-use
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/acceptable-use>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/ai-policy
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/ai-policy>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/security
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/security>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/subprocessors
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/subprocessors>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/open-source
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/open-source>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/accessibility
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/accessibility>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/legal-contact
-  Content-Type: text/html; charset=utf-8
-  Cache-Control: public, max-age=3600, must-revalidate
-  Link: <https://fadhil.dev/legal-contact>; rel="canonical"
-  X-Robots-Tag: index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1
-  TDM-Reservation: 1
-  TDM-Policy: https://fadhil.dev/ai-policy
-
-/legal/styles.css
-  Content-Type: text/css; charset=utf-8
-  Cache-Control: public, max-age=86400, must-revalidate
-
-/.well-known/tdmrep.json
-  Cache-Control: public, max-age=3600, must-revalidate
-  Content-Type: application/json; charset=utf-8
-  Access-Control-Allow-Origin: *

@@ -9,7 +9,7 @@ Domicile              : Malang, East Java, Republic of Indonesia
 Official Domain       : https://fadhil.dev/
 Contact Email         : fadhil@fadhil.dev
 Repository            : https://github.com/futurisme/fadhildev
-TDM Reservation       : tdm-reservation: 1 (https://fadhil.dev/ai-policy)
+TDM Reservation       : tdm-reservation: 0 (open on /; 1 on /carivideo, /carimusic, /console)
 
 NO LICENSE GRANTED.
 
@@ -29,11 +29,11 @@ you are strictly prohibited from:
      sublicensing, selling, renting, or sharing any original file or asset.
   3. Modifying, adapting, translating, refactoring, decompiling, reverse
      engineering, or creating derivative works based on any original work.
-  4. Scraping, harvesting, text-and-data mining (TDM), indexing for model
-     training, or ingesting this source code or assets into machine-learning,
-     AI training, fine-tuning, or RAG systems (express reservation under
-     Directive (EU) 2019/790 Art. 4(3) and EU AI Act Regulation (EU)
-     2024/1689 Art. 53(1)(c)).
+  4. Circumventing authentication on private routes (/carivideo, /carimusic,
+     /console, and internal admin/operational APIs). Note: all public routes
+     on https://fadhil.dev are expressly OPEN for free access, use, crawling,
+     search indexing, real-time AI grounding (including Google Chrome AI /
+     Gemini in Chrome), RAG, and TDM (search=yes, ai-input=yes, ai-train=yes).
   5. Removing, obscuring, or altering any copyright notice, trademark,
      proprietary attribution, or TDM-Reservation signal.
 

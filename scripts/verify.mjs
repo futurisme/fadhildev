@@ -170,6 +170,21 @@ const rssXml = fs.readFileSync(path.join(publicDir, "rss.xml"), "utf8");
 check(feedXml.includes("<rights>"), "feed.xml missing <rights>");
 check(rssXml.includes("<copyright>"), "rss.xml missing <copyright>");
 
+// 7.95. Verify Open Public Access, Real-Time Chrome AI & Private Route Exclusion
+const robotsCheck = fs.readFileSync(path.join(publicDir, "robots.txt"), "utf8");
+check(robotsCheck.includes("Content-Signal: search=yes, ai-input=yes, ai-train=yes"), "robots.txt missing open Content-Signal");
+check(!/^Disallow:\s*\/\s*$/m.test(robotsCheck), "robots.txt must NOT Disallow: / for any bot");
+for (const priv of ["/carivideo", "/carimusic", "/console"]) {
+  check(robotsCheck.includes(`Disallow: ${priv}`), `robots.txt missing Disallow: ${priv}`);
+}
+const tdmCheck = JSON.parse(fs.readFileSync(path.join(publicDir, ".well-known/tdmrep.json"), "utf8"));
+check(Array.isArray(tdmCheck) && tdmCheck.some((e) => e.location === "/" && e["tdm-reservation"] === 0), "tdmrep.json must set tdm-reservation: 0 on /");
+check(tdmCheck.some((e) => e.location === "/console" && e["tdm-reservation"] === 1), "tdmrep.json must set tdm-reservation: 1 on /console");
+const llmsCheck = fs.readFileSync(path.join(publicDir, "llms.txt"), "utf8");
+for (const legPath of ["/legal", "/terms", "/privacy", "/ai-policy", "/credits", "/legal-contact"]) {
+  check(llmsCheck.includes(`https://fadhil.dev${legPath}`), `llms.txt missing legal link ${legPath}`);
+}
+
 // 8. Verify dist/ exists if built
 check(fs.existsSync(path.join(distDir, "index.html")), "dist/index.html missing (run npm run build first)");
 check(fs.existsSync(path.join(distDir, "_routes.json")), "dist/_routes.json missing");

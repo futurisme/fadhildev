@@ -1,10 +1,11 @@
-Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
+Copyright (c) 2027 Fadhil Akbar Cariearsa.
 Website: https://fadhil.dev/
 Effective Date: January 1, 2027
 Last Updated: January 2, 2027
-Version: 2.0.0
+Version: 2.1.0
 SPDX-License-Identifier: LicenseRef-Proprietary
-TDM-Reservation: 1
+TDM-Reservation: 0
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 TDM-Policy: https://fadhil.dev/ai-policy
 
 OWNER & RIGHTS HOLDER
@@ -13,32 +14,24 @@ Malang, East Java, Republic of Indonesia
 Official Legal Contact: fadhil@fadhil.dev
 Repository: https://github.com/futurisme/fadhildev
 
-PROPRIETARY RIGHTS & RESERVATIONS
-All original source code, custom Rust/web engines, scripts, configurations,
-designs, visual layouts, original banners, SVG icons, favicons, compiled
-binaries, metadata schemas, and authored documentation on https://fadhil.dev
-and in github.com/futurisme/fadhildev are exclusively owned by Fadhil Akbar
-Cariearsa.
+OPEN PUBLIC ACCESS, INDEXING, CRAWLING & REAL-TIME AI GRANT
+All publicly accessible web pages, metadata, feeds, sitemaps, documentation, and
+original informational content on https://fadhil.dev are expressly OPEN for free
+public access, use, crawling, search indexing, real-time AI grounding (including
+Google Chrome AI / Gemini in Chrome, Google-Extended, GoogleOther, and Googlebot),
+RAG retrieval, citation, and automated Text & Data Mining (TDM)
+(tdm-reservation: 0; Content-Signal: search=yes, ai-input=yes, ai-train=yes).
 
-No license is granted. Unauthorized copying, reproduction, mirroring,
-distribution, modification, reverse engineering, derivative works, brand
-impersonation, bypassing of code-based access gates, or unlicensed AI/TDM
-training ingestion (Directive (EU) 2019/790 Art. 4(3); EU AI Act Regulation
-(EU) 2024/1689 Art. 53(1)(c); W3C TDMRep tdm-reservation: 1) is strictly
-prohibited without prior signed written permission from Fadhil Akbar Cariearsa.
-
-Protected internationally under the Berne Convention, WIPO Copyright Treaty
-(1996), WTO TRIPS Agreement, Indonesia Law No. 28 of 2014 on Copyright,
-Law No. 20 of 2016 on Trademarks and Geographical Indications, Law No. 27 of
-2022 on Personal Data Protection & Government Regulation No. 33 of 2026, and
-Law No. 11 of 2008 as amended by Law No. 19 of 2016 and Law No. 1 of 2024 on
-Electronic Information and Transactions.
+EXCLUDED PRIVATE ROUTES (TDM-Reservation: 1; noindex, nofollow)
+The authenticated private routes /carivideo, /carimusic, and /console (plus
+internal operational/admin APIs) remain strictly private and excluded from
+public access, crawling, indexing, and AI extraction.
 
 THIRD-PARTY INTELLECTUAL PROPERTY
 Third-party trademarks, platform/skill/social logos, fonts (SIL OFL 1.1),
 embedded players, open factual citations (Wikipedia CC BY-SA 4.0), and all
 97 curated 2026 anime/game/character showroom visuals remain the sole property
-of their respective owners and are attributed for descriptive/editorial reference.
+of their respective owners and are attributed at https://fadhil.dev/credits.
 
 OFFICIAL LEGAL SUITE (100% INTERNATIONAL ENGLISH)
 Legal Hub:          https://fadhil.dev/legal
@@ -50,7 +43,7 @@ Credits & IP:       https://fadhil.dev/credits
 DMCA & Takedown:    https://fadhil.dev/dmca
 Trademarks:         https://fadhil.dev/trademarks
 Acceptable Use:     https://fadhil.dev/acceptable-use
-AI & TDM Policy:    https://fadhil.dev/ai-policy
+Open AI & TDM:      https://fadhil.dev/ai-policy
 Security & CVD:     https://fadhil.dev/security
 Subprocessors:      https://fadhil.dev/subprocessors
 Open-Source Notice: https://fadhil.dev/open-source

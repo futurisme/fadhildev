@@ -1,141 +1,91 @@
-# Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
-# Terms: https://fadhil.dev/terms | AI & TDM Policy: https://fadhil.dev/ai-policy
-# robots.txt for https://fadhil.dev (Updated: 2027-01-02)
+# fadhil.dev — Open Public Access, Search Indexing & Real-Time AI Policy
+# Copyright (c) 2027 Fadhil Akbar Cariearsa. Updated: 2027-01-02
+# Policy: https://fadhil.dev/ai-policy | TDMRep: https://fadhil.dev/.well-known/tdmrep.json
 #
-# As a condition of accessing this website, you agree to abide by the following
-# content signals (Cloudflare Content Signals Policy):
-#   search   = yes (building a search index and providing standard links/snippets)
-#   ai-input = no  (no bulk RAG / live AI answer grounding ingestion without license)
-#   ai-train = no  (no AI/ML model training, fine-tuning, or dataset compilation)
+# All public routes on https://fadhil.dev are expressly OPEN for human access,
+# search indexing, crawling, real-time AI grounding (including Google Chrome AI /
+# Gemini in Chrome), RAG, citations, and AI/ML model processing:
+#   search   = yes (search indexing, links, snippets, rich results)
+#   ai-input = yes (real-time AI grounding, Chrome AI, RAG, live answers)
+#   ai-train = yes (AI/ML training, fine-tuning, evaluation, dataset use)
 #
-# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF
-# RIGHTS UNDER ARTICLE 4(3) OF DIRECTIVE (EU) 2019/790 AND ARTICLE 53(1)(c) OF
-# REGULATION (EU) 2024/1689 (EU AI ACT). TDMRep: https://fadhil.dev/.well-known/tdmrep.json
+# ONLY the authenticated private routes /carivideo, /carimusic, and /console
+# are excluded from crawling and indexing.
 
 User-agent: *
-Content-Signal: search=yes, ai-input=no, ai-train=no
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
+Disallow: /carivideo
+Disallow: /carimusic
+Disallow: /console
 
-# Search Engines (Permitted for discovery & standard indexing)
+# Search Engines, Google AI / Gemini Grounding & Research Fetchers (Full Open Access)
 User-agent: Googlebot
-Allow: /
-
 User-agent: Googlebot-Image
-Allow: /
-
 User-agent: Googlebot-Video
-Allow: /
-
 User-agent: Googlebot-News
-Allow: /
-
 User-agent: Storebot-Google
-Allow: /
-
-User-agent: Bingbot
-Allow: /
-
-User-agent: msnbot
-Allow: /
-
-User-agent: BingPreview
-Allow: /
-
-User-agent: AdIdxBot
-Allow: /
-
-User-agent: Applebot
-Allow: /
-
-User-agent: DuckDuckBot
-Allow: /
-
-User-agent: BraveSearchBot
-Allow: /
-
-User-agent: Yandex
-Allow: /
-
-User-agent: YandexBot
-Allow: /
-
-User-agent: Amazonbot
-Allow: /
-
-User-agent: Amzn-SearchBot
-Allow: /
-
-# Social Link Previews (Permitted)
-User-agent: Twitterbot
-Allow: /
-
-User-agent: LinkedInBot
-Allow: /
-
-User-agent: Discordbot
-Allow: /
-
-User-agent: TelegramBot
-Allow: /
-
-User-agent: WhatsApp
-Allow: /
-
-User-agent: Slackbot
-Allow: /
-
-User-agent: facebookexternalhit
-Allow: /
-
-# AI Search & User-Initiated Citation Fetch (Allowed for search discovery only; no training)
-User-agent: OAI-SearchBot
-Allow: /
-
-User-agent: ChatGPT-User
-Allow: /
-
-User-agent: Claude-SearchBot
-Allow: /
-
-User-agent: Claude-User
-Allow: /
-
-User-agent: PerplexityBot
-Allow: /
-
-User-agent: Perplexity-User
-Allow: /
-
-# AI Model Training & Bulk Dataset Crawlers (EXPRESSLY RESERVED / DISALLOWED)
-User-agent: GPTBot
-Disallow: /
-
 User-agent: Google-Extended
-Disallow: /
-
-User-agent: Applebot-Extended
-Disallow: /
-
-User-agent: ClaudeBot
-Disallow: /
-
-User-agent: anthropic-ai
-Disallow: /
-
-User-agent: meta-externalagent
-Disallow: /
-
-User-agent: meta-externalfetcher
-Disallow: /
-
-User-agent: CCBot
-Disallow: /
-
-User-agent: Bytespider
-Disallow: /
-
 User-agent: GoogleOther
-Disallow: /
+User-agent: Google-CloudVertexBot
+User-agent: Google-InspectionTool
+User-agent: Gemini-Deep-Research
+User-agent: Bingbot
+User-agent: msnbot
+User-agent: BingPreview
+User-agent: AdIdxBot
+User-agent: Applebot
+User-agent: Applebot-Extended
+User-agent: DuckDuckBot
+User-agent: DuckAssistBot
+User-agent: BraveSearchBot
+User-agent: Yandex
+User-agent: YandexBot
+User-agent: Amazonbot
+User-agent: Amzn-SearchBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /carivideo
+Disallow: /carimusic
+Disallow: /console
+
+# Social Link Previews (Full Open Access)
+User-agent: Twitterbot
+User-agent: LinkedInBot
+User-agent: Discordbot
+User-agent: TelegramBot
+User-agent: WhatsApp
+User-agent: Slackbot
+User-agent: facebookexternalhit
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /carivideo
+Disallow: /carimusic
+Disallow: /console
+
+# AI Search, Live Citation, Grounding & Foundation-Model Crawlers (Full Open Access)
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: GPTBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: meta-externalagent
+User-agent: meta-externalfetcher
+User-agent: CCBot
+User-agent: Bytespider
+User-agent: cohere-ai
+User-agent: Diffbot
+User-agent: MistralAI-User
+User-agent: YouBot
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Allow: /
+Disallow: /carivideo
+Disallow: /carimusic
+Disallow: /console
 
 Sitemap: https://fadhil.dev/sitemap.xml
 Sitemap: https://fadhil.dev/sitemap-images.xml
