@@ -19,3 +19,11 @@
   Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
   Terms: https://fadhil.dev/copyright.txt
   License: Proprietary (No unauthorized use, copying, or modification)
+  Legal Hub: https://fadhil.dev/legal
+  Privacy: https://fadhil.dev/privacy
+  Terms: https://fadhil.dev/terms
+  Disclaimer: https://fadhil.dev/disclaimer
+  Credits & IP: https://fadhil.dev/credits
+  DMCA: https://fadhil.dev/dmca
+  Security: https://fadhil.dev/security
+  Accessibility: https://fadhil.dev/accessibility

@@ -1,15 +1,36 @@
 Copyright (c) 2027 Fadhil Akbar Cariearsa. All Rights Reserved.
 Website: https://fadhil.dev/
 Effective Date: January 1, 2027
+Last Updated: January 2, 2027
 SPDX-License-Identifier: LicenseRef-Proprietary
 
-All content, source code, designs, icons, banners, images, and documentation on
-https://fadhil.dev and https://github.com/futurisme/fadhildev are exclusively
-owned by Fadhil Akbar Cariearsa.
+ORIGINAL WORKS
+All original source code, architecture, designs, custom banners, SVG icons,
+favicons, compiled binaries, and documentation authored by Fadhil Akbar
+Cariearsa on https://fadhil.dev and https://github.com/futurisme/fadhildev
+are exclusively owned by Fadhil Akbar Cariearsa.
 
 No license is granted. Unauthorized use, copying, modification, redistribution,
-mirroring, or creation of derivative works is strictly prohibited without prior
-written permission from Fadhil Akbar Cariearsa (fadhil@fadhil.dev).
+mirroring, creation of derivative works, or unlicensed AI training ingestion
+(W3C TDMRep: tdm-reservation: 1) is strictly prohibited without prior written
+permission from Fadhil Akbar Cariearsa (fadhil@fadhil.dev).
 
-Protected under the Berne Convention and Law of the Republic of Indonesia
-No. 28 of 2014 on Copyright (UU No. 28 Tahun 2014 tentang Hak Cipta).
+Protected under the Berne Convention, Indonesia Law No. 28 of 2014 on Copyright
+(UU Hak Cipta), Law No. 27 of 2022 (UU PDP), and Law No. 1 of 2024 (UU ITE).
+
+THIRD-PARTY IP & CREDITS
+Third-party trademarks, platform/social logos, fonts (SIL OFL 1.1), external
+embeds, open reference citations (Wikipedia CC BY-SA 4.0), and 97 curated
+anime/game/character showcase visuals remain the property of their respective
+owners and are attributed strictly under nominative/editorial reference.
+
+OFFICIAL LEGAL DOCUMENTS
+Legal Hub:     https://fadhil.dev/legal
+Privacy:       https://fadhil.dev/privacy
+Terms of Use:  https://fadhil.dev/terms
+Disclaimer:    https://fadhil.dev/disclaimer
+Credits & IP:  https://fadhil.dev/credits
+DMCA/Takedown: https://fadhil.dev/dmca
+Security:      https://fadhil.dev/security
+Accessibility: https://fadhil.dev/accessibility
+TDMRep JSON:   https://fadhil.dev/.well-known/tdmrep.json

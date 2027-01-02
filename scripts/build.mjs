@@ -64,6 +64,15 @@ for (const required of [
   "site.webmanifest",
   "sw.js",
   ".well-known/security.txt",
+  ".well-known/tdmrep.json",
+  "legal/index.html",
+  "privacy/index.html",
+  "terms/index.html",
+  "disclaimer/index.html",
+  "credits/index.html",
+  "dmca/index.html",
+  "security/index.html",
+  "accessibility/index.html",
 ]) {
   const full = path.join(distDir, required);
   if (!fs.existsSync(full)) {

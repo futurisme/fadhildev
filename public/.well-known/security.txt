@@ -2,4 +2,4 @@ Contact: mailto:fadhil@fadhil.dev
 Expires: 2028-01-02T00:00:00.000Z
 Preferred-Languages: en, id, ja
 Canonical: https://fadhil.dev/.well-known/security.txt
-Policy: https://fadhil.dev/copyright.txt
+Policy: https://fadhil.dev/security
